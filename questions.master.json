@@ -241,6 +241,361 @@
     "tolerancePercent": 20
   },
   {
+    "id": "tech-013",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Wie lernt eine moderne Sprach-KI (wie ein Chatbot) eigentlich, Texte zu schreiben und Fragen zu beantworten?",
+    "explanation": "Sprach-KIs verstehen die Welt nicht wie Menschen, sondern berechnen blitzschnell Wahrscheinlichkeiten aus Trainingsdaten – deshalb klingen sie sehr überzeugend, können aber manchmal auch Fehler erfinden (‚Halluzinationen‘)!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "KI",
+      "Digitales",
+      "Informatik"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Sie erkennt beim Training an riesigen Textmengen statistische Muster, welche Wörter und Zusammenhänge gut zusammenpassen",
+      "Sie speichert einfach nur ein einziges Schulbuch auswendig",
+      "Sie hat ein echtes menschliches Bewusstsein und Gefühle",
+      "Hinter dem Bildschirm tippen heimlich tausende Menschen live die Antworten ab"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "tech-014",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Was bedeutet „Phishing“ im Zusammenhang mit E-Mails, SMS oder Chat-Nachrichten?",
+    "explanation": "Typische Warnsignale für Phishing sind künstlicher Zeitdruck (‚Sofort klicken, sonst wird dein Konto gesperrt!‘) und seltsame Absender-Adressen oder Links.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Datenschutz",
+      "Netz-Sicherheit",
+      "Digitales"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Betrügerische Nachrichten, die sich als echte Firmen oder Freunde tarnen, um Passwörter oder Daten abzufischen",
+      "Ein Computerspiel zum virtuellen Angeln",
+      "Ein schneller Weg, große Dateien zu komprimieren",
+      "Ein automatisches Sicherheits-Update fürs Smartphone"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "tech-015",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Wofür steht die Zwei-Faktor-Authentifizierung (2FA) beim Einloggen in ein wichtiges Konto?",
+    "explanation": "Selbst wenn jemand dein Passwort errät oder stiehlt, kommt die Person dank 2FA ohne dein Smartphone oder deinen zweiten Faktor nicht ins Konto hinein.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Datenschutz",
+      "Netz-Sicherheit",
+      "Digitales"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Dass man das Passwort einfach zweimal eintippen muss",
+      "Dass zwei verschiedene Personen dasselbe Konto teilen",
+      "Dass sich das Passwort jeden Tag automatisch verdoppelt",
+      "Dass man neben dem Passwort noch einen zweiten Nachweis braucht – zum Beispiel einen Einmal-Code auf dem eigenen Handy"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "tech-016",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Was ist die wichtigste Aufgabe von „Cookies“, wenn du eine Website im Browser besuchst?",
+    "explanation": "Technisch notwendige Cookies sind praktisch (z. B. damit der Warenkorb voll bleibt). Werbe- oder Tracking-Cookies dagegen verfolgen dich quer durchs Netz – deshalb sollte man sie in Cookie-Bannern ablehnen!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Datenschutz",
+      "Netz-Sicherheit",
+      "Internet"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Sie sind kleine Textdateien, die sich Einstellungen wie Sprache, Warenkorb oder leider manchmal auch dein Surfverhalten merken",
+      "Sie reinigen den Arbeitsspeicher deines Computers von Viren",
+      "Sie beschleunigen die WLAN-Funkwellen im Zimmer",
+      "Sie kühlen den Prozessor beim Videoschauen"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "tech-017",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Wofür sorgt das kleine geschlossene Schloss-Symbol (bzw. „https://“) in der Adresszeile deines Browsers?",
+    "explanation": "HTTPS verschlüsselt den Transportweg, sodass niemand im offenen WLAN mitlesen kann. Achtung: Auch betrügerische Seiten können heute HTTPS nutzen – die Adresse selbst muss man trotzdem prüfen!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Netz-Sicherheit",
+      "Internet",
+      "Datenschutz"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Es blockiert automatisch jede Werbung",
+      "Es zeigt an, dass die Datenverbindung zwischen deinem Gerät und dem Server verschlüsselt übertragen wird",
+      "Es bedeutet, dass die Seite vom Staat betrieben wird",
+      "Es garantiert, dass alle Aussagen auf der Website zu 100 % wahr sind"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "tech-018",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Wie erzeugt ein Pumpspeicherkraftwerk in den Bergen – zum Beispiel im Schwarzwald – genau dann Strom, wenn gerade kein Wind weht?",
+    "explanation": "Pumpspeicherkraftwerke funktionieren wie gigantische Wasser-Akkus! Im Schwarzwald gibt es mehrere berühmte Anlagen (z. B. am Schluchsee), die in Sekunden Strom liefern können.",
+    "difficulty": "hard",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Erneuerbare Energien",
+      "Technik",
+      "Schwarzwald"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Es wandelt Mondlicht über Spiegel in Strom um",
+      "Es speichert Wind in großen Luftballons unter der Erde",
+      "Es brennt heimlich Holz aus dem Wald",
+      "Bei Stromüberschuss pumpt es Wasser in ein oberes Becken; bei Bedarf rauscht das Wasser hinab durch Turbinen"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "tech-019",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Fake oder No Fake? „Wenn man im Chat-Verlauf eine KI nach einem historischen Datum fragt, überprüft sie jedes Mal automatisch echte Geschichtsbücher und macht deshalb nie Faktenfehler.“",
+    "explanation": "Fake! Weil KIs wahrscheinliche Wortfolgen vorhersagen, erfinden sie manchmal überzeugend klingende Jahreszahlen oder Quellen. Für Referate oder Quiz-Training gilt daher: wichtige Fakten kurz verifizieren!",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Fake oder No Fake",
+      "KI",
+      "Medienkompetenz"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "No Fake – jede KI ist direkt mit allen Bibliotheken der Welt verbunden",
+      "No Fake – Fehler passieren nur bei Matheaufgaben",
+      "No Fake – Computer können sich bei Zahlen niemals irren",
+      "Fake – eine KI kann plausibel klingende, aber frei erfundene Fakten ausgeben (‚Halluzinationen‘), weshalb man Wichtiges gegenchecken sollte"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "tech-020",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Welches Bauteil in einem Fahrrad-Dynamo oder einer Windkraftanlage verwandelt Drehbewegung direkt in elektrischen Strom?",
+    "explanation": "Bewegt sich ein Magnet an einer Kupferspule vorbei, entsteht elektrische Spannung (elektromagnetische Induktion) – das Grundprinzip fast aller Kraftwerke weltweit!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Elektrizität",
+      "Windkraft",
+      "Technik"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Ein Lautsprecher",
+      "Ein Kondensator",
+      "Ein Transformator",
+      "Ein Generator (mit Spule und Magnet)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "tech-021",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Warum haben viele moderne Brücken und Eisenbahnschienen kleine Metall-Fugen oder Dehnungsübergänge eingebaut?",
+    "explanation": "Fast alle festen Stoffe dehnen sich bei Wärme aus und ziehen sich bei Kälte zusammen – eine 100 Meter lange Stahlbrücke kann im Hochsommer mehrere Zentimeter länger sein als im Winter!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Alltag",
+      "Technik",
+      "Physik"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Damit Regenwasser schneller abfließt",
+      "Damit die Züge beim Fahren lauter klackern",
+      "Damit sich Stahl und Beton bei Sommerhitze ausdehnen können, ohne sich zu verbiegen oder zu reißen",
+      "Um beim Bau Material zu sparen"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "tech-022",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Spiegel-Experiment: Du stehst genau 1 Meter vor einem großen, flachen Wandspiegel. Wie weit scheint dein Spiegelbild hinter dem Spiegel von dir entfernt zu sein?",
+    "explanation": "Ein ebener Spiegel erzeugt das virtuelle Bild genauso weit scheinbar hinter dem Glas, wie du davor stehst: 1 Meter bis zum Spiegel plus 1 Meter dahinter ergeben 2 Meter Abstand!",
+    "difficulty": "hard",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Spiegel",
+      "Licht",
+      "Optik",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Genau 4 Meter von dir entfernt",
+      "Genau 50 Zentimeter von dir entfernt",
+      "Direkt auf der Glasoberfläche (1 Meter von dir entfernt)",
+      "Genau 2 Meter von dir entfernt (1 Meter vor + 1 Meter scheinbar hinter dem Spiegel)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "tech-023",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Magnet-Experiment: Du legst eine Büroklammer auf ein dünnes Blatt Papier und fährst mit einem starken Magneten dicht unter dem Papier entlang. Was passiert?",
+    "explanation": "Magnetfelder dringen problemlos durch Papier, Holz, Kunststoff, Glas und sogar Wasser hindurch! Nur spezielle magnetische Metalle wie Eisen können ein Magnetfeld umlenken.",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Magnetismus",
+      "Alltag",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Die Büroklammer wird vom Magneten abgestoßen und fliegt weg",
+      "Nichts – Papier blockiert Magnetfelder vollständig",
+      "Das Papier fängt an zu vibrieren, die Klammer bleibt stehen",
+      "Die Büroklammer folgt dem Magneten wie ferngesteuert über das Papier"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "tech-024",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Hebel-Experiment: Du versuchst, eine schwere Tür einmal ganz dicht an den Scharnieren (Angeln) und einmal ganz außen am Türgriff aufzudrücken. Wo brauchst du viel weniger Kraft?",
+    "explanation": "Je größer der Abstand zum Drehpunkt (Scharnier), desto größer die Hebelwirkung! Darum sitzen Türgriffe immer ganz außen – und Nussknacker oder Schraubenschlüssel nutzen dasselbe Gesetz.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Mechanik",
+      "Alltag",
+      "Physik",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "In der exakten Mitte der Tür",
+      "Ganz außen am Türgriff – wegen des längeren Hebelarms",
+      "Ganz dicht an den Scharnieren",
+      "Beide Stellen erfordern exakt dieselbe Kraft"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "tech-025",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Licht- & Schatten-Experiment: Du hältst deine Hand zwischen eine Taschenlampe und eine weiße Wand und bewegst die Hand dann näher an die Taschenlampe heran. Was passiert mit dem Schatten an der Wand?",
+    "explanation": "Je näher die Hand an der Lichtquelle ist, desto mehr Lichtstrahlen fängt sie in einem breiteren Winkel ab – der Schattenkegel dahinter wird riesig! So entstehen auch beeindruckende Schattenspiele.",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Licht",
+      "Optik",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Der Schatten schrumpft auf Erbsengröße",
+      "Der Schatten dreht sich auf den Kopf",
+      "Der Schatten wird deutlich größer (und am Rand etwas unschärfer)",
+      "Der Schatten verschwindet komplett"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "tech-026",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Strom-Experiment: Du baust einen Stromkreis mit einer Batterie und zwei kleinen Lämpchen hintereinander (Reihenschaltung). Was passiert mit dem zweiten Lämpchen, wenn du das erste herausschraubst?",
+    "explanation": "In einer Reihenschaltung gibt es nur einen einzigen Weg für den Strom. Schraubst du eine Lampe heraus, ist der Kreis unterbrochen. Im Haus sind Lampen deshalb parallel geschaltet!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Elektrizität",
+      "Technik",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Das zweite Lämpchen leuchtet plötzlich doppelt so hell",
+      "Es passiert gar nichts – das zweite leuchtet unverändert weiter",
+      "Das zweite Lämpchen geht sofort ebenfalls aus",
+      "Das zweite Lämpchen flackert rot"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "tech-027",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Schätzfrage: Wie hoch ist eine moderne große Windkraftanlage an Land heute ungefähr – vom Boden bis zur höchsten Spitze eines Rotorblatts?",
+    "explanation": "Moderne Windräder an Land erreichen heute oft Gesamthöhen zwischen 200 und 250 Metern – deutlich höher als der Kölner Dom (157 m)! In größerer Höhe weht der Wind gleichmäßiger und stärker.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Windkraft",
+      "Erneuerbare Energien",
+      "Technik",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "m",
+    "minRange": 50,
+    "maxRange": 400,
+    "correctValue": 220,
+    "tolerancePercent": 20
+  },
+  {
+    "id": "tech-028",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Schätzfrage: Welche Höchstgeschwindigkeit (in km/h) erreicht ein deutscher ICE 3 im regulären Fahrgastbetrieb auf Schnellfahrstrecken?",
+    "explanation": "Auf ausgewählten Schnellfahrstrecken – etwa zwischen Frankfurt und Köln oder auf Teilen der Rheintalbahn – rollt der ICE 3 planmäßig mit bis zu 300 km/h!",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Verkehr",
+      "Technik",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "km/h",
+    "minRange": 100,
+    "maxRange": 500,
+    "correctValue": 300,
+    "tolerancePercent": 15
+  },
+  {
+    "id": "tech-029",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Schätzfrage: Wie viele Sekunden braucht das Licht der Sonne ungefähr, bis es durchs Weltall auf unserer Erde ankommt?",
+    "explanation": "Obwohl Licht rasante 300.000 km pro Sekunde schafft, ist die Sonne rund 150 Millionen Kilometer entfernt – das Licht ist daher etwa 500 Sekunden (gut 8 Minuten und 20 Sekunden) unterwegs!",
+    "difficulty": "hard",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Licht",
+      "Weltraum",
+      "Physik",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "Sekunden",
+    "minRange": 60,
+    "maxRange": 1200,
+    "correctValue": 500,
+    "tolerancePercent": 15
+  },
+  {
     "id": "gesch-001",
     "category": "GESCHICHTE_GESELLSCHAFT",
     "question": "Welche Erfindung von Johannes Gutenberg im 15. Jahrhundert veränderte die Verbreitung von Wissen weltweit?",
@@ -476,6 +831,357 @@
     "minRange": 10,
     "maxRange": 50,
     "correctValue": 27,
+    "tolerancePercent": 15
+  },
+  {
+    "id": "gesch-013",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Wie hieß der besonders dicke, hohe Hauptturm einer mittelalterlichen Burg, in den sich die Bewohner bei einem Angriff als letzten Zufluchtsort zurückziehen konnten?",
+    "explanation": "Der Bergfried hatte oft mehrere Meter dicke Mauern und seinen Eingang hoch über dem Boden – nur über eine Leiter erreichbar, die im Notfall einfach hochgezogen wurde.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Mittelalter",
+      "Burgen"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Palas",
+      "Zugbrücke",
+      "Bergfried",
+      "Wehrgang"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "gesch-014",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Was waren die sogenannten „Zünfte“ in den Städten des Mittelalters?",
+    "explanation": "Zünfte regelten im Mittelalter Preise, Qualität, Arbeitszeiten und die Ausbildung von Lehrlingen und Gesellen – außerdem unterstützten sie Mitglieder in Notlagen.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Mittelalter",
+      "Zünfte",
+      "Stadt"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Zusammenschlüsse von Handwerkern desselben Berufs (z. B. Bäcker, Schmiede oder Schneider)",
+      "Steuern, die an Brücken bezahlt wurden",
+      "Geheime Schatzkammern der Könige",
+      "Ritterturniere auf dem Marktplatz"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "gesch-015",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Wie hieß im antiken Griechenland der höchste Gott, der laut Mythologie auf dem Berg Olymp über Himmel, Blitz und Donner herrschte?",
+    "explanation": "Zeus war der Göttervater der griechischen Sagenwelt. Seine Brüder Poseidon und Hades herrschten über die Meere beziehungsweise die Unterwelt.",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Antikes Griechenland",
+      "Götter",
+      "Antike"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Apollo",
+      "Zeus",
+      "Hades",
+      "Poseidon"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "gesch-016",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Welche griechische Göttin der Weisheit und des klugen Kampfes gab der Hauptstadt Athen ihren Namen?",
+    "explanation": "Der Sage nach schenkte Athene den Menschen den wertvollen Olivenbaum und gewann damit den Wettstreit gegen Poseidon um die Schutzpatronin der Stadt Athen.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Antikes Griechenland",
+      "Götter",
+      "Antike"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Artemis",
+      "Athene",
+      "Aphrodite",
+      "Hera"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "gesch-017",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Was erhielten die Sieger bei den Olympischen Spielen im antiken Griechenland als wichtigsten Preis?",
+    "explanation": "Medaillen aus Gold, Silber und Bronze gibt es erst seit den modernen Spielen. In der Antike reichte ein schlichter Ölzweigkranz – dazu gab es jedoch gewaltigen Ruhm in der Heimatstadt!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Antikes Griechenland",
+      "Olympia",
+      "Antike"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Eine Goldmedaille am blauen Band",
+      "Einen Kranz aus Zweigen des heiligen Olivenbaums",
+      "Ein eigenes Kriegsschiff",
+      "Einen Pokal aus reinem Silber"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "gesch-018",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Welche drei Ausbildungsstufen durchlief ein junger Adeliger im Mittelalter typischerweise, bis er zum Ritter geschlagen wurde?",
+    "explanation": "Mit etwa sieben Jahren begann die Ausbildung als Page am Hof, mit rund 14 Jahren begleitete er als Knappe einen Ritter – und erst mit etwa 21 Jahren folgte der feierliche Ritterschlag.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Mittelalter",
+      "Burgen",
+      "Ritter"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Schreiber → Mönch → Abt",
+      "Bauer → Vogt → Herzog",
+      "Lehrling → Geselle → Meister",
+      "Page → Knappe → Ritter"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "gesch-019",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Was bedeutete der berühmte mittelalterliche Rechtssatz „Stadtluft macht frei“?",
+    "explanation": "Floh ein leibeigener Bauer vor seinem Grundherrn in eine Stadt und blieb dort ‚Jahr und Tag‘ unentdeckt, konnte der Herr ihn nicht mehr zurückfordern – so wuchsen die mittelalterlichen Städte rasch!",
+    "difficulty": "hard",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Mittelalter",
+      "Stadt",
+      "Gesellschaft"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Dass unfreie Bauern nach einem Jahr und einem Tag in einer Stadt zu freien Bürgern wurden",
+      "Dass jeder in der Stadt kostenlos wohnen durfte",
+      "Dass in Städten keine Steuern gezahlt wurden",
+      "Dass das Wetter in Städten gesünder war als auf dem Land"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "gesch-020",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Welche berühmte griechische Stadtstaat-Kultur galt in der Antike als besonders streng und militärisch geprägt – ganz anders als das demokratische Athen?",
+    "explanation": "Sparta legte extremen Wert auf Disziplin, Ausdauer und militärische Ausbildung. Unser heutiges Wort ‚spartanisch‘ für ‚sehr einfach und schlicht‘ erinnert noch daran!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Antikes Griechenland",
+      "Antike"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Troja",
+      "Delphi",
+      "Korinth",
+      "Sparta"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "gesch-021",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Wer war der berühmte Herrscher der Franken, der im Jahr 800 in Rom zum Kaiser gekrönt wurde und ein riesiges Reich in Europa regierte?",
+    "explanation": "Karl der Große förderte Schulen, eine einheitliche Schrift (die karolingische Minuskel) und reiste mit seinem Hof von Königspfalz zu Königspfalz, weil es noch keine feste Hauptstadt gab.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Mittelalter",
+      "Europa",
+      "Persönlichkeiten"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Julius Cäsar",
+      "Otto von Bismarck",
+      "Karl der Große",
+      "Friedrich Barbarossa"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "gesch-022",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Wie heißt die berühmte Verfassung der Bundesrepublik Deutschland, in der ganz am Anfang die unantastbare Menschenwürde steht?",
+    "explanation": "Artikel 1 Absatz 1 des Grundgesetzes lautet: ‚Die Würde des Menschen ist unantastbar.‘ Das Grundgesetz schützt seit 1949 Grundrechte wie Meinungsfreiheit und Gleichberechtigung.",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Demokratie",
+      "Deutschland",
+      "Gesellschaft"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Das Handelsgesetzbuch",
+      "Das Schulgesetz",
+      "Das Grundgesetz",
+      "Der Friedensvertrag"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "gesch-023",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Fake oder No Fake? „Im antiken Griechenland durften bei den Olympischen Spielen in Olympia ursprünglich nur Männer als Sportler teilnehmen.“",
+    "explanation": "No Fake! Zu den eigentlichen Olympischen Spielen waren nur freie griechische Männer zugelassen. Für unverheiratete Frauen fanden jedoch alle vier Jahre die eigenen Heräen mit Wettläufen statt.",
+    "difficulty": "hard",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Fake oder No Fake",
+      "Antikes Griechenland",
+      "Olympia"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Fake – im antiken Olympia gab es überhaupt keine Laufwettbewerbe",
+      "Fake – Frauen stellten die Hälfte aller olympischen Läufer",
+      "No Fake – allerdings gab es für Frauen eigene Wettkämpfe zu Ehren der Göttin Hera (die Heräen)",
+      "Fake – Männer und Frauen traten immer in gemischten Teams an"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "gesch-024",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Welches Bauwerk schützte das Römische Reich über Hunderte Kilometer auch quer durch Süddeutschland als befestigte Grenze?",
+    "explanation": "Der Limes bestand aus Palisaden, Wällen, Gräben, hunderten Wachtürmen und Kastellen – er war aber nicht nur eine Militärgrenze, sondern auch ein kontrollierter Handelsweg mit den Germanen.",
+    "difficulty": "hard",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Antike",
+      "Römer",
+      "Deutschland"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Der Obergermanisch-Raetische Limes",
+      "Die Chinesische Mauer",
+      "Die Akropolis",
+      "Der Hadrianswall in Schottland"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "gesch-025",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Welcher amerikanische Bürgerrechtler hielt 1963 in Washington seine weltberühmte Rede „I Have a Dream“ für Gleichberechtigung ohne Rassismus?",
+    "explanation": "Martin Luther King Jr. kämpfte strikt gewaltfrei gegen die Rassentrennung in den USA und erhielt dafür 1964 den Friedensnobelpreis.",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Persönlichkeiten",
+      "Zeitgeschichte",
+      "Gesellschaft"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Martin Luther King Jr.",
+      "Nelson Mandela",
+      "Mahatma Gandhi",
+      "Abraham Lincoln"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "gesch-026",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Warum trugen Handwerker auf ihrer mehrjährigen Wanderschaft („Walz“) nach der Lehrzeit im Mittelalter oft ein Wanderbuch mit Stempeln bei sich?",
+    "explanation": "Gesellen auf der Walz sammelten Erfahrungen in ganz Europa und brachten neues Fachwissen zurück. Bis heute kann man Zimmerleute in traditioneller Kluft auf der Walz begegnen!",
+    "difficulty": "hard",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Mittelalter",
+      "Zünfte",
+      "Alltag"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Weil normale Briefe im Mittelalter verboten waren",
+      "Um damit Eintritt in Theater zu bekommen",
+      "Um die Größe ihrer Zunft-Steuer zu berechnen",
+      "Als Nachweis dafür, bei welchen Meistern und in welchen Städten sie neue Techniken gelernt hatten"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "gesch-027",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Schätzfrage: In welchem Jahr vor Christus fanden laut Überlieferung die allerersten Olympischen Spiele der Antike im griechischen Olympia statt?",
+    "explanation": "Die ersten überlieferten Olympischen Spiele der Antike fanden 776 v. Chr. statt – damals gab es nur eine einzige Disziplin: den Stadionlauf über etwa 192 Meter!",
+    "difficulty": "hard",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Antikes Griechenland",
+      "Olympia",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "v. Chr.",
+    "minRange": 200,
+    "maxRange": 1500,
+    "correctValue": 776,
+    "tolerancePercent": 15
+  },
+  {
+    "id": "gesch-028",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Schätzfrage: In welchem Jahr trat das deutsche Grundgesetz in Kraft und wurde damit die Bundesrepublik Deutschland gegründet?",
+    "explanation": "Am 23. Mai 1949 wurde das Grundgesetz in Bonn feierlich verkündet – vier Jahre nach dem Ende des Zweiten Weltkriegs.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Deutschland",
+      "Demokratie",
+      "Zeitgeschichte",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "Jahr",
+    "minRange": 1900,
+    "maxRange": 2000,
+    "correctValue": 1949,
+    "tolerancePercent": 1
+  },
+  {
+    "id": "gesch-029",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Schätzfrage: Wie viele Meter hoch war die gewaltige Cheops-Pyramide im Alten Ägypten ursprünglich (direkt nach ihrer Fertigstellung)?",
+    "explanation": "Die Cheops-Pyramide war ursprünglich fast 147 Meter hoch (heute rund 139 Meter, weil die Spitze fehlt) und blieb fast 4.000 Jahre lang das höchste Bauwerk der gesamten Menschheit!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Antike",
+      "Ägypten",
+      "Bauwerke",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "m",
+    "minRange": 50,
+    "maxRange": 300,
+    "correctValue": 147,
     "tolerancePercent": 15
   },
   {
@@ -717,6 +1423,359 @@
     "maxRange": 80,
     "correctValue": 24,
     "tolerancePercent": 20
+  },
+  {
+    "id": "kultur-013",
+    "category": "KULTUR_MEDIEN",
+    "question": "Warum hängen beim Filmdreh von Fantasy- oder Sci-Fi-Filmen oft leuchtend grüne Wände (Greenscreens) hinter den Schauspielerinnen und Schauspielern?",
+    "explanation": "Die Technik heißt Chroma-Keying! Man nimmt knalliges Grün (oder Blau), weil diese Farbe in der menschlichen Haut nicht vorkommt – so verschwindet nur der Hintergrund und nicht das Gesicht.",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Filmtricks",
+      "Medien",
+      "Film"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Weil Kameras nur vor Grün scharf stellen können",
+      "Weil der Computer diese genau festgelegte Farbe später transparent machen und durch jeden beliebigen Hintergrund ersetzen kann",
+      "Weil grüne Wände die Stimmen im Studio besser dämpfen",
+      "Weil Schauspieler vor grünen Wänden weniger blinzeln"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "kultur-014",
+    "category": "KULTUR_MEDIEN",
+    "question": "Wie heißt die berühmte Technik bei Animationsfilmen wie „Shaun das Schaf“ oder „Wallace & Gromit“, bei der echte Knetfiguren winzig bewegt und Bild für Bild fotografiert werden?",
+    "explanation": "Bei Stop-Motion wird eine Figur für eine einzige Sekunde Film oft 12- bis 24-mal um Millimeter verstellt und abfotografiert – für einen ganzen Kinofilm dauert das oft mehrere Jahre!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Filmtricks",
+      "Animationsstudios",
+      "Film"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Stop-Motion",
+      "Zeitraffer-Zoom",
+      "3D-Laserscan",
+      "Greenscreen"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "kultur-015",
+    "category": "KULTUR_MEDIEN",
+    "question": "Welche schwedische Kinderbuchautorin erfand „Pippi Langstrumpf“, „Michel aus Lönneberga“ und „Ronja Räubertochter“?",
+    "explanation": "Astrid Lindgren erfand Pippi Langstrumpf ursprünglich als Gute-Nacht-Geschichte für ihre kranke Tochter Karin – heute kennen Kinder auf der ganzen Welt die Villa Kunterbunt!",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Kinderbuch-Klassiker",
+      "Literatur"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Astrid Lindgren",
+      "Cornelia Funke",
+      "Christine Nöstlinger",
+      "Kirsten Boie"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "kultur-016",
+    "category": "KULTUR_MEDIEN",
+    "question": "Welches berühmte Filmstudio schuf 1995 mit „Toy Story“ den ersten komplett am Computer animierten abendfüllenden Kinofilm der Geschichte?",
+    "explanation": "Pixar revolutionierte mit ‚Toy Story‘ das Kino – später folgten Hits wie ‚Findet Nemo‘, ‚Alles steht Kopf‘ und ‚WALL-E‘.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Animationsstudios",
+      "Film",
+      "Medien"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "DreamWorks",
+      "Pixar",
+      "Aardman Animations",
+      "Studio Ghibli"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "kultur-017",
+    "category": "KULTUR_MEDIEN",
+    "question": "In welchem berühmten deutschen Kinderbuch-Klassiker von Erich Kästner verfolgt eine Gruppe Kinder gemeinsam einen Dieb quer durch Berlin?",
+    "explanation": "‚Emil und die Detektive‘ erschien schon 1929 und war eines der ersten Kinderbücher, das mitten im echten Alltag einer modernen Großstadt spielte.",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Kinderbuch-Klassiker",
+      "Literatur"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Die Vorstadtkrokodile",
+      "Emil und die Detektive",
+      "Tintenherz",
+      "Krabat"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "kultur-018",
+    "category": "KULTUR_MEDIEN",
+    "question": "Was verbirgt sich hinter dem Filmtrick „Motion Capture“, der zum Beispiel bei fantastischen Filmwesen eingesetzt wird?",
+    "explanation": "Mit Motion Capture (kurz MoCap) erwecken echte Schauspieler digitale Figuren wie Gollum oder die Na'vi aus ‚Avatar‘ täuschend echt zum Leben.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Filmtricks",
+      "Film",
+      "Digitales"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Schauspieler tragen spezielle Anzüge mit Markern, die ihre echten Bewegungen und Mimik direkt auf eine digitale Computerfigur übertragen",
+      "Alle Figuren werden aus Papier ausgeschnitten",
+      "Die Stimmen werden doppelt so schnell abgespielt",
+      "Eine Kamera filmt den Film rückwärts ab"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "kultur-019",
+    "category": "KULTUR_MEDIEN",
+    "question": "Welches weltberühmte japanische Animationsstudio rund um Regisseur Hayao Miyazaki schuf Meisterwerke wie „Chihiros Reise ins Zauberland“ und „Mein Nachbar Totoro“?",
+    "explanation": "Studio Ghibli ist berühmt für seine liebevoll handgezeichneten Welten, starke junge Heldinnen und tiefgründige Geschichten über Natur und Mut.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Animationsstudios",
+      "Film",
+      "Kultur"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Studio Ghibli",
+      "Pixar Animation",
+      "Illumination",
+      "Blue Sky Studios"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "kultur-020",
+    "category": "KULTUR_MEDIEN",
+    "question": "Wofür steht das Wort „Deepfake“ in der Medienwelt?",
+    "explanation": "Deepfakes können Gesichter oder Stimmen echter Menschen verblüffend realistisch nachahmen – deshalb lohnt es sich bei brisanten Clips immer, die Quelle genau zu prüfen!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Medienkompetenz",
+      "KI",
+      "Digitales"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Für täuschend echt wirkende, von Künstlicher Intelligenz manipulierte Videos, Fotos oder Stimmen",
+      "Für ein Unterwasser-Foto mit Speziallinse",
+      "Für einen besonders tiefen Bass-Ton in Kinofilmen",
+      "Für ein extrem langes Theaterstück"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "kultur-021",
+    "category": "KULTUR_MEDIEN",
+    "question": "Welche deutsche Bestseller-Autorin schrieb die berühmten Jugendbuch-Welten „Tintenherz“, „Herr der Diebe“ und „Die Wilden Hühner“?",
+    "explanation": "Cornelia Funke begann zunächst als Illustratorin für Kinderbücher, bevor sie ihre eigenen Welten erschuf – ihre Bücher wurden in mehr als 40 Sprachen übersetzt.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Kinderbuch-Klassiker",
+      "Literatur"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Suzanne Collins",
+      "Cornelia Funke",
+      "J. K. Rowling",
+      "Astrid Lindgren"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "kultur-022",
+    "category": "KULTUR_MEDIEN",
+    "question": "Wie heißen die Menschen beim Film, die im Tonstudio mit überraschenden Alltagsgegenständen – wie Kohlköpfen, Kies oder Lederhandschuhen – passende Filmgeräusche neu aufnehmen?",
+    "explanation": "Knirschender Schnee entsteht im Studio oft aus Kartoffelstärke in einem Lederbeutel, und das Flattern von Vogelflügeln aus echten Lederhandschuhen – die Kunst der Foley Artists!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Filmtricks",
+      "Film",
+      "Akustik"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Stuntleute",
+      "Maskenbildner",
+      "Geräuschemacher (Foley Artists)",
+      "Requisiteure"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "kultur-023",
+    "category": "KULTUR_MEDIEN",
+    "question": "In welcher bekannten Oper von Wolfgang Amadeus Mozart kommen der lustige Vogelfänger Papageno und die mächtige Königin der Nacht vor?",
+    "explanation": "‚Die Zauberflöte‘ wurde 1791 in Wien uraufgeführt und ist bis heute eine der beliebtesten und meistgespielten Opern der Welt.",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Musik",
+      "Klassik",
+      "Kultur"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Hänsel und Gretel",
+      "Carmen",
+      "Der Nussknacker",
+      "Die Zauberflöte"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "kultur-024",
+    "category": "KULTUR_MEDIEN",
+    "question": "Warum darf man ein fremdes Foto aus einer Internet-Suchmaschine nicht einfach ohne Erlaubnis auf der eigenen Website oder im öffentlichen Kanal posten?",
+    "explanation": "Fast jedes Foto, Lied und Video ist durch das Urheberrecht geschützt. Für eigene Projekte nutzt man am besten eigene Aufnahmen oder Bilder mit freier Lizenz (z. B. Creative Commons).",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Medienkompetenz",
+      "Recht",
+      "Digitales"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Weil Browser keine fremden Bilder anzeigen können",
+      "Weil Fotos nur nachts geteilt werden dürfen",
+      "Weil das Urheberrecht die Fotografinnen und Fotografen schützt und erst ihre Zustimmung oder eine freie Lizenz nötig ist",
+      "Weil Internetbilder beim Herunterladen unscharf werden"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "kultur-025",
+    "category": "KULTUR_MEDIEN",
+    "question": "Filmtrick-Experiment („Erzwungene Perspektive“): Eine Freundin steht weit weg im Hintergrund, und du hältst deine Hand ganz nah vor die Smartphone-Kamera. Wie wirkt das Foto am Ende?",
+    "explanation": "Unser Gehirn bewertet Größen im flachen Foto im Vergleich zueinander! Mit dieser ‚erzwungenen Perspektive‘ ließen Filmteams sogar die Hobbits in ‚Der Herr der Ringe‘ ohne Computer winzig wirken.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Filmtricks",
+      "Optik",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Das Foto wird komplett schwarz-weiß",
+      "Es sieht so aus, als würde deine kleine Freundin direkt auf deiner riesigen Handfläche stehen",
+      "Deine Freundin sieht plötzlich riesig aus",
+      "Die Kamera löscht automatisch den Hintergrund"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "kultur-026",
+    "category": "KULTUR_MEDIEN",
+    "question": "Farb-Experiment: Du richtest eine rote, eine grüne und eine blaue farbige Lampe (Lichtfarben) in einem dunklen Zimmer genau auf denselben Fleck einer weißen Wand. Welche Farbe entsteht in der Mitte?",
+    "explanation": "Anders als im Wasserfarbkasten mischen sich Lichtfarben additiv: Rot + Grün + Blau ergeben zusammen reines Weiß! Genau aus winzigen roten, grünen und blauen Leuchtpunkten (RGB) bestehen auch Smartphone-Displays.",
+    "difficulty": "hard",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Licht",
+      "Farben",
+      "Medien",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Dunkles Lila",
+      "Tiefes Schwarz",
+      "Schlammiges Braun",
+      "Leuchtendes Weiß"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "kultur-027",
+    "category": "KULTUR_MEDIEN",
+    "question": "Akustik-Experiment: Du spannst ein Gummiband über eine offene Plastikdose und zupfst es an. Was passiert mit dem Ton, wenn du das Band danach deutlich straffer ziehst und erneut zupfst?",
+    "explanation": "Je stärker eine Saite gespannt ist, desto schneller schwingt sie hin und her – und schnellere Schwingungen hört unser Ohr als höheren Ton. Genau so stimmt man Gitarren, Geigen und Klaviere!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Musik",
+      "Schall",
+      "Akustik",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Das Gummiband erzeugt dann gar keinen Ton mehr",
+      "Der Ton bleibt exakt gleich hoch, wird nur leiser",
+      "Der Ton wird deutlich höher",
+      "Der Ton wird viel tiefer"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "kultur-028",
+    "category": "KULTUR_MEDIEN",
+    "question": "Schätzfrage: Wie viele Musikerinnen und Musiker spielen ungefähr in einem großen klassischen Sinfonieorchester zusammen?",
+    "explanation": "Ein großes Sinfonieorchester umfasst meist rund 80 bis 100 Musikerinnen und Musiker – den größten Teil davon bilden die Streichinstrumente wie Geigen, Bratschen, Celli und Kontrabässe.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Musik",
+      "Instrumente",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "Musiker",
+    "minRange": 20,
+    "maxRange": 180,
+    "correctValue": 90,
+    "tolerancePercent": 25
+  },
+  {
+    "id": "kultur-029",
+    "category": "KULTUR_MEDIEN",
+    "question": "Schätzfrage: In welchem Jahr kam mit Disneys „Schneewittchen und die sieben Zwerge“ der allererste abendfüllende Farb-Zeichentrickfilm der Welt ins Kino?",
+    "explanation": "‚Schneewittchen und die sieben Zwerge‘ feierte Ende 1937 Premiere – über 750 Künstlerinnen und Künstler zeichneten dafür Hunderttausende Einzelbilder von Hand!",
+    "difficulty": "hard",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Animationsstudios",
+      "Film",
+      "Geschichte",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "Jahr",
+    "minRange": 1900,
+    "maxRange": 1990,
+    "correctValue": 1937,
+    "tolerancePercent": 1
   },
   {
     "id": "exp-001",
@@ -963,6 +2022,385 @@
     "tolerancePercent": 15
   },
   {
+    "id": "exp-013",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Welches Treibhausgas entsteht vor allem beim Verbrennen von Kohle, Öl und Erdgas und verstärkt den menschengemachten Klimawandel besonders stark?",
+    "explanation": "Kohlenstoffdioxid (CO2) lässt Sonnenlicht durch, hält aber Wärmestrahlung wie eine zusätzliche Decke in der Atmosphäre zurück. Erneuerbare Energien sparen genau dieses CO2 ein.",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Klimaschutz",
+      "Umwelt",
+      "Chemie"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Kohlenstoffdioxid (CO2)",
+      "Sauerstoff (O2)",
+      "Helium (He)",
+      "Neon (Ne)"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "exp-014",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Was bedeutet der Begriff „Erneuerbare Energien“ bei Wind-, Sonnen- und Wasserkraft?",
+    "explanation": "Sonne, Wind, Wasser und Erdwärme stehen nach menschlichen Maßstäben unbegrenzt zur Verfügung – anders als fossile Brennstoffe wie Kohle, Erdöl und Erdgas.",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Klimaschutz",
+      "Erneuerbare Energien",
+      "Umwelt"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Dass diese Energiequellen sich auf natürliche Weise ständig nachliefern und nicht aufgebraucht werden",
+      "Dass dabei besonders viel Kohle verbrannt wird",
+      "Dass man die Kraftwerke jedes Jahr komplett neu bauen muss",
+      "Dass der Strom nur nachts erzeugt werden kann"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "exp-015",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Warum sehen wir bei einem Sommergewitter zuerst den hellen Blitz und hören oft erst einige Sekunden später den Donner?",
+    "explanation": "Blitz und Donner entstehen exakt gleichzeitig! Das Licht erreicht uns fast augenblicklich, während der Schall pro Sekunde nur etwa 343 Meter zurücklegt.",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Physik",
+      "Wetter",
+      "Schall",
+      "Licht"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Weil der Donner erst entsteht, wenn der Blitz den Boden verlässt",
+      "Weil das Licht fast eine Million Mal schneller ist als der Schall",
+      "Weil unsere Ohren langsamer sind als Wolken",
+      "Weil der Wind den Blitz nach vorn schiebt"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "exp-016",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Fake oder No Fake? „Fledermäuse sind komplett blind und können gar nicht sehen.“",
+    "explanation": "Fake! Fledermäuse haben funktionierende Augen und sehen in der Dämmerung sogar recht gut. Ihre Ultraschall-Echoortung hilft ihnen zusätzlich, winzige Insekten in völliger Dunkelheit aufzuspüren.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Fake oder No Fake",
+      "Biologie",
+      "Tiere",
+      "Schall"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "No Fake – Fledermäuse besitzen überhaupt keine Augen",
+      "Fake – Fledermäuse können gut sehen, nutzen nachts aber zusätzlich Echoortung mit Ultraschall",
+      "No Fake – sie sehen nur im Winter",
+      "Fake – sie orientieren sich ausschließlich am Geruch von Blüten"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "exp-017",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Warum haben die meisten modernen großen Windräder genau drei Rotorblätter statt zwei oder sechs?",
+    "explanation": "Ein Zweiblatt-Rotor läuft unruhiger und lauter, während viele Blätter zu schwer sind und sich gegenseitig die Luft verwirbeln. Drei schlanke Flügel nutzen die Windkraft am effizientesten!",
+    "difficulty": "hard",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Windkraft",
+      "Erneuerbare Energien",
+      "Physik"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Weil man genau drei Blätter besser anmalen kann",
+      "Weil drei Blätter aus gesetzlichen Gründen überall vorgeschrieben sind",
+      "Weil vier Blätter sich im Wind gar nicht drehen würden",
+      "Weil drei Blätter der beste Kompromiss aus ruhigem Lauf, hoher Energieausbeute und Materialgewicht sind"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "exp-018",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Welches Tier hält im Winter in Deutschland einen echten, tiefen Winterschlaf, bei dem Körpertemperatur und Herzschlag extrem stark absinken?",
+    "explanation": "Igel (wie auch Siebenschläfer und Murmeltiere) fahren ihren Körper im echten Winterschlaf auf etwa 5 Grad herunter. Eichhörnchen halten dagegen nur Winterruhe und wachen zwischendurch zum Fressen auf.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Biologie",
+      "Tiere",
+      "Natur"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Das Reh",
+      "Das Eichhörnchen",
+      "Der Rotfuchs",
+      "Der Igel"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "exp-019",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Wie helfen Moore und gesunde Wälder ganz aktiv beim Klimaschutz?",
+    "explanation": "Obwohl Moore nur etwa 3 % der weltweiten Landfläche ausmachen, speichern nasse Moore ungefähr doppelt so viel Kohlenstoff wie alle Wälder der Erde zusammen – echte Klima-Helden!",
+    "difficulty": "hard",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Klimaschutz",
+      "Natur",
+      "Umwelt"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Sie erzeugen unter der Erde direkt elektrischen Strom",
+      "Sie spiegeln das gesamte Sonnenlicht wie große Spiegel zurück ins All",
+      "Sie ziehen Wolken an und stoppen jeden Wind",
+      "Sie speichern dauerhaft enorme Mengen Kohlenstoff, der sonst als CO2 in die Luft gelangt"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "exp-020",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Schall-Experiment: Du spannst Frischhaltefolie straff über eine Schüssel, streust Salzkörner darauf und klatschst oder summst ganz laut direkt daneben (ohne die Schüssel zu berühren). Was passiert mit dem Salz?",
+    "explanation": "Schall besteht aus unsichtbaren Druckwellen in der Luft! Sie bringen die straffe Folie zum Mitschwingen – genau so funktioniert auch das Trommelfell in unserem Ohr.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Schall",
+      "Physik",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Die Salzkörner beginnen auf der Folie zu hüpfen und zu tanzen",
+      "Gar nichts – Schall bewegt nur feste Gegenstände bei direkter Berührung",
+      "Das Salz schmilzt durch die Lautstärke",
+      "Die Folie reißt sofort in zwei Hälften"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "exp-021",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Spiegel-Experiment: Du stellst zwei flache Handspiegel im rechten Winkel (90 Grad) wie ein offenes Buch aneinander und legst eine Spielfigur genau dazwischen. Wie viele Spiegelbilder der Figur siehst du insgesamt?",
+    "explanation": "Jeder der beiden Spiegel erzeugt ein direktes Bild – und genau in der Ecke spiegeln sich beide Spiegel noch einmal gegenseitig! Das ergibt 3 Spiegelbilder (und mit kleinerem Winkel werden es noch mehr, wie im Kaleidoskop).",
+    "difficulty": "hard",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Licht",
+      "Spiegel",
+      "Optik",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Nur genau 1 Spiegelbild",
+      "Genau 2 Spiegelbilder",
+      "Genau 3 Spiegelbilder",
+      "Unendlich viele Spiegelbilder"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "exp-022",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Licht-Experiment: Du stellst einen kleinen Taschenspiegel schräg in eine Schüssel mit Wasser und leuchtest mit einer Taschenlampe ins Wasser auf den Spiegel, sodass der Strahl auf ein weißes Blatt fällt. Was erscheint auf dem Blatt?",
+    "explanation": "Der Wasserkeil über dem Spiegel wirkt wie ein Prisma! Er bricht die verschiedenen Farben des weißen Lichts unterschiedlich stark und fächert es in einen echten Mini-Regenbogen auf.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Licht",
+      "Spiegel",
+      "Optik",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Nur reines grünes Licht",
+      "Ein schwarzer Schattenpunkt",
+      "Gar kein Licht, weil Wasser alles verschluckt",
+      "Ein kleiner Regenbogen aus bunten Spektralfarben"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "exp-023",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Chemie-Experiment: Du füllst Essig in eine Flasche, gibst Backpulver in einen unaufgeblasenen Luftballon, stülpst ihn über den Flaschenhals und lässt das Pulver hineinrieseln. Was passiert?",
+    "explanation": "Die Säure im Essig reagiert mit dem Natron im Backpulver und setzt blitzschnell Kohlenstoffdioxid (CO2) frei – das Gas braucht viel mehr Platz und bläst den Ballon auf!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Chemie",
+      "Gase",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Es schäumt kräftig und der Ballon bläst sich wie von Zauberhand auf",
+      "Die Flüssigkeit gefriert sofort zu Eis",
+      "Es passiert gar nichts, weil Essig Backpulver auflöst ohne Gas",
+      "Der Ballon zieht sich in die Flasche hinein"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "exp-024",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Schall-Experiment: Du baust ein Bechertelefon aus zwei Joghurtbechern und einer langen Schnur. Wann hörst du die Stimme am anderen Ende am deutlichsten?",
+    "explanation": "Feste Körper leiten Schallschwingungen super weiter – aber nur, wenn die Schnur straff gespannt ist! Hängt sie durch oder fasst sie jemand an, werden die feinen Schwingungen sofort gedämpft.",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Schall",
+      "Akustik",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Wenn die Schnur ganz straff gespannt ist und nirgends anstößt",
+      "Wenn die Schnur ganz locker auf dem Boden durchhängt",
+      "Wenn die Schnur komplett nass ist und locker liegt",
+      "Wenn du die Schnur in der Mitte mit der Hand festhältst"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "exp-025",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Luftdruck-Experiment: Du legst zwei leere Getränkedosen parallel im Abstand von etwa 2 Zentimetern auf den Tisch und pustest mit einem Strohhalm kräftig genau durch den Spalt zwischen ihnen. Was geschieht?",
+    "explanation": "Das ist der Bernoulli-Effekt! Schnell strömende Luft zwischen den Dosen hat einen niedrigeren Druck als die ruhige Luft außen – deshalb drückt die Außenluft beide Dosen zusammen. Nach demselben Prinzip entsteht Auftrieb am Flugzeugflügel und am Windrad!",
+    "difficulty": "hard",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Luftdruck",
+      "Physik",
+      "Windkraft",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Beide Dosen heben senkrecht in die Luft ab",
+      "Die Dosen rollen weit voneinander weg",
+      "Die Dosen rollen überraschenderweise aufeinander zu und stoßen zusammen",
+      "Nur die rechte Dose bewegt sich"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "exp-026",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Klima-Experiment: Du stellst zwei baugleiche Gläser mit Thermometer in die Sonne – eines bleibt offen, das andere deckst du mit einer klaren Glasscheibe ab. Was zeigen die Thermometer nach 15 Minuten?",
+    "explanation": "Die Sonnenstrahlen dringen durch das Glas und erwärmen Boden und Luft darin. Die aufsteigende Wärme kann aber nicht entweichen – ein einfaches Modell dafür, wie ein Gewächshaus funktioniert.",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Klimaschutz",
+      "Wärme",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Im abgedeckten Glas sinkt die Temperatur unter Zimmertemperatur",
+      "Beide Gläser bleiben exakt gleich warm",
+      "Das abgedeckte Glas ist spürbar wärmer – wie in einem Treibhaus",
+      "Das offene Glas ist deutlich wärmer"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "exp-027",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Trägheits-Experiment: Du legst eine glatte Spielkarte auf ein leeres Trinkglas, stellst eine 1-Euro-Münze genau in die Mitte der Karte und schnippst die Karte seitlich blitzschnell weg. Wo landet die Münze?",
+    "explanation": "Wegen ihrer Trägheit möchte die schwere Münze an ihrem Platz bleiben. Zieht oder schnippst du die glatte Karte schnell genug weg, reicht die Reibung nicht aus – und die Schwerkraft zieht die Münze geradewegs ins Glas!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Physik",
+      "Trägheit",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Das Glas kippt immer um",
+      "Die Münze fällt senkrecht genau ins Glas hinein",
+      "Die Münze fliegt zusammen mit der Karte quer durchs Zimmer",
+      "Die Münze bleibt kurz in der Luft schweben"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "exp-028",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Alltags-Experiment: Du schneidest einen Apfel in zwei Hälften. Eine Hälfte beträufelst du sofort mit frischem Zitronensaft, die andere lässt du unbehandelt liegen. Was siehst du nach 30 Minuten?",
+    "explanation": "An der Luft reagiert Sauerstoff mit Enzymen im Apfel und färbt ihn braun (Oxidation). Das Vitamin C und die Säure im Zitronensaft bremsen diese Reaktion stark ab!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Chemie",
+      "Alltag",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Die Hälfte mit Zitronensaft wird sofort pechschwarz",
+      "Beide Hälften verfärben sich exakt gleich stark braun",
+      "Die Hälfte mit Zitronensaft bleibt deutlich heller und frischer",
+      "Die unbehandelte Hälfte wird leuchtend grün"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "exp-029",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Schätzfrage: Welche Höchstgeschwindigkeit (in km/h) erreicht ein Gepard – das schnellste Landtier der Erde – bei einem kurzen Sprint ungefähr?",
+    "explanation": "Ein Gepard beschleunigt schneller als viele Sportwagen und schafft im kurzen Sprint bis zu 110 km/h (manche Messungen liegen zwischen 100 und 115 km/h) – allerdings nur für wenige hundert Meter!",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Tiere",
+      "Rekorde",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "km/h",
+    "minRange": 40,
+    "maxRange": 180,
+    "correctValue": 110,
+    "tolerancePercent": 15
+  },
+  {
+    "id": "exp-030",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Schätzfrage zum Umweltschutz: Wie viele Jahre dauert es in der Natur ungefähr, bis eine weggeworfene Plastikflasche (PET) vollständig zersetzt ist?",
+    "explanation": "Eine PET-Flasche braucht schätzungsweise rund 450 Jahre, bis sie zerfallen ist – und selbst dann bleibt winziges Mikroplastik zurück. Pfandflaschen und Mehrweg helfen der Umwelt enorm!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Klimaschutz",
+      "Umwelt",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "Jahre",
+    "minRange": 50,
+    "maxRange": 1000,
+    "correctValue": 450,
+    "tolerancePercent": 20
+  },
+  {
     "id": "schaetz-001",
     "category": "SCHAETZEN_LOGIK",
     "question": "Schätzfrage: Wie viele Kilometer lang ist der Rhein von seiner Quelle in den Schweizer Alpen bis zur Mündung in die Nordsee ungefähr?",
@@ -1193,6 +2631,339 @@
       "Exakt 25 %"
     ],
     "correctIndex": 1
+  },
+  {
+    "id": "schaetz-013",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Logik-Knobelei: Ein Teich ist mit Seerosen bedeckt, deren Fläche sich jeden einzelnen Tag verdoppelt. Nach genau 20 Tagen ist der ganze Teich komplett bedeckt. An welchem Tag war der Teich genau halb bedeckt?",
+    "explanation": "Rückwärts denken hilft sofort! Wenn sich die Fläche jeden Tag verdoppelt und am 20. Tag 100 % voll ist, muss sie genau einen Tag vorher – also am 19. Tag – bei 50 % gewesen sein!",
+    "difficulty": "hard",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Logik",
+      "Mathe",
+      "Rätsel"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Am 10. Tag",
+      "Am 15. Tag",
+      "Am 18. Tag",
+      "Am 19. Tag"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "schaetz-014",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Mathe-Klassiker: Ein Tennisschläger und ein Tennisball kosten zusammen 110 Euro. Der Schläger kostet genau 100 Euro mehr als der Ball. Wie viel kostet der Tennisball?",
+    "explanation": "Fast jeder ruft spontan 10 Euro – aber dann würde der Schläger 110 Euro kosten und beides zusammen 120 Euro! Richtig ist: Ball = 5 Euro, Schläger = 105 Euro (Differenz genau 100 Euro, Summe 110 Euro).",
+    "difficulty": "hard",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Logik",
+      "Mathe"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "1 Euro",
+      "5 Euro",
+      "10 Euro",
+      "15 Euro"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "schaetz-015",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Zahlen-Logik: Welche dieser Zahlen ist eine echte Primzahl (also nur durch 1 und durch sich selbst ohne Rest teilbar)?",
+    "explanation": "21 = 3 × 7, 27 = 3 × 9 und 33 = 3 × 11 – alle drei sind zusammengesetzte Zahlen. Nur 29 hat außer 1 und 29 keine weiteren Teiler!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Mathe",
+      "Zahlen"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "21",
+      "27",
+      "29",
+      "33"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "schaetz-016",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Rätsel: In einer dunklen Schublade liegen lose 10 blaue und 10 gelbe Socken. Wie viele Socken musst du im Dunkeln mindestens herausholen, um garantiert ein gleichfarbiges Paar zu haben?",
+    "explanation": "Nach dem Schubfachprinzip reichen schon 3 Socken! Selbst wenn die ersten beiden verschieden sind (1 blau, 1 gelb), passt die dritte Socke garantiert zu einer der beiden Farben.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Logik",
+      "Rätsel"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "2 Socken",
+      "3 Socken",
+      "10 Socken",
+      "11 Socken"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "schaetz-017",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Knobelei: Lisa ist größer als Tom, und Mia ist kleiner als Tom. Ben ist größer als Lisa. Wer von den vier Kindern ist am kleinsten?",
+    "explanation": "Sortiert von groß nach klein ergibt sich eindeutig: Ben > Lisa > Tom > Mia. Damit ist Mia sicher die Kleinste!",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Logik",
+      "Kombinieren"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Ben",
+      "Mia",
+      "Tom",
+      "Lisa"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "schaetz-018",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Geometrie-Blick: Wie viele einzelne Ecken und wie viele gleich große quadratische Flächen besitzt ein normaler Spielwürfel?",
+    "explanation": "Ein Würfel hat 6 quadratische Flächen, 8 Ecken und 12 gleich lange Kanten. Tipp für Schnellraterunden: Gegenüberliegende Augenzahlen ergeben bei echten Würfeln immer zusammen 7!",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Mathe",
+      "Geometrie"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "12 Ecken und 6 Flächen",
+      "8 Ecken und 4 Flächen",
+      "8 Ecken und 6 Flächen",
+      "6 Ecken und 8 Flächen"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "schaetz-019",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Zahlenreihe: Welche Zahl fehlt am Ende dieser Musterfolge? 3 – 6 – 12 – 24 – 48 – ?",
+    "explanation": "Jede Zahl wird genau verdoppelt (× 2): 48 × 2 = 96. Solches Wachstum nennt man in der Mathematik exponentielles Wachstum!",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Logik",
+      "Mathe"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "72",
+      "84",
+      "96",
+      "100"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "schaetz-020",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Papier-Experiment: Du nimmst einen langen Papierstreifen, drehst ein Ende genau einmal halb herum (180 Grad), klebst beide Enden zu einer Schleife (Möbiusband) zusammen und schneidest das Band danach genau in der Mitte entlang durch. Was erhältst du?",
+    "explanation": "Das berühmte Möbiusband hat nur eine einzige Fläche und eine einzige Kante! Schneidest du es in der Mitte entlang auf, zerfällt es verblüffenderweise nicht in zwei Teile, sondern wird zu einem doppelt so langen Ring!",
+    "difficulty": "hard",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Mathe",
+      "Geometrie",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Drei ineinander verkettete Ringe",
+      "Vier einzelne kurze Papierstücke",
+      "Einen einzigen, doppelt so großen Ring",
+      "Zwei völlig getrennte kleine Ringe"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "schaetz-021",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Würfel-Experiment: Du wirfst zwei normale sechsseitige Spielwürfel gleichzeitig und addierst beide Augenzahlen. Welche Summe taucht bei sehr vielen Würfen statistisch am häufigsten auf?",
+    "explanation": "Die 2 (nur 1+1) und die 12 (nur 6+6) gehen jeweils nur auf eine Art. Die 7 dagegen hat 6 verschiedene Kombinationen (1+6, 2+5, 3+4, 4+3, 5+2, 6+1) und gewinnt darum haushoch – super nützlich bei Brettspielen wie ‚Siedler von Catan‘!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Mathe",
+      "Wahrscheinlichkeit",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Die 7",
+      "Die 12",
+      "Alle Summen von 2 bis 12 sind exakt gleich häufig",
+      "Die 2"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "schaetz-022",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Schätzfrage: Wie viele Kilometer beträgt der Umfang unserer Erde genau am Äquator ungefähr?",
+    "explanation": "Der Erdumfang am Äquator beträgt ziemlich genau 40.075 Kilometer – ein Flugzeug mit 800 km/h bräuchte ohne Pause rund 50 Stunden für eine Weltumrundung!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Erdkunde",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "km",
+    "minRange": 10000,
+    "maxRange": 80000,
+    "correctValue": 40075,
+    "tolerancePercent": 15
+  },
+  {
+    "id": "schaetz-023",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Schätzfrage: Wie viele Kilometer Luftlinie liegen ungefähr zwischen Hamburg im Norden und München im Süden Deutschlands?",
+    "explanation": "Die Luftlinie zwischen Hamburg und München beträgt rund 612 Kilometer – mit dem Auto über die Autobahn sind es wegen der Kurven und Streckenführung knapp 780 Kilometer.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Deutschland",
+      "Geografie",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "km",
+    "minRange": 200,
+    "maxRange": 1200,
+    "correctValue": 612,
+    "tolerancePercent": 15
+  },
+  {
+    "id": "schaetz-024",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Schätzfrage: Wie viele Zähne hat das vollständige bleibende Gebiss eines erwachsenen Menschen (inklusive aller vier Weisheitszähne)?",
+    "explanation": "Ein vollständiges Erwachsenengebiss umfasst 32 Zähne (16 oben und 16 unten). Das Milchgebiss kleiner Kinder hat dagegen nur 20 Zähne!",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Mensch",
+      "Biologie",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "Zähne",
+    "minRange": 16,
+    "maxRange": 50,
+    "correctValue": 32,
+    "tolerancePercent": 12
+  },
+  {
+    "id": "schaetz-025",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Schätzfrage: Wie viele Stunden hat eine komplette Woche (7 Tage) insgesamt?",
+    "explanation": "7 Tage × 24 Stunden ergeben genau 168 Stunden pro Woche (Rechentrick: 7 × 20 = 140 plus 7 × 4 = 28 → 168!).",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Mathe",
+      "Zeit",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "Stunden",
+    "minRange": 80,
+    "maxRange": 300,
+    "correctValue": 168,
+    "tolerancePercent": 10
+  },
+  {
+    "id": "schaetz-026",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Schätzfrage: Wie viele Tausend Kilometer ist der Mond im Durchschnitt von der Erde entfernt?",
+    "explanation": "Der Mond kreist im Schnitt rund 384.000 Kilometer von uns entfernt – dazwischen würden sogar alle anderen sieben Planeten unseres Sonnensystems nebeneinander hineinpassen!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Weltraum",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "Tsd. km",
+    "minRange": 100,
+    "maxRange": 800,
+    "correctValue": 384,
+    "tolerancePercent": 15
+  },
+  {
+    "id": "schaetz-027",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Schätzfrage: Wie viele Kilogramm wiegt ein ausgewachsener Afrikanischer Elefantenbulle im Durchschnitt ungefähr?",
+    "explanation": "Ausgewachsene Afrikanische Elefantenbullen bringen im Schnitt rund 5.000 bis 6.000 Kilogramm auf die Waage – so viel wie drei bis vier voll beladene Pkw!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Tiere",
+      "Rekorde",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "kg",
+    "minRange": 1500,
+    "maxRange": 10000,
+    "correctValue": 5500,
+    "tolerancePercent": 20
+  },
+  {
+    "id": "schaetz-028",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Schätzfrage: Aus wie vielen einzelnen Muskeln besteht der menschliche Körper ungefähr insgesamt?",
+    "explanation": "Rund 650 Skelettmuskeln bewegen unseren Körper – allein zum Lächeln arbeiten etwa 17 Muskeln zusammen, während Stirnrunzeln deutlich mehr braucht!",
+    "difficulty": "hard",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Mensch",
+      "Biologie",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "Muskeln",
+    "minRange": 150,
+    "maxRange": 1200,
+    "correctValue": 650,
+    "tolerancePercent": 20
+  },
+  {
+    "id": "schaetz-029",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Schätzfrage zum Alltag: Wie viele Liter Trinkwasser verbraucht eine Person in Deutschland im Durchschnitt pro Tag (für Duschen, WC, Waschen, Kochen)?",
+    "explanation": "Im Schnitt verbraucht jeder Mensch in Deutschland rund 123 Liter Wasser am Tag – über 60 % davon gehen allein fürs Duschen/Baden und die Toilettenspülung drauf, nur rund 4 % zum Trinken und Kochen.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Alltag",
+      "Umwelt",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "Liter",
+    "minRange": 30,
+    "maxRange": 300,
+    "correctValue": 123,
+    "tolerancePercent": 20
   },
   {
     "id": "sport-001",
@@ -1434,6 +3205,334 @@
     "tolerancePercent": 12
   },
   {
+    "id": "sport-013",
+    "category": "SPORT_FREIZEIT",
+    "question": "Wie viele Jahre liegen regulär zwischen zwei Olympischen Sommerspielen?",
+    "explanation": "Seit der Antike zählt der vierjährige Abstand als eine ‚Olympiade‘. Seit 1994 wechseln sich Sommer- und Winterspiele im Zweijahres-Rhythmus ab, aber jedes Event findet alle 4 Jahre statt.",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Olympia",
+      "Sport"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "2 Jahre",
+      "3 Jahre",
+      "4 Jahre",
+      "5 Jahre"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "sport-014",
+    "category": "SPORT_FREIZEIT",
+    "question": "In welcher olympischen Sportart versuchen Teams, schwere geschliffene Granitsteine über Eis genau in ein Zielhaus zu schieben und dabei mit Besen das Eis zu wischen?",
+    "explanation": "Durch kräftiges Wischen mit den Curling-Besen schmilzt die oberste Eis-Mikroschicht minimal an – dadurch gleitet der fast 20 kg schwere Stein weiter und ändert sanft seine Kurve!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Wintersport",
+      "Olympia",
+      "Physik"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Curling",
+      "Bobfahren",
+      "Eisschnelllauf",
+      "Eishockey"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "sport-015",
+    "category": "SPORT_FREIZEIT",
+    "question": "Wie nennt man beim Schwimmen die schnellste der vier olympischen Schwimmarten, bei der die Arme abwechselnd über Wasser nach vorn schwingen?",
+    "explanation": "Kraul ist die schnellste und strömungsgünstigste Technik – deshalb schwimmen bei den ‚Freistil‘-Rennen praktisch alle Athletinnen und Athleten im Kraulstil.",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Schwimmen",
+      "Olympia"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Kraulschwimmen (Freistil)",
+      "Rückenschwimmen",
+      "Seitenschwimmen",
+      "Brustschwimmen"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "sport-016",
+    "category": "SPORT_FREIZEIT",
+    "question": "Wie viele Spielerinnen oder Spieler einer Handballmannschaft stehen regulär gleichzeitig auf dem Feld (inklusive Torwart)?",
+    "explanation": "Im Hallenhandball spielen 6 Feldspielerinnen bzw. Feldspieler plus 1 Person im Tor – also 7 pro Mannschaft, deutlich kleiner als beim Fußball, damit das Spiel blitzschnell bleibt!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Handball",
+      "Regeln"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "5",
+      "7",
+      "9",
+      "11"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "sport-017",
+    "category": "SPORT_FREIZEIT",
+    "question": "Welcher Nährstoff in Lebensmitteln wie Vollkornbrot, Haferflocken und Nudeln liefert unseren Muskeln beim Sport am schnellsten verfügbare Energie?",
+    "explanation": "Kohlenhydrate werden im Körper in Glukose umgewandelt und in Muskeln und Leber als Glykogen gespeichert – der wichtigste Treibstoff für Ausdauer und Konzentration!",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Ernährung",
+      "Körper",
+      "Sport"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Salz",
+      "Vitamine",
+      "Wasser",
+      "Kohlenhydrate"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "sport-018",
+    "category": "SPORT_FREIZEIT",
+    "question": "Warum schwitzt unser Körper beim Laufen oder Fahrradfahren besonders stark?",
+    "explanation": "Verdunstungskälte ist ein genialer Trick der Natur: Wenn Schweiß auf der Haut verdunstet, kühlt er das Blut dicht unter der Haut ab – darum ist Trinken beim Sport so wichtig!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Körper",
+      "Sport",
+      "Biologie"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Um überschüssiges Wasser loszuwerden, weil wir sonst zu schwer werden",
+      "Damit die Muskeln geschmeidiger aneinander vorbeirutschen",
+      "Weil sich beim Sport die Knochen erhitzen",
+      "Weil der verdunstende Schweiß der Haut Wärme entzieht und uns wie eine natürliche Klimaanlage abkühlt"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "sport-019",
+    "category": "SPORT_FREIZEIT",
+    "question": "Was bedeutet der Begriff „Fair Play“ im Sport am treffendsten?",
+    "explanation": "Zum Fair Play gehört zum Beispiel, den Ball ins Aus zu spielen, wenn sich jemand verletzt hat, oder ein eigenes Foul ehrlich zuzugeben.",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Sport",
+      "Fairplay"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Dass jedes Spiel unentschieden enden muss",
+      "Dass der Schiedsrichter gar keine Regeln anwendet",
+      "Dass man Regeln achtet, Gegnerinnen und Gegner respektiert und ehrlich spielt – auch wenn niemand hinschaut",
+      "Dass man niemals ein Tor schießen darf"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "sport-020",
+    "category": "SPORT_FREIZEIT",
+    "question": "Welche Sportart zählt in der Leichtathletik zu den sogenannten „Mehrkämpfen“, bei denen eine Person an zwei Tagen gleich 7 verschiedene Disziplinen (Frauen) bzw. 10 Disziplinen (Männer) absolviert?",
+    "explanation": "Sieben- und Zehnkämpferinnen bzw. -kämpfer gelten als die Allrounder der Leichtathletik: Sie müssen sprinten, hoch und weit springen, werfen, stoßen und am Ende noch Mittelstrecke laufen!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Leichtathletik",
+      "Olympia"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Hürdensprint",
+      "Staffellauf",
+      "Hindernislauf",
+      "Siebenkampf und Zehnkampf"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "sport-021",
+    "category": "SPORT_FREIZEIT",
+    "question": "In welcher bekannten Sportart fliegt der Spielball – genauer gesagt ein Federball – direkt nach dem Schmetterschlag der Profis über 400 km/h schnell, bremst aber durch die Federn sofort stark ab?",
+    "explanation": "Badminton hält den absoluten Geschwindigkeitsrekord bei Rückschlagsportarten (über 500 km/h im Spitzensport direkt nach dem Treffpunkt) – der kleine Federkorb bremst ihn jedoch blitzschnell wieder herunter.",
+    "difficulty": "hard",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Badminton",
+      "Rekorde",
+      "Sport"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Badminton",
+      "Golf",
+      "Tischtennis",
+      "Squash"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "sport-022",
+    "category": "SPORT_FREIZEIT",
+    "question": "Welche wichtige Sicherheitsregel gilt beim Fahrradfahren im Straßenverkehr für die Sichtbarkeit im Dunkeln?",
+    "explanation": "Weiß vorn und Rot hinten (plus Speichen- und Pedalreflektoren) zeigen Autos sofort, ob du auf sie zufährst oder vor ihnen herfährst – ein echter Lebensretter!",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Fahrrad",
+      "Freizeit",
+      "Sicherheit"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Ein weißer Scheinwerfer vorn, ein rotes Rücklicht hinten sowie Reflektoren an Pedalen und Rädern sind Pflicht",
+      "Nur hinten ein rotes Licht reicht völlig aus",
+      "Im Dunkeln darf man ausschließlich ohne Licht auf dem Gehweg fahren",
+      "Die Farbe der Fahrradlichter kann man frei wählen"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "sport-023",
+    "category": "SPORT_FREIZEIT",
+    "question": "Körper-Experiment: Du stellst dich mit dem Rücken und den Fersen press an eine Wand und versuchst, dich nach vorn zu bücken, um deine Zehenspitzen zu berühren – ohne die Knie zu beugen. Was passiert?",
+    "explanation": "Normalerweise schieben wir beim Bücken automatisch das Gesäß nach hinten, damit unser Körperschwerpunkt über den Füßen bleibt. Die Wand verhindert diesen Ausgleich – schwupps, kippt man nach vorn!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Körper",
+      "Physik",
+      "Schwerpunkt",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Es gelingt viel leichter als mitten im Raum",
+      "Du verlierst sofort das Gleichgewicht und kippst nach vorn weg",
+      "Du bleibst fest an der Wand kleben",
+      "Deine Arme werden plötzlich länger"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "sport-024",
+    "category": "SPORT_FREIZEIT",
+    "question": "Reaktions-Experiment: Eine Partnerin hält ein 30-cm-Lineal senkrecht an der oberen Spitze zwischen deinen leicht geöffneten Fingern (bei 0 cm) und lässt es ohne Vorwarnung los. Warum fängst du es nie sofort bei 0 cm?",
+    "explanation": "Reize wandern blitzschnell über Nerven ins Gehirn und zurück in die Hand, aber die rund 200 Millisekunden Reaktionszeit reichen beim freien Fall schon für knapp 20 Zentimeter Fallstrecke – genau wie beim Startschuss im 100-m-Sprint!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Körper",
+      "Sport",
+      "Reaktion",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Weil das Lineal magnetisch angezogen wird",
+      "Weil Augen, Gehirn und Handmuskeln zusammen etwa 0,2 Sekunden Reaktionszeit brauchen – in der Zeit fällt das Lineal schon 15 bis 20 cm tief",
+      "Weil Finger unter 10 Zentimeter nicht greifen können",
+      "Weil Luftwiderstand das Lineal schneller macht"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "sport-025",
+    "category": "SPORT_FREIZEIT",
+    "question": "Dreh-Experiment: Du sitzt auf einem gut geölten Bürodrehstuhl, drehst dich mit weit ausgestreckten Armen an und ziehst die Arme plötzlich ganz eng an deinen Körper heran. Was geschieht?",
+    "explanation": "Das ist die Drehimpulserhaltung! Ziehst du die Masse (deine Arme) näher an die Drehachse heran, steigt die Drehgeschwindigkeit sprunghaft an – streckst du sie wieder aus, wirst du wieder langsamer.",
+    "difficulty": "hard",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Sport",
+      "Physik",
+      "Eiskunstlauf",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Deine Geschwindigkeit verändert sich überhaupt nicht",
+      "Du drehst dich auf einmal deutlich schneller – genau wie Eiskunstläuferinnen bei einer Pirouette",
+      "Deine Drehrichtung kehrt sich schlagartig um",
+      "Du bremst sofort vollständig ab"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "sport-026",
+    "category": "SPORT_FREIZEIT",
+    "question": "Schätzfrage: Wie viele Meter lang ist genau eine komplette Runde auf der innersten Bahn einer offiziellen Leichtathletik-Laufbahn im Stadion?",
+    "explanation": "Eine Stadionrunde auf Bahn 1 misst exakt 400 Meter (zwei Geraden und zwei Kurven) – für 10.000 Meter müssen die Profis also ganze 25 Runden drehen!",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Leichtathletik",
+      "Olympia",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "m",
+    "minRange": 100,
+    "maxRange": 800,
+    "correctValue": 400,
+    "tolerancePercent": 10
+  },
+  {
+    "id": "sport-027",
+    "category": "SPORT_FREIZEIT",
+    "question": "Schätzfrage: Wie viele Meter lang ist ein offizielles olympisches Schwimmbecken (Langbahn) von Beckenrand zu Beckenrand?",
+    "explanation": "Ein olympisches Becken ist exakt 50 Meter lang (und mindestens 2 Meter tief). In vielen Hallenbädern gibt es dagegen 25-Meter-Kurzbahnbecken.",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Schwimmen",
+      "Olympia",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "m",
+    "minRange": 15,
+    "maxRange": 120,
+    "correctValue": 50,
+    "tolerancePercent": 15
+  },
+  {
+    "id": "sport-028",
+    "category": "SPORT_FREIZEIT",
+    "question": "Schätzfrage: Wie hoch ist ein reguläres großes Fußballtor vom Rasen bis zur Unterkante der Querlatte (in Zentimetern)?",
+    "explanation": "Ein reguläres Fußballtor ist genau 2,44 Meter (244 cm) hoch und 7,32 Meter breit – die krummen Meter-Werte stammen aus England: exakt 8 Fuß hoch und 8 Yards breit!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Fußball",
+      "Regeln",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "cm",
+    "minRange": 120,
+    "maxRange": 400,
+    "correctValue": 244,
+    "tolerancePercent": 12
+  },
+  {
     "id": "quiz-001",
     "category": "WISSEN_QUIZ",
     "question": "Welcher Planet in unserem Sonnensystem hat die meisten bekannten Monde?",
@@ -1672,5 +3771,372 @@
     "maxRange": 600,
     "correctValue": 365,
     "tolerancePercent": 10
+  },
+  {
+    "id": "quiz-013",
+    "category": "WISSEN_QUIZ",
+    "question": "Welches ist der flächenmäßig kleinste anerkannte Staat der Erde?",
+    "explanation": "Die Vatikanstadt mitten in Rom ist nur 0,44 Quadratkilometer groß – kleiner als viele Stadtparks – und trotzdem ein eigener Staat mit eigener Post und Polizei.",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Erdkunde",
+      "Rekorde",
+      "Europa"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "San Marino",
+      "Vatikanstadt",
+      "Liechtenstein",
+      "Monaco"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "quiz-014",
+    "category": "WISSEN_QUIZ",
+    "question": "Wie heißt der kleinste Planet in unserem Sonnensystem, der gleichzeitig der Sonne am nächsten kreist?",
+    "explanation": "Merkur ist der kleinste der acht Planeten und braucht nur 88 Erdtage für eine Runde um die Sonne. Pluto zählt seit 2006 offiziell zu den Zwergplaneten.",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Weltraum",
+      "Planeten"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Pluto",
+      "Venus",
+      "Mars",
+      "Merkur"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "quiz-015",
+    "category": "WISSEN_QUIZ",
+    "question": "Welches Meer liegt zwischen Europa und Afrika und ist über die Straße von Gibraltar mit dem Atlantik verbunden?",
+    "explanation": "Das Mittelmeer grenzt gleich an drei Kontinente: Europa im Norden, Afrika im Süden und Asien im Osten.",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Erdkunde",
+      "Meere"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Das Schwarze Meer",
+      "Das Mittelmeer",
+      "Das Rote Meer",
+      "Die Nordsee"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "quiz-016",
+    "category": "WISSEN_QUIZ",
+    "question": "Woher stammt die deutsche Redewendung „jemandem einen Bären aufbinden“?",
+    "explanation": "Sprachforscher vermuten, dass ‚Bär‘ hier gar nichts mit dem Tier zu tun hat, sondern vom alten Wort ‚Bar‘ für eine schwere Last stammt – wer jemandem einen Bären aufbindet, tischt ihm also eine dicke Lüge auf.",
+    "difficulty": "hard",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Sprache",
+      "Redewendungen"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Vom Bärenfell auf mittelalterlichen Burgen",
+      "Von der Sternenkarte des Großen Bären",
+      "Von einem alten Wort für ‚Last‘ (‚Bar‘), die jemandem aufgepackt wird",
+      "Von Zirkusbären im 19. Jahrhundert"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "quiz-017",
+    "category": "WISSEN_QUIZ",
+    "question": "Wie heißt die Hauptstadt unseres Nachbarlandes Schweiz? (Achtung, knifflig!)",
+    "explanation": "Bern ist die Bundesstadt und der Regierungssitz der Schweiz – obwohl Zürich deutlich mehr Einwohnerinnen und Einwohner hat.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Erdkunde",
+      "Hauptstädte",
+      "Europa"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Genf",
+      "Basel",
+      "Zürich",
+      "Bern"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "quiz-018",
+    "category": "WISSEN_QUIZ",
+    "question": "Fake oder No Fake? „Bananen wachsen in Wirklichkeit an großen Stauden (Kräutern) und botanisch gesehen sind sie Beeren.“",
+    "explanation": "No Fake! Der sogenannte Stamm der Banane besteht nur aus fest gerollten Blattscheiden, nicht aus Holz. Botanisch zählt die Banane tatsächlich zu den Beeren – die Erdbeere dagegen ist eine Sammelnussfrucht!",
+    "difficulty": "hard",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Fake oder No Fake",
+      "Natur",
+      "Wissen"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Fake – Bananen sind Steinfrüchte von Palmen",
+      "Fake – Bananen sind Nüsse von Laubbäumen",
+      "No Fake – Bananenstauden haben keinen Holzstamm und die Frucht ist botanisch eine Beere",
+      "Fake – nur Erdbeeren sind echte Beeren"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "quiz-019",
+    "category": "WISSEN_QUIZ",
+    "question": "Welches deutsche Bundesland ist flächenmäßig das größte?",
+    "explanation": "Bayern ist mit rund 70.550 Quadratkilometern das größte Bundesland Deutschlands – gefolgt von Niedersachsen und Baden-Württemberg auf Platz 3.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Deutschland",
+      "Erdkunde"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Niedersachsen",
+      "Nordrhein-Westfalen",
+      "Bayern",
+      "Baden-Württemberg"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "quiz-020",
+    "category": "WISSEN_QUIZ",
+    "question": "Welcher Ozean bedeckt fast ein Drittel der gesamten Erdoberfläche und ist damit der größte und tiefste Ozean?",
+    "explanation": "Der Pazifik (Stiller Ozean) ist größer als alle Kontinente der Erde zusammen! Sein Name bedeutet ‚friedlich‘, weil der Seefahrer Magellan dort zufällig sehr ruhiges Wetter antraf.",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Erdkunde",
+      "Meere",
+      "Rekorde"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Der Pazifische Ozean",
+      "Der Indische Ozean",
+      "Der Atlantische Ozean",
+      "Der Arktische Ozean"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "quiz-021",
+    "category": "WISSEN_QUIZ",
+    "question": "Welche Sprache sprechen weltweit die meisten Menschen als Muttersprache?",
+    "explanation": "Über 900 Millionen Menschen sprechen Mandarin-Chinesisch als Muttersprache. Englisch liegt dagegen bei den Gesamtzahlen (inklusive Zweitsprache) ganz vorn.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Sprache",
+      "Weltwissen"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Spanisch",
+      "Englisch",
+      "Hindi",
+      "Mandarin-Chinesisch"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "quiz-022",
+    "category": "WISSEN_QUIZ",
+    "question": "Fake oder No Fake? „Auf dem Planeten Venus dauert ein einziger Venustag (eine Drehung um die eigene Achse) länger als ein ganzes Venusjahr.“",
+    "explanation": "No Fake! Die Venus braucht rund 243 Erdtage für eine Drehung um sich selbst, umrundet die Sonne aber schon in etwa 225 Erdtagen – und dreht sich dabei andersherum als fast alle anderen Planeten.",
+    "difficulty": "hard",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Fake oder No Fake",
+      "Weltraum",
+      "Planeten"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Fake – ein Tag ist auf jedem Planeten kürzer als ein Jahr",
+      "Fake – die Venus dreht sich gar nicht",
+      "No Fake – die Venus dreht sich extrem langsam und sogar rückwärts",
+      "Fake – ein Venustag dauert genau 12 Stunden"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "quiz-023",
+    "category": "WISSEN_QUIZ",
+    "question": "Wie nennt man in der Geografie die imaginäre Linie auf dem Globus, die die Erde in Nord- und Südhalbkugel teilt?",
+    "explanation": "Der Äquator liegt genau auf 0 Grad Breite. Der Nullmeridian teilt die Erde dagegen von Nord nach Süd in eine östliche und westliche Hälfte.",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Erdkunde",
+      "Globus"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Äquator",
+      "Nullmeridian",
+      "Wendekreis",
+      "Polarkreis"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "quiz-024",
+    "category": "WISSEN_QUIZ",
+    "question": "Welcher dieser Vögel kann zwar nicht fliegen, dafür aber im Wasser wie ein kleiner Torpedo tauchen und schwimmen?",
+    "explanation": "Pinguine haben ihre Flügel im Laufe der Evolution zu kräftigen Flossen umgebildet – Kaiserpinguine können damit über 500 Meter tief tauchen!",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Tiere",
+      "Weltwissen"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Der Mauersegler",
+      "Der Pinguin",
+      "Der Kolibri",
+      "Der Albatros"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "quiz-025",
+    "category": "WISSEN_QUIZ",
+    "question": "Warum gibt es auf der Erde überhaupt verschiedene Zeitzonen?",
+    "explanation": "Da die Erde sich in 24 Stunden einmal um 360 Grad dreht, wandert der Sonnenhöchststand pro Stunde um 15 Längengrade weiter – darum ist es in Tokio schon Abend, wenn wir erst mittags essen.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Erdkunde",
+      "Zeit",
+      "Weltraum"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Weil jedes Land seine eigene Uhrgeschwindigkeit festlegt",
+      "Weil die Sommerzeit in Europa früher erfunden wurde",
+      "Weil der Mond die Uhren je nach Entfernung bremst",
+      "Weil sich die Erde um ihre Achse dreht und die Sonne überall zu einer anderen Zeit am höchsten steht"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "quiz-026",
+    "category": "WISSEN_QUIZ",
+    "question": "Kompass-Experiment: Du legst einen echten Taschenkompass auf den Tisch und näherst dich ihm von der Seite mit einem kleinen Stabmagneten. Was passiert mit der Kompassnadel?",
+    "explanation": "Ein Kompass reagiert einfach auf das stärkste Magnetfeld in seiner Nähe. Normalerweise ist das das schwache Erdmagnetfeld – ein Magnet direkt daneben ist aber viel stärker und lenkt die Nadel ab!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Erdkunde",
+      "Magnetismus",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Sie bleibt starr nach Norden ausgerichtet",
+      "Sie dreht sich sofort zum nahen Magneten statt nach Norden",
+      "Sie beginnt sich dauerhaft im Kreis zu drehen",
+      "Sie verliert für immer ihren Magnetismus"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "quiz-027",
+    "category": "WISSEN_QUIZ",
+    "question": "Karten-Experiment: Du schälst eine Orange vorsichtig in einem Stück und versuchst, die runde Schale komplett flach ohne Risse auf den Tisch zu drücken. Was zeigt dieses Experiment über Weltkarten?",
+    "explanation": "Eine Kugeloberfläche lässt sich nicht ohne Verzerrung auf ein flaches Blatt Papier übertragen. Darum wirkt Grönland auf vielen Weltkarten fast so groß wie Afrika, obwohl Afrika rund 14-mal größer ist!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Erdkunde",
+      "Karten",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Nur die Pole bleiben flach, der Äquator verschwindet",
+      "Die Schale schrumpft auf die Hälfte ihrer Größe",
+      "Die Schale lässt sich mühelos glatt streichen",
+      "Die Schale reißt ein oder verformt sich – jede flache Weltkarte verzerrt deshalb Größen oder Formen"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "quiz-028",
+    "category": "WISSEN_QUIZ",
+    "question": "Schätzfrage: Wie viele Kilometer lang ist die Donau von ihrem Ursprung im Schwarzwald bis zur Mündung ins Schwarze Meer ungefähr?",
+    "explanation": "Die Donau ist rund 2.857 Kilometer lang und nach der Wolga der zweitlängste Fluss Europas – und sie beginnt mit Brigach und Breg direkt im Schwarzwald!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Erdkunde",
+      "Europa",
+      "Schwarzwald",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "km",
+    "minRange": 1000,
+    "maxRange": 5000,
+    "correctValue": 2857,
+    "tolerancePercent": 15
+  },
+  {
+    "id": "quiz-029",
+    "category": "WISSEN_QUIZ",
+    "question": "Schätzfrage: An wie viele verschiedene Nachbarländer grenzt Deutschland auf dem Festland direkt an?",
+    "explanation": "Deutschland hat genau 9 Nachbarländer: Dänemark, Polen, Tschechien, Österreich, die Schweiz, Frankreich, Luxemburg, Belgien und die Niederlande.",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Deutschland",
+      "Europa",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "Länder",
+    "minRange": 3,
+    "maxRange": 16,
+    "correctValue": 9,
+    "tolerancePercent": 12
+  },
+  {
+    "id": "quiz-030",
+    "category": "WISSEN_QUIZ",
+    "question": "Schätzfrage: Wie viele Meter unter dem Meeresspiegel liegt der Marianengraben, die tiefste bekannte Stelle aller Ozeane?",
+    "explanation": "Im Challengertief des Marianengrabens im Pazifik geht es knapp 11.000 Meter in die Tiefe – selbst der Mount Everest würde dort komplett unter Wasser verschwinden!",
+    "difficulty": "hard",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Erdkunde",
+      "Meere",
+      "Rekorde",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "m",
+    "minRange": 4000,
+    "maxRange": 16000,
+    "correctValue": 10984,
+    "tolerancePercent": 15
   }
 ]
