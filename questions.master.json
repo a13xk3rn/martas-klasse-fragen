@@ -1,1 +1,1676 @@
-[]
+[
+  {
+    "id": "tech-001",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Wofür steht das 'QR' im Namen des bekannten QR-Codes?",
+    "explanation": "QR-Codes wurden 1994 in Japan entwickelt, damit Kameras Informationen aus jedem Winkel blitzschnell auslesen können.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Digitales",
+      "Alltag"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Quick Response (schnelle Antwort)",
+      "Quality Raster (Qualitätsraster)",
+      "Quantum Reader (Quantenleser)",
+      "Quadrat-Regel"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "tech-002",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Mit welchen beiden Ziffern arbeitet das Binärsystem, in dem Computer intern alle Daten speichern?",
+    "explanation": "In winzigen elektronischen Schaltern bedeutet 0 einfach „Strom aus“ und 1 „Strom an“ – aus Milliarden solcher Bits entstehen Texte, Musik und Videos.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Informatik",
+      "Computer"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "1 und 2",
+      "0 und 9",
+      "0 und 1",
+      "1 und 10"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "tech-003",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Experiment: Du reibst einen aufgeblasenen Luftballon kräftig an einem Wollpullover und hältst ihn knapp über winzige Papierschnipsel. Was geschieht?",
+    "explanation": "Durch Reibung lädt sich der Ballon elektrostatisch auf. Diese elektrische Ladung zieht die leichten Papierschnipsel wie ein unsichtbarer Magnet an.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Elektrizität",
+      "Alltag",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Die Papierschnipsel werden weggeblasen",
+      "Die Papierschnipsel hüpfen hoch und bleiben am Ballon kleben",
+      "Der Ballon verliert sofort die ganze Luft",
+      "Die Papierschnipsel bewegen sich kein Stück"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "tech-004",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Woher weiß ein Navigationsgerät im Auto oder Smartphone auf wenige Meter genau, wo es sich auf der Erde befindet?",
+    "explanation": "GPS-Satelliten senden extrem genaue Zeitsignale. Aus dem winzigen Zeitunterschied von mindestens vier Satelliten berechnet das Gerät die exakte Position.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Technik",
+      "Satelliten"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Es misst den Luftdruck der Umgebung",
+      "Es zählt die Schritte mit dem Mikrofon",
+      "Es fragt nur die Helligkeit der Sonne ab",
+      "Es berechnet Laufzeiten von Funksignalen mehrerer GPS-Satelliten"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "tech-005",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Welches dieser Passwörter schützt ein Benutzerkonto im Internet am besten?",
+    "explanation": "Ein sicheres Passwort ist lang (mindestens 12 Zeichen), enthält Groß- und Kleinbuchstaben, Zahlen sowie Sonderzeichen und verzichtet auf leicht erratbare Namen oder Geburtsjahre.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Sicherheit",
+      "Digitales"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "12345678",
+      "Tanne!42#Fuchs-Show",
+      "Passwort1",
+      "marta2014"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "tech-006",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Was wandelt eine Solarzelle auf dem Hausdach direkt in elektrischen Strom um?",
+    "explanation": "In Photovoltaik-Modulen löst das Sonnenlicht Elektronen in Siliziumschichten und setzt so direkt elektrischen Strom in Gang – ganz ohne bewegliche Teile.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Energie",
+      "Umwelt"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Windkraft",
+      "Regenwasser",
+      "Sonnenlicht",
+      "Erdwärme"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "tech-007",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Warum sind Stromkabel außen fast immer mit Kunststoff oder Gummi ummantelt?",
+    "explanation": "Kupfer im Inneren ist ein hervorragender elektrischer Leiter, während Gummi und Kunststoff kaum Strom durchlassen – sie isolieren die Leitung sicher nach außen.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Elektrizität",
+      "Alltag"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Weil Kunststoff ein Isolator ist und uns vor gefährlichen Stromschlägen schützt",
+      "Weil Kunststoff den Strom schneller macht",
+      "Damit der Strom im Dunkeln leuchtet",
+      "Weil Kupfer sonst sofort schmilzt"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "tech-008",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Technik-Experiment: Du stellst einen Metalllöffel und einen Holzlöffel gleichzeitig in eine Tasse mit heißem Tee. Welcher Griff wird nach zwei Minuten deutlich wärmer?",
+    "explanation": "Metall ist ein sehr guter Wärmeleiter und transportiert die Wärme rasch bis in den Griff. Holz leitet Wärme schlecht – deshalb bestehen Kochlöffel oft aus Holz.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Physik",
+      "Wärme",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Der Holzlöffel wird kochend heiß",
+      "Beide Löffel bleiben komplett eiskalt",
+      "Keiner von beiden verändert seine Temperatur",
+      "Der Metalllöffel wird deutlich wärmer"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "tech-009",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Alltags-Experiment: Du schließt eine kleine LED-Lampe, eine Batterie und ein Kabel zu einem Stromkreis zusammen – legst aber dazwischen ein Stück Radiergummi in die Leitung. Was passiert?",
+    "explanation": "Ein Radiergummi ist ein Nichtleiter (Isolator). Nur wenn ein elektrisch leitfähiges Material wie Kupfer, Eisen oder Aluminium den Kreis schließt, fließt Strom.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Elektrizität",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Die LED leuchtet besonders grell",
+      "Die LED bleibt aus, weil Gummi den Stromkreis unterbricht",
+      "Die Batterie lädt sich von selbst auf",
+      "Die LED blinkt im Sekundentakt"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "tech-010",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Optik-Experiment: Du stellst einen geraden Strohhalm schräg in ein Glas Wasser und schaust von der Seite hinein. Was fällt dir sofort auf?",
+    "explanation": "Licht ändert beim Übergang von Luft in Wasser seine Geschwindigkeit und Richtung – diese Lichtbrechung nutzt man übrigens auch in Brillen, Lupen und Kameras!",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Optik",
+      "Alltag",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Der Strohhalm wirkt an der Wasseroberfläche geknickt oder versetzt",
+      "Der Strohhalm wird unter Wasser unsichtbar",
+      "Der Strohhalm biegt sich tatsächlich dauerhaft krumm",
+      "Der Strohhalm leuchtet rot"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "tech-011",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Schätzfrage: Wie viel Volt beträgt die normale Netzspannung an einer Haushalts-Steckdose in Deutschland?",
+    "explanation": "In Deutschland und ganz Europa liefern Steckdosen 230 Volt Wechselspannung – viel stärker als eine kleine 1,5-Volt-AA-Batterie, weshalb Sicherheit so wichtig ist!",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Elektrizität",
+      "Alltag",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "Volt",
+    "minRange": 50,
+    "maxRange": 500,
+    "correctValue": 230,
+    "tolerancePercent": 15
+  },
+  {
+    "id": "tech-012",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Schätzfrage: In welcher Höhe (in Kilometern) umkreist die Internationale Raumstation ISS unsere Erde ungefähr?",
+    "explanation": "Die ISS fliegt in rund 400 bis 420 Kilometern Höhe mit etwa 28.000 km/h – die Astronautinnen und Astronauten erleben dort 16 Sonnenaufgänge an einem einzigen Tag!",
+    "difficulty": "hard",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Raumfahrt",
+      "Technik",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "km",
+    "minRange": 100,
+    "maxRange": 1200,
+    "correctValue": 420,
+    "tolerancePercent": 20
+  },
+  {
+    "id": "gesch-001",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Welche Erfindung von Johannes Gutenberg im 15. Jahrhundert veränderte die Verbreitung von Wissen weltweit?",
+    "explanation": "Vor Gutenberg mussten Bücher mühsam per Hand abgeschrieben werden. Durch den Buchdruck wurden Bücher plötzlich viel schneller und günstiger verfügbar.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Mittelalter",
+      "Erfindungen"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Die Dampfmaschine",
+      "Das Fernrohr",
+      "Der Kompass",
+      "Der Buchdruck mit beweglichen Metalllettern"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "gesch-002",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "In welchem Jahr fiel die Berliner Mauer nach 28 Jahren Teilung der Stadt?",
+    "explanation": "Am Abend des 9. November 1989 wurden die Grenzübergänge in Berlin geöffnet – ein knappes Jahr später folgte am 3. Oktober 1990 die Deutsche Einheit.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Zeitgeschichte",
+      "Deutschland"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "1989",
+      "1975",
+      "1995",
+      "1961"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "gesch-003",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Welche internationale Organisation verabschiedete 1989 die weltweite Kinderrechtskonvention?",
+    "explanation": "Die UN-Kinderrechtskonvention schützt weltweit Rechte wie Bildung, Spiel, Freizeit, Schutz vor Gewalt und das Recht, die eigene Meinung zu sagen.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Gesellschaft",
+      "Kinderrechte"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Das Internationale Olympische Komitee",
+      "Die Europäische Zentralbank",
+      "Die Vereinten Nationen (UN)",
+      "Die Weltraumorganisation ESA"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "gesch-004",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Wie hieß die berühmte Bilderschrift, die im Alten Ägypten in Tempelwände und auf Papyrus geschrieben wurde?",
+    "explanation": "Hieroglyphen bestehen aus hunderten Bildzeichen für Laute, Wörter und Ideen. Erst durch den dreisprachigen Stein von Rosette konnten sie 1822 entziffert werden.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Antike",
+      "Ägypten"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Keilschrift",
+      "Hieroglyphen",
+      "Runen",
+      "Morsezeichen"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "gesch-005",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Wie heißt das Parlament der Bundesrepublik Deutschland, das im Berliner Reichstagsgebäude tagt?",
+    "explanation": "Im Deutschen Bundestag beraten und beschließen die gewählten Abgeordneten neue Gesetze für ganz Deutschland und wählen den Bundeskanzler oder die Bundeskanzlerin.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Demokratie",
+      "Deutschland"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Der Deutsche Bundestag",
+      "Das Europaparlament",
+      "Der Senat",
+      "Der Weltrat"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "gesch-006",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Welche Wissenschaftlerin erhielt als erster Mensch der Geschichte zwei Nobelpreise – einen in Physik und einen in Chemie?",
+    "explanation": "Marie Curie erforschte die Radioaktivität und entdeckte die Elemente Polonium und Radium. Bis heute ist sie der einzige Mensch mit Nobelpreisen in zwei verschiedenen Naturwissenschaften.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Persönlichkeiten",
+      "Wissenschaft"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Rosalind Franklin",
+      "Marie Curie",
+      "Ada Lovelace",
+      "Jane Goodall"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "gesch-007",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Wie nannten die alten Römer ihre gewaltigen Wasserleitungen über Brückenbögen, die frisches Quellwasser in die Städte brachten?",
+    "explanation": "Aquädukte (von lateinisch 'aqua' = Wasser und 'ducere' = leiten) nutzten ein sanftes Gefälle, um Wasser oft dutzende Kilometer weit bis in römische Thermen und Brunnen zu führen.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Antike",
+      "Römer"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Amphitheater",
+      "Triumphbögen",
+      "Aquädukte",
+      "Limes"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "gesch-008",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Was bedeutet der Begriff 'Demokratie', der ursprünglich aus dem Altgriechischen stammt?",
+    "explanation": "Das Wort setzt sich aus 'demos' (Volk) und 'kratos' (Macht/Herrschaft) zusammen – in einer Demokratie bestimmen die Bürgerinnen und Bürger durch freie Wahlen mit.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Demokratie",
+      "Antike"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Herrschaft der Könige",
+      "Herrschaft der Reichen",
+      "Herrschaft der Ritter",
+      "Herrschaft des Volkes"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "gesch-009",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Welcher Seefahrer landete im Jahr 1492 auf der Suche nach einem westlichen Seeweg nach Indien in Amerika?",
+    "explanation": "Kolumbus segelte mit drei Schiffen über den Atlantik und erreichte zunächst Inseln in der Karibik – er glaubte lange, er sei tatsächlich in Indien angekommen.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Entdecker",
+      "Neuzeit"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Christoph Kolumbus",
+      "Marco Polo",
+      "James Cook",
+      "Roald Amundsen"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "gesch-010",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Was versteht man in der Demokratie unter 'Gewaltenteilung'?",
+    "explanation": "Damit niemand allein zu viel Macht bekommt, teilen sich Gesetzgebung (Legislative), Ausführung (Exekutive) und Rechtsprechung (Judikative) die Aufgaben und kontrollieren einander.",
+    "difficulty": "hard",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Demokratie",
+      "Gesellschaft"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Dass Polizisten nur tagsüber arbeiten dürfen",
+      "Die Aufteilung der Staatsmacht auf Parlament, Regierung und unabhängige Gerichte",
+      "Dass jede Schule ihre eigene Währung druckt",
+      "Die Teilung eines Landes in Nord und Süd"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "gesch-011",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Schätzfrage: In welchem Jahr betrat Neil Armstrong bei der Apollo-11-Mission als erster Mensch den Mond?",
+    "explanation": "Am 20. Juli 1969 setzte Neil Armstrong seinen Fuß auf den Mond – geschätzt 600 Millionen Menschen verfolgten die Landung live im Fernsehen.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Zeitgeschichte",
+      "Raumfahrt",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "Jahr",
+    "minRange": 1920,
+    "maxRange": 2010,
+    "correctValue": 1969,
+    "tolerancePercent": 1
+  },
+  {
+    "id": "gesch-012",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Schätzfrage: Wie viele Mitgliedstaaten gehören heute (Stand 2026) zur Europäischen Union (EU)?",
+    "explanation": "Die Europäische Union zählt 27 Mitgliedstaaten – seit dem Austritt Großbritanniens im Jahr 2020 sind es genau 27 europäische Länder.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Europa",
+      "Gesellschaft",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "Länder",
+    "minRange": 10,
+    "maxRange": 50,
+    "correctValue": 27,
+    "tolerancePercent": 15
+  },
+  {
+    "id": "kultur-001",
+    "category": "KULTUR_MEDIEN",
+    "question": "Wie nennt man in der Musik das Zeichen am Anfang einer Notenzeile, das festlegt, wie hoch oder tief die Noten klingen?",
+    "explanation": "Der bekannteste ist der Violinschlüssel (G-Schlüssel): Er zeigt genau an, auf welcher Linie der Ton G liegt.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Musik",
+      "Noten"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Taktstrich",
+      "Notenschlüssel",
+      "Pausenzeichen",
+      "Klangbogen"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "kultur-002",
+    "category": "KULTUR_MEDIEN",
+    "question": "Welcher deutsche Schriftsteller schrieb die weltberühmten Bücher „Momo“ und „Die unendliche Geschichte“?",
+    "explanation": "Michael Ende erschuf mit „Momo“ und „Die unendliche Geschichte“ zwei echte Klassiker, die in über 40 Sprachen übersetzt wurden.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Literatur",
+      "Bücher"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Erich Kästner",
+      "Cornelia Funke",
+      "Otfried Preußler",
+      "Michael Ende"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "kultur-003",
+    "category": "KULTUR_MEDIEN",
+    "question": "Du siehst in einem Video eine sensationelle Nachricht, die fast zu verrückt klingt. Was ist der beste erste Schritt für einen Faktencheck?",
+    "explanation": "Viele Likes sind kein Beweis für Wahrheit. Ein guter Faktencheck prüft immer die Originalquelle, das Datum und mindestens eine zweite seriöse Nachrichtenseite.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Medienkompetenz",
+      "Faktencheck"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Prüfen, ob unabhängige, seriöse Quellen dasselbe berichten",
+      "Das Video sofort weiterleiten, bevor es gelöscht wird",
+      "Nur auf die Anzahl der Likes und Herzen achten",
+      "Ausschließlich die Überschrift lesen"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "kultur-004",
+    "category": "KULTUR_MEDIEN",
+    "question": "Welcher berühmte Maler schuf das weltbekannte Gemälde „Sternennacht“ mit wirbelndem Nachthimmel über einem Dorf?",
+    "explanation": "Vincent van Gogh malte „Sternennacht“ im Jahr 1889 in Südfrankreich mit seinen typischen kräftigen, geschwungenen Pinselstrichen.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Kunst",
+      "Malerei"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Leonardo da Vinci",
+      "Pablo Picasso",
+      "Vincent van Gogh",
+      "Albrecht Dürer"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "kultur-005",
+    "category": "KULTUR_MEDIEN",
+    "question": "Welcher berühmte Komponist schrieb seine gewaltige 9. Sinfonie („Freude, schöner Götterfunken“), obwohl er da schon fast vollständig taub war?",
+    "explanation": "Beethoven hörte die Musik so präzise in seinem Kopf, dass er selbst als gehörloser Komponist eines der berühmtesten Werke der Musikgeschichte schrieb – heute die Europahymne!",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Musik",
+      "Klassik"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Wolfgang Amadeus Mozart",
+      "Ludwig van Beethoven",
+      "Johann Sebastian Bach",
+      "Antonio Vivaldi"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "kultur-006",
+    "category": "KULTUR_MEDIEN",
+    "question": "Welche drei Grundfarben ergeben beim Malen im Deckfarbkasten (subtraktive Farbmischung) zusammen praktisch alle anderen Farben?",
+    "explanation": "Aus Gelb, Rot und Blau lassen sich Orange, Grün und Violett mischen – man nennt sie Primärfarben, weil man sie selbst nicht aus anderen Farben ermischen kann.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Kunst",
+      "Farben"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Grün, Orange und Violett",
+      "Weiß, Grau und Schwarz",
+      "Gelb, Rot (Magenta) und Blau (Cyan)",
+      "Braun, Gelb und Rosa"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "kultur-007",
+    "category": "KULTUR_MEDIEN",
+    "question": "Wie nennt man die berühmte japanische Papierfaltkunst, bei der ohne Schere und Kleber Figuren wie Kraniche entstehen?",
+    "explanation": "Origami stammt von den japanischen Wörtern 'ori' (falten) und 'kami' (Papier) – selbst in der Raumfahrt nutzt man Origami-Faltungen für riesige Solarpanel-Segel!",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Kultur",
+      "Kunst"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Origami",
+      "Kalligrafie",
+      "Mosaik",
+      "Manga"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "kultur-008",
+    "category": "KULTUR_MEDIEN",
+    "question": "Was bedeutet der Begriff 'Clickbait' im Internet und in sozialen Medien?",
+    "explanation": "Clickbait (wörtlich „Klick-Köder“) verspricht oft mehr als der Artikel oder das Video hält – ein kritischer Blick spart Zeit und schützt vor Fehlinformationen.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Medienkompetenz",
+      "Digitales"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Ein Programm, das kaputte Maus-Tasten repariert",
+      "Ein kostenloses Musik-Archiv für Videos",
+      "Eine besonders sichere Verschlüsselung",
+      "Übertrieben neugierig machende Überschriften, die vor allem Klicks anlocken sollen"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "kultur-009",
+    "category": "KULTUR_MEDIEN",
+    "question": "Klang-Experiment: Du füllst drei gleiche Trinkgläser unterschiedlich hoch mit Wasser und klopfst vorsichtig mit einem Löffel gegen den Rand. Welches Glas klingt am tiefsten?",
+    "explanation": "Je mehr Wasser im Glas ist, desto mehr Masse muss mitschwingen – die Schwingung wird langsamer und der Ton klingt tiefer! (Beim Pusten über den Rand ist es genau umgekehrt.)",
+    "difficulty": "hard",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Musik",
+      "Akustik",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Das Glas mit dem meisten Wasser",
+      "Das fast leere Glas",
+      "Alle drei Gläser klingen exakt gleich hoch",
+      "Nur das mittlere Glas erzeugt überhaupt einen Ton"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "kultur-010",
+    "category": "KULTUR_MEDIEN",
+    "question": "Film-Experiment: Du zeichnest auf die Ecken eines Notizblocks 25 leicht veränderte Strichmännchen-Bilder und blätterst sie blitzschnell mit dem Daumen durch. Was nimmt dein Auge wahr?",
+    "explanation": "Ab etwa 16 bis 24 Einzelbildern pro Sekunde verschmilzt unser Gehirn die Standbilder zu einer flüssigen Bewegung – so funktioniert jedes Daumenkino und jeder Kinofilm!",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Film",
+      "Medien",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Die Seiten bleiben optisch komplett leer",
+      "Eine flüssige Bewegung – genau nach dem Prinzip von Zeichentrickfilmen",
+      "Nur die erste und die letzte Zeichnung sind erkennbar",
+      "Die Striche erscheinen rückwärts auf dem Kopf"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "kultur-011",
+    "category": "KULTUR_MEDIEN",
+    "question": "Schätzfrage: Wie viele Tasten (weiße und schwarze zusammen) hat ein klassisches Konzertklavier?",
+    "explanation": "Ein Standard-Klavier besitzt genau 88 Tasten: 52 weiße und 36 schwarze Tasten – das umfasst etwas mehr als sieben Oktaven.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Musik",
+      "Instrumente",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "Tasten",
+    "minRange": 40,
+    "maxRange": 140,
+    "correctValue": 88,
+    "tolerancePercent": 15
+  },
+  {
+    "id": "kultur-012",
+    "category": "KULTUR_MEDIEN",
+    "question": "Schätzfrage: Wie viele Einzelbilder zeigt ein klassischer Kinofilm pro Sekunde auf der Leinwand?",
+    "explanation": "Seit fast 100 Jahren laufen klassische Kinofilme mit 24 Bildern pro Sekunde – bei 90 Minuten Spielzeit sind das fast 130.000 einzelne Fotos!",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Film",
+      "Medien",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "Bilder/s",
+    "minRange": 5,
+    "maxRange": 80,
+    "correctValue": 24,
+    "tolerancePercent": 20
+  },
+  {
+    "id": "exp-001",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Experiment: Du füllst ein Glas randvoll mit Wasser, legst eine Postkarte darauf und drehst das Glas vorsichtig auf den Kopf. Was passiert, wenn du die Hand unter der Karte wegnimmst?",
+    "explanation": "Der äußere Luftdruck drückt von unten stärker gegen die Postkarte als das Wasser im Glas nach unten drückt – zusätzlich hält die Oberflächenspannung dicht.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Physik",
+      "Luftdruck",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Die Karte bleibt kleben und das Wasser bleibt im Glas",
+      "Das Wasser schießt sofort heraus und die Karte fällt herunter",
+      "Die Karte saugt das gesamte Wasser in 2 Sekunden auf",
+      "Das Wasser beginnt im Glas zu sprudeln"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "exp-002",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Experiment: Du wirfst ein paar trockene Rosinen in ein Glas mit frischem Sprudelwasser. Was beobachtest du kurz danach?",
+    "explanation": "Kohlensäure-Bläschen haften an der runzeligen Schale wie kleine Schwimmflügel und tragen die Rosine nach oben. An der Oberfläche platzen sie – die Rosine sinkt wieder.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Physik",
+      "Auftrieb",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Die Rosinen lösen sich sofort vollständig auf",
+      "Die Rosinen bleiben dauerhaft am Glasboden liegen",
+      "Die Rosinen steigen auf, sinken wieder ab und tanzen auf und ab",
+      "Die Rosinen färben das Wasser knallgrün"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "exp-003",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Experiment: Du gibst einige Spritzer Zitronensaft in violetten Rotkohlsaft. Welche Farbänderung passiert im Glas?",
+    "explanation": "Rotkohlsaft ist ein natürlicher pH-Indikator! Säuren wie Zitronensaft färben ihn rot-pink, während Seifenlauge oder Natron ihn blau bis grün färben.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Chemie",
+      "Säuren",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Der Saft wird sofort durchsichtig wie klares Wasser",
+      "Der Saft färbt sich dunkelgrün",
+      "Der Saft bleibt komplett unverändert dunkelviolett",
+      "Der Saft leuchtet plötzlich kräftig rot bis pink"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "exp-004",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Welches lebenswichtige Gas geben grüne Pflanzen bei der Fotosynthese im Sonnenlicht an die Luft ab?",
+    "explanation": "Pflanzen nehmen Wasser und Kohlenstoffdioxid auf und produzieren mithilfe von Sonnenlicht Traubenzucker – als Nebenprodukt entsteht der Sauerstoff, den wir atmen.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Biologie",
+      "Pflanzen"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Kohlenstoffdioxid",
+      "Sauerstoff",
+      "Stickstoff",
+      "Helium"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "exp-005",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Experiment: Du streust feinen Pfeffer auf eine Schüssel Wasser und tippst in der Mitte mit einem Tropfen Spülmittel an die Wasseroberfläche. Was passiert sofort?",
+    "explanation": "Spülmittel zerstört in der Mitte die Oberflächenspannung des Wassers. Die noch starke Oberflächenspannung am Rand zieht das Wasser samt Pfeffer schlagartig nach außen.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Physik",
+      "Oberflächenspannung",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Der Pfeffer sinkt augenblicklich in der Mitte auf den Boden",
+      "Die Pfefferkörner schießen blitzschnell zum Schüsselrand auseinander",
+      "Das Wasser verwandelt sich in festen Schaum",
+      "Der Pfeffer sammelt sich dicht an deinem Finger"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "exp-006",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Experiment: Ein rohes Hühnerei sinkt in normalem Leitungswasser zu Boden. Was passiert, wenn du mehrere Esslöffel Salz im Wasser auflöst?",
+    "explanation": "Salzwasser hat eine höhere Dichte als Süßwasser und erzeugt dadurch mehr Auftrieb – genau deshalb kann man im extrem salzigen Toten Meer sogar auf dem Rücken Zeitung lesen!",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Physik",
+      "Dichte",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Das Ei platzt wegen des Salzes",
+      "Das Ei wird weich wie ein Gummiball",
+      "Das Ei beginnt im Salzwasser zu schweben oder schwimmt oben",
+      "Das Ei bleibt noch fester am Boden kleben"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "exp-007",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Experiment: Du stülpst ein leeres Trinkglas über ein brennendes Teelicht auf einem flachen Teller mit etwas Wasser. Was beobachtest du nach wenigen Sekunden?",
+    "explanation": "Die Kerze verbraucht den Sauerstoff und erlischt. Danach kühlt die erwärmte Luft im Glas ab, zieht sich zusammen – und der äußere Luftdruck drückt das Wasser ins Glas.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Physik",
+      "Verbrennung",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Die Kerze brennt im Glas doppelt so hell weiter",
+      "Das Wasser verdampft vollständig aus dem Teller",
+      "Die Flamme färbt sich knallblau und bleibt an",
+      "Die Flamme erlischt und das Wasser steigt ein Stück ins Glas hinein"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "exp-008",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Warum schwimmen Eiswürfel im Wasserglas immer oben statt unterzugehen?",
+    "explanation": "Die sogenannte Dichteanomalie des Wassers ist ein Lebensretter: Seen frieren von oben zu, sodass Fische am wärmeren Seegrund überwintern können.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Physik",
+      "Wasser"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Weil gefrorenes Wasser sich ausdehnt und eine geringere Dichte als flüssiges Wasser hat",
+      "Weil Eiswürfel im Gefrierfach mit Helium gefüllt werden",
+      "Weil kaltes Wasser immer nach oben steigt",
+      "Weil Eis schwerer ist als flüssiges Wasser"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "exp-009",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Welches Gas macht mit rund 78 Prozent den mit Abstand größten Teil unserer Atemluft aus?",
+    "explanation": "Unsere Luft besteht zu rund 78 % aus Stickstoff, zu etwa 21 % aus Sauerstoff und nur zu rund 1 % aus Edelgasen und Kohlenstoffdioxid.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Chemie",
+      "Atmosphäre"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Sauerstoff",
+      "Stickstoff",
+      "Kohlenstoffdioxid",
+      "Wasserstoff"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "exp-010",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Welche Tiergruppe wandelt sich in ihrem Leben über eine echte Metamorphose – zum Beispiel von der Kaulquappe zum erwachsenen Tier?",
+    "explanation": "Amphibien wie Frösche, Kröten und Molche starten mit Kiemen im Wasser und entwickeln erst bei der Verwandlung Lungen und Beine für das Landleben.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Biologie",
+      "Tiere"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Säugetiere",
+      "Reptilien",
+      "Amphibien",
+      "Vögel"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "exp-011",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Schätzfrage: Bei wie viel Grad Celsius kocht reines Wasser auf Meereshöhe?",
+    "explanation": "Auf Meereshöhe liegt der Siedepunkt von reinem Wasser bei genau 100 °C – auf hohen Bergen wie dem Mount Everest kocht es wegen des niedrigeren Luftdrucks schon bei rund 70 °C!",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Physik",
+      "Wärme",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "°C",
+    "minRange": 40,
+    "maxRange": 200,
+    "correctValue": 100,
+    "tolerancePercent": 10
+  },
+  {
+    "id": "exp-012",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Schätzfrage: Wie viele Meter pro Sekunde legt der Schall in der Luft ungefähr zurück (bei normaler Zimmertemperatur)?",
+    "explanation": "Schall bewegt sich mit etwa 343 Metern pro Sekunde – also rund 1 Kilometer in 3 Sekunden. So lässt sich bei einem Gewitter prima die Entfernung zum Blitz abzählen!",
+    "difficulty": "hard",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Physik",
+      "Akustik",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "m/s",
+    "minRange": 100,
+    "maxRange": 800,
+    "correctValue": 343,
+    "tolerancePercent": 15
+  },
+  {
+    "id": "schaetz-001",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Schätzfrage: Wie viele Kilometer lang ist der Rhein von seiner Quelle in den Schweizer Alpen bis zur Mündung in die Nordsee ungefähr?",
+    "explanation": "Der Rhein ist rund 1.233 Kilometer lang und damit einer der längsten und verkehrsreichsten Flüsse Europas.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Geografie",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "km",
+    "minRange": 400,
+    "maxRange": 2500,
+    "correctValue": 1233,
+    "tolerancePercent": 15
+  },
+  {
+    "id": "schaetz-002",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Schätzfrage: Aus wie vielen Knochen besteht das Skelett eines erwachsenen Menschen ungefähr?",
+    "explanation": "Erwachsene haben rund 206 Knochen – Babys werden übrigens mit etwa 300 geboren, von denen viele beim Wachsen zusammenwachsen!",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Mensch",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "Knochen",
+    "minRange": 50,
+    "maxRange": 450,
+    "correctValue": 206,
+    "tolerancePercent": 15
+  },
+  {
+    "id": "schaetz-003",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Schätzfrage: Wie hoch ist der Pariser Eiffelturm inklusive seiner Funkantenne auf der Spitze?",
+    "explanation": "Mit seiner modernen Antenne erreicht der Eiffelturm 330 Meter Höhe – im heißen Sommer dehnt sich das Eisen sogar um bis zu 15 Zentimeter aus!",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Bauwerke",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "m",
+    "minRange": 100,
+    "maxRange": 600,
+    "correctValue": 330,
+    "tolerancePercent": 15
+  },
+  {
+    "id": "schaetz-004",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Logik-Knobelei: Welche Zahl setzt diese Reihe logisch fort? 2 – 6 – 12 – 20 – 30 – ?",
+    "explanation": "Die Abstände wachsen immer um 2: +4, +6, +8, +10 – als Nächstes kommt +12. Und 30 + 12 ergibt 42! (Oder 6 × 7 = 42.)",
+    "difficulty": "hard",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Logik",
+      "Mathe"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "36",
+      "38",
+      "40",
+      "42"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "schaetz-005",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Schätzfrage: Wie hoch ist die Zugspitze, der höchste Berg Deutschlands?",
+    "explanation": "Die Zugspitze im Wettersteingebirge misst exakt 2.962 Meter – knapp unter der magischen 3.000-Meter-Marke!",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Deutschland",
+      "Geografie",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "m",
+    "minRange": 1500,
+    "maxRange": 4800,
+    "correctValue": 2962,
+    "tolerancePercent": 12
+  },
+  {
+    "id": "schaetz-006",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Schätzfrage: Wie viele Minuten hat ein kompletter Tag (24 Stunden)?",
+    "explanation": "24 Stunden × 60 Minuten ergeben genau 1.440 Minuten pro Tag (und sogar 86.400 Sekunden!).",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Mathe",
+      "Zeit",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "Minuten",
+    "minRange": 500,
+    "maxRange": 3000,
+    "correctValue": 1440,
+    "tolerancePercent": 10
+  },
+  {
+    "id": "schaetz-007",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Schätzfrage: Wie hoch ist der Mount Everest, der höchste Berg der Erde, über dem Meeresspiegel?",
+    "explanation": "Der Mount Everest im Himalaya ist 8.849 Meter hoch – fast so hoch wie die Reiseflughöhe vieler Passagierflugzeuge!",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Erdkunde",
+      "Rekorde",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "m",
+    "minRange": 5000,
+    "maxRange": 12000,
+    "correctValue": 8849,
+    "tolerancePercent": 10
+  },
+  {
+    "id": "schaetz-008",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Logik-Knobelei: In einem Wettlauf überholst du kurz vor dem Ziel die Person auf Platz 2. Auf welchem Platz befindest du dich jetzt?",
+    "explanation": "Wenn du die Person auf Platz 2 überholst, übernimmst du genau ihren zweiten Platz – die Person auf Platz 1 läuft noch vor dir!",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Logik",
+      "Rätsel"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Platz 1",
+      "Platz 2",
+      "Platz 3",
+      "Platz 4"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "schaetz-009",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Rechen-Knobelaufgabe: 5 Bäckerinnen backen in 5 Minuten zusammen 5 Brezeln. Wie viele Minuten brauchen 10 Bäckerinnen für 10 Brezeln?",
+    "explanation": "Jede einzelne Bäckerin braucht 5 Minuten für eine Brezel. Wenn 10 Bäckerinnen gleichzeitig arbeiten, sind alle 10 Brezeln ebenfalls nach 5 Minuten fertig!",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Logik",
+      "Mathe"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "5 Minuten",
+      "10 Minuten",
+      "2 Minuten",
+      "25 Minuten"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "schaetz-010",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Zahlenreihe: Welche Zahl gehört an die Stelle des Fragezeichens? 1 – 1 – 2 – 3 – 5 – 8 – 13 – ?",
+    "explanation": "Das ist die berühmte Fibonacci-Folge! Jede neue Zahl ist die Summe der beiden vorherigen Zahlen: 8 + 13 = 21. Man findet sie sogar in Tannenzapfen und Sonnenblumen!",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Logik",
+      "Mathe"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "18",
+      "20",
+      "21",
+      "26"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "schaetz-011",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Geometrie-Rätsel: Wie groß ist die Summe aller drei Innenwinkel in jedem beliebigen Dreieck?",
+    "explanation": "Egal ob spitz, rechtwinklig oder ganz schmal: Die drei Innenwinkel eines Dreiecks ergeben zusammen immer exakt 180 Grad.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Mathe",
+      "Geometrie"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "90 Grad",
+      "120 Grad",
+      "360 Grad",
+      "180 Grad"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "schaetz-012",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Wahrscheinlichkeits-Experiment: Du wirfst eine faire Münze viermal hintereinander und bekommst viermal „Kopf“. Wie hoch ist die Chance beim fünften Wurf auf „Zahl“?",
+    "explanation": "Eine faire Münze „merkt“ sich frühere Würfe nicht. Bei jedem einzelnen Wurf stehen die Chancen für Kopf und Zahl immer wieder genau 50 zu 50!",
+    "difficulty": "hard",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Logik",
+      "Mathe",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Fast 100 %, weil Zahl jetzt überfällig ist",
+      "Genau 50 % – die Münze hat kein Gedächtnis",
+      "Weniger als 10 %, weil heute ein Kopf-Tag ist",
+      "Exakt 25 %"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "sport-001",
+    "category": "SPORT_FREIZEIT",
+    "question": "Wie viele Spielerinnen oder Spieler einer Fußballmannschaft stehen regulär gleichzeitig auf dem Spielfeld (inklusive Torwart)?",
+    "explanation": "Eine Fußballmannschaft besteht aus 10 Feldspielerinnen bzw. Feldspielern plus 1 Person im Tor – also insgesamt 11.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Fußball",
+      "Regeln"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "sport-002",
+    "category": "SPORT_FREIZEIT",
+    "question": "Wofür stehen die fünf ineinander verschlungenen Ringe auf der olympischen Flagge?",
+    "explanation": "Die fünf Ringe symbolisieren die Verbundenheit der fünf Kontinente (Europa, Asien, Afrika, Amerika und Australien/Ozeanien) durch fairen Sport.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Olympia",
+      "Sport"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Für die fünf bewohnten Kontinente der Welt",
+      "Für die fünf ältesten Sportarten der Antike",
+      "Für fünf Jahre Pause zwischen den Spielen",
+      "Für die fünf höchsten Berge Griechenlands"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "sport-003",
+    "category": "SPORT_FREIZEIT",
+    "question": "Schätzfrage: In welcher Höhe hängt der offizielle Basketballkorb-Ring über dem Hallenboden?",
+    "explanation": "Weltweit hängt ein offizieller Basketballring genau 305 Zentimeter (10 Fuß) über dem Boden – schon seit den Anfängen des Spiels 1891!",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Basketball",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "cm",
+    "minRange": 150,
+    "maxRange": 450,
+    "correctValue": 305,
+    "tolerancePercent": 15
+  },
+  {
+    "id": "sport-004",
+    "category": "SPORT_FREIZEIT",
+    "question": "Welche Figur darf beim Schach als einzige über andere Figuren auf dem Brett hinwegspringen?",
+    "explanation": "Der Springer zieht immer in einem L-förmigen Sprung (zwei Felder in eine Richtung und eines zur Seite) und lässt sich von besetzten Feldern dazwischen nicht blockieren.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Schach",
+      "Spiele"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Der Läufer",
+      "Der Springer",
+      "Der Turm",
+      "Die Dame"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "sport-005",
+    "category": "SPORT_FREIZEIT",
+    "question": "Wie viele Felder besitzt ein klassisches Schachbrett insgesamt?",
+    "explanation": "Ein Schachbrett hat 8 Reihen mal 8 Linien – also genau 64 abwechselnd helle und dunkle Felder.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Schach",
+      "Spiele"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "32",
+      "48",
+      "81",
+      "64"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "sport-006",
+    "category": "SPORT_FREIZEIT",
+    "question": "Wie oft darf eine Volleyball-Mannschaft den Ball höchstens berühren, bevor er wieder über das Netz gespielt werden muss (Block nicht mitgezählt)?",
+    "explanation": "Der klassische Spielzug im Volleyball heißt Annahme – Zuspiel – Angriff: genau drei Berührungen, wobei dieselbe Person nicht zweimal direkt hintereinander spielen darf.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Volleyball",
+      "Regeln"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Dreimal",
+      "Zweimal",
+      "Viermal",
+      "Fünfmal"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "sport-007",
+    "category": "SPORT_FREIZEIT",
+    "question": "In welcher Sportart zählen die Punkte innerhalb eines Spiels „15 – 30 – 40 – Spiel“?",
+    "explanation": "Die ungewöhnliche Tennis-Zählweise geht vermutlich auf alte Zifferblätter (15, 30, 45, 60 Minuten) zurück, wobei 45 später einfach zu 40 verkürzt wurde.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Tennis",
+      "Regeln"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Tischtennis",
+      "Tennis",
+      "Badminton",
+      "Handball"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "sport-008",
+    "category": "SPORT_FREIZEIT",
+    "question": "Wie nennt man es beim Bowling, wenn man mit dem allerersten Wurf eines Durchgangs sofort alle zehn Pins abräumt?",
+    "explanation": "Alle zehn Pins auf den ersten Wurf sind ein Strike! Räumt man sie erst mit dem zweiten Wurf komplett ab, nennt man das einen Spare.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Freizeit",
+      "Spiele"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Spare",
+      "Split",
+      "Strike",
+      "Ace"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "sport-009",
+    "category": "SPORT_FREIZEIT",
+    "question": "Welche beiden Sportarten kombiniert der beliebte Wintersport 'Biathlon', der auch im Schwarzwald viel trainiert wird?",
+    "explanation": "Beim Biathlon müssen Athletinnen und Athleten nach schnellem Langlauf ihren Puls blitzschnell beruhigen, um am Schießstand die fünf kleinen Scheiben zu treffen.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Wintersport",
+      "Schwarzwald"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Skispringen und Eiskunstlauf",
+      "Abfahrt und Rodeln",
+      "Eishockey und Curling",
+      "Skilanglauf und Sportschießen"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "sport-010",
+    "category": "SPORT_FREIZEIT",
+    "question": "Sport-Experiment: Du legst beim Balancieren auf einem schmalen Balken erst die Arme eng an den Körper und streckst sie beim zweiten Versuch weit zur Seite aus. Wann hältst du das Gleichgewicht leichter?",
+    "explanation": "Ausgestreckte Arme erhöhen dein Trägheitsmoment – du kippst langsamer zur Seite und hast mehr Zeit für kleine Gegenbewegungen, genau wie Seiltänzer mit ihrer Balancierstange!",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Sport",
+      "Physik",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Mit weit ausgestreckten Armen, weil du dein Gleichgewicht langsamer und präziser ausgleichen kannst",
+      "Mit eng angelegten Armen, weil man dann weniger wiegt",
+      "Es gibt absolut keinen Unterschied",
+      "Mit ausgestreckten Armen kippt man doppelt so schnell um"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "sport-011",
+    "category": "SPORT_FREIZEIT",
+    "question": "Ball-Experiment: Du lässt einen gut aufgepumpten Basketball und einen kleinen Tennisball direkt übereinander (Tennisball obenauf) gemeinsam aus Brusthöhe fallen. Was passiert beim Aufprall?",
+    "explanation": "Beim Rückprall überträgt der schwere Basketball einen großen Teil seiner Bewegungsenergie auf den leichten Tennisball – der flitzt dadurch raketenartig nach oben!",
+    "difficulty": "hard",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Sport",
+      "Physik",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Beide Bälle bleiben sofort reglos am Boden liegen",
+      "Der Basketball fliegt dreimal höher als der Tennisball",
+      "Der Tennisball schießt extrem hoch in die Luft, während der Basketball kaum abspringt",
+      "Beide Bälle springen exakt gleich hoch zurück"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "sport-012",
+    "category": "SPORT_FREIZEIT",
+    "question": "Schätzfrage: Wie viele Kilometer lang ist die offizielle Distanz eines Marathonlaufs (auf ganze Kilometer gerundet)?",
+    "explanation": "Ein offizieller Marathon ist exakt 42,195 Kilometer lang – diese genaue Strecke wurde bei den Olympischen Spielen 1908 in London festgelegt.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Leichtathletik",
+      "Olympia",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "km",
+    "minRange": 10,
+    "maxRange": 80,
+    "correctValue": 42,
+    "tolerancePercent": 12
+  },
+  {
+    "id": "quiz-001",
+    "category": "WISSEN_QUIZ",
+    "question": "Welcher Planet in unserem Sonnensystem hat die meisten bekannten Monde?",
+    "explanation": "Saturn führt mit weit über 100 bestätigten Monden – darunter der riesige Mond Titan, der sogar größer als der Planet Merkur ist.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Weltraum",
+      "Planeten"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Mars",
+      "Venus",
+      "Saturn",
+      "Merkur"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "quiz-002",
+    "category": "WISSEN_QUIZ",
+    "question": "Wie heißt die Hauptstadt von Australien?",
+    "explanation": "Viele tippen auf Sydney oder Melbourne – weil sich beide Städte nicht einigen konnten, wurde Canberra gezielt dazwischen als Hauptstadt gebaut.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Erdkunde",
+      "Hauptstädte"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Sydney",
+      "Melbourne",
+      "Brisbane",
+      "Canberra"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "quiz-003",
+    "category": "WISSEN_QUIZ",
+    "question": "Welches ist die längste Gebirgskette der Erde auf dem Festland?",
+    "explanation": "Die Anden ziehen sich über rund 7.500 Kilometer entlang der gesamten Westküste Südamerikas – länger als jedes andere Gebirge an Land.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Erdkunde",
+      "Rekorde"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Die Anden",
+      "Die Alpen",
+      "Der Himalaya",
+      "Die Rocky Mountains"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "quiz-004",
+    "category": "WISSEN_QUIZ",
+    "question": "Schätzfrage aus dem Schwarzwald: Wie hoch ist der Feldberg, der höchste Berg im Schwarzwald, über dem Meeresspiegel?",
+    "explanation": "Der Feldberg ist 1.493 Meter hoch und damit der höchste Gipfel aller deutschen Mittelgebirge außerhalb der Alpen.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Schwarzwald",
+      "Erdkunde",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "m",
+    "minRange": 600,
+    "maxRange": 3000,
+    "correctValue": 1493,
+    "tolerancePercent": 15
+  },
+  {
+    "id": "quiz-005",
+    "category": "WISSEN_QUIZ",
+    "question": "Welches ist das größte Organ des menschlichen Körpers?",
+    "explanation": "Die Haut ist mit bis zu zwei Quadratmetern Fläche unser größtes Organ – sie schützt vor Keimen, reguliert die Temperatur und fühlt Berührungen.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Mensch",
+      "Biologie"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Die Leber",
+      "Die Haut",
+      "Die Lunge",
+      "Das Gehirn"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "quiz-006",
+    "category": "WISSEN_QUIZ",
+    "question": "Welcher Fluss fließt durch die meisten verschiedenen Länder der Erde?",
+    "explanation": "Die Donau entspringt im Schwarzwald und durchquert oder berührt auf ihrem Weg ins Schwarze Meer zehn Länder – Rekord weltweit!",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Erdkunde",
+      "Europa",
+      "Schwarzwald"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Der Nil",
+      "Der Amazonas",
+      "Die Donau",
+      "Der Mississippi"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "quiz-007",
+    "category": "WISSEN_QUIZ",
+    "question": "Welches Tier ist das größte heute lebende Säugetier auf der Erde?",
+    "explanation": "Ein Blauwal wird über 30 Meter lang und mehr als 150 Tonnen schwer – allein sein Herz ist so groß wie ein kleines Auto.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Tiere",
+      "Rekorde"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Der Blauwal",
+      "Der Afrikanische Elefant",
+      "Die Giraffe",
+      "Der Pottwal"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "quiz-008",
+    "category": "WISSEN_QUIZ",
+    "question": "Wie viele Bundesländer hat die Bundesrepublik Deutschland?",
+    "explanation": "Deutschland besteht aus 16 Bundesländern – darunter drei Stadtstaaten: Berlin, Hamburg und Bremen.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Deutschland",
+      "Erdkunde"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "12",
+      "14",
+      "18",
+      "16"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "quiz-009",
+    "category": "WISSEN_QUIZ",
+    "question": "Welches chemische Element hat das Symbol 'Au' im Periodensystem?",
+    "explanation": "Das Symbol 'Au' stammt vom lateinischen Wort 'aurum' für Gold – Silber trägt dagegen das Symbol 'Ag' von 'argentum'.",
+    "difficulty": "hard",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Chemie",
+      "Sprache"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Silber",
+      "Gold",
+      "Aluminium",
+      "Argon"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "quiz-010",
+    "category": "WISSEN_QUIZ",
+    "question": "Auf welchem Kontinent liegt die riesige Wüste Sahara?",
+    "explanation": "Die Sahara erstreckt sich quer durch Nordafrika vom Atlantik bis zum Roten Meer und ist die größte Trockenwüste der Erde.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Erdkunde",
+      "Kontinente"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Asien",
+      "Südamerika",
+      "Afrika",
+      "Australien"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "quiz-011",
+    "category": "WISSEN_QUIZ",
+    "question": "Weltkugel-Experiment: Du beleuchtest einen Globus mit einer Taschenlampe als Sonne und neigst die Erdachse wie in echt leicht schräg. Was passiert, wenn du den Globus einmal um die Sonne herumführst?",
+    "explanation": "Nicht der Abstand zur Sonne, sondern die um 23,5 Grad geneigte Erdachse sorgt für Sommer und Winter auf Nord- und Südhalbkugel.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Weltraum",
+      "Erdkunde",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Nord- und Südhalbkugel bekommen abwechselnd mehr direktes Licht – so entstehen Jahreszeiten",
+      "Es ist das ganze Jahr über auf beiden Halbkugeln gleich warm",
+      "Die Sonne scheint nur noch auf den Nordpol",
+      "Der Tag dauert überall genau 24 Stunden ohne Nacht"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "quiz-012",
+    "category": "WISSEN_QUIZ",
+    "question": "Schätzfrage: Wie viele Tage braucht die Erde ungefähr für eine volle Umrundung der Sonne?",
+    "explanation": "Die Erde braucht genau 365 Tage und fast 6 Stunden für eine Umrundung – deshalb gibt es alle vier Jahre einen Schalttag am 29. Februar.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Weltraum",
+      "Kalender",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "Tage",
+    "minRange": 100,
+    "maxRange": 600,
+    "correctValue": 365,
+    "tolerancePercent": 10
+  }
+]
