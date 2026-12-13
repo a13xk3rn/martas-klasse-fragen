@@ -1944,517 +1944,657 @@
   {
     "id": "kultur-006",
     "category": "KULTUR_MEDIEN",
-    "question": "Welche drei Grundfarben ergeben beim Malen im Deckfarbkasten (subtraktive Farbmischung) zusammen praktisch alle anderen Farben?",
-    "explanation": "Aus Gelb, Rot und Blau lassen sich Orange, Grün und Violett mischen – man nennt sie Primärfarben, weil man sie selbst nicht aus anderen Farben ermischen kann.",
+    "question": "Im Kunstunterricht brauchst du theoretisch gar keinen riesigen 24er-Farbkasten: Welche drei Grundfarben reichen beim Mischen mit Deckfarben (subtraktive Farbmischung) aus, um praktisch alle anderen Farbtöne herzustellen?",
+    "explanation": "Aus Gelb, Magenta (Rot) und Cyan (Blau) lassen sich Orange, Grün, Violett und hunderte Zwischentöne ermischen – genau deshalb stecken diese drei Tintenfarben auch in fast jedem Farbdrucker! Man nennt sie Primärfarben, weil man sie selbst nicht aus anderen Farben mischen kann.",
     "difficulty": "easy",
     "source": "BUNDLED_OFFLINE",
     "tags": [
+      "Farbenlehre",
       "Kunst",
-      "Farben"
+      "Malerei",
+      "Optik"
     ],
+    "phoneJokerHint": "Achtung, nicht mit Bildschirmen verwechseln! Rot, Grün und Blau gelten für leuchtendes Licht am Handy – auf Papier im Farbkasten oder Drucker brauchst du statt Grün unbedingt ein kräftiges Gelb!",
+    "quickAnswer": "Gelb, Magenta und Cyan",
+    "quickHint": "Schau mal in einen Farbdrucker zu Hause – genau dieselben drei bunten Tintenpatronen stecken darin!",
+    "trueFalseStatement": "Beim Mischen von Deckfarben im Farbkasten gehören Gelb, Magenta und Cyan zu den Grundfarben, aus denen sich fast alle anderen Farben mischen lassen.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Grün, Orange und Violett",
-      "Weiß, Grau und Schwarz",
-      "Gelb, Rot (Magenta) und Blau (Cyan)",
-      "Braun, Gelb und Rosa"
+      "Rot, Grün und Blau (RGB)",
+      "Orange, Grün und Violett",
+      "Gelb, Magenta (Rot) und Cyan (Blau)",
+      "Gelb, Grün und Dunkelblau"
     ],
     "correctIndex": 2
   },
   {
     "id": "kultur-007",
     "category": "KULTUR_MEDIEN",
-    "question": "Wie nennt man die berühmte japanische Papierfaltkunst, bei der ohne Schere und Kleber Figuren wie Kraniche entstehen?",
-    "explanation": "Origami stammt von den japanischen Wörtern 'ori' (falten) und 'kami' (Papier) – selbst in der Raumfahrt nutzt man Origami-Faltungen für riesige Solarpanel-Segel!",
+    "question": "Nur ein einziges quadratisches Blatt Papier – ohne Schere, ohne Kleber, und trotzdem entstehen filigrane Kraniche, Drachen oder Sterne. Wie heißt diese weltberühmte japanische Papierfaltkunst?",
+    "explanation": "Das Wort ‚Origami‘ setzt sich aus den japanischen Begriffen ‚ori‘ (falten) und ‚kami‘ (Papier) zusammen. Sogar die Raumfahrt hat sich Tricks aus dem Origami abgeschaut, um riesige Sonnensegel winzig klein in Raketen zu verstauen!",
     "difficulty": "easy",
     "source": "BUNDLED_OFFLINE",
     "tags": [
-      "Kultur",
-      "Kunst"
+      "Origami",
+      "Japan",
+      "Kunst",
+      "Kultur"
     ],
+    "phoneJokerHint": "Kleiner Japan-Check aus dem Studio: Kalligrafie ist Schönschrift, Ikebana die Kunst des Blumensteckens und bei Kirigami wird tatsächlich geschnitten – gesucht ist die berühmte Kunst ganz ohne Schere!",
+    "quickAnswer": "Origami",
+    "quickHint": "Der japanische Name setzt sich aus den Wörtern für ‚falten‘ und ‚Papier‘ zusammen.",
+    "trueFalseStatement": "Bei der traditionellen japanischen Faltkunst Origami werden Papierfiguren mit feinen Scherenschnitten und Reiskleber zusammengesetzt.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
       "Origami",
       "Kalligrafie",
-      "Mosaik",
-      "Manga"
+      "Ikebana",
+      "Kirigami"
     ],
     "correctIndex": 0
   },
   {
     "id": "kultur-008",
     "category": "KULTUR_MEDIEN",
-    "question": "Was bedeutet der Begriff 'Clickbait' im Internet und in sozialen Medien?",
-    "explanation": "Clickbait (wörtlich „Klick-Köder“) verspricht oft mehr als der Artikel oder das Video hält – ein kritischer Blick spart Zeit und schützt vor Fehlinformationen.",
+    "question": "„Du wirst NIE glauben, was dieser Hund danach tat!“ – solche reißerischen Überschriften begegnen dir ständig in Videos und Feeds. Was bedeutet der Fachbegriff „Clickbait“ für diese Masche?",
+    "explanation": "Clickbait heißt wörtlich ‚Klick-Köder‘: Die Überschrift oder das Vorschaubild weckt gezielt extrem starke Neugier oder Empörung, damit möglichst viele Leute draufklicken – oft für Werbeeinnahmen, obwohl der Inhalt dahinter total harmlos oder banal ist!",
     "difficulty": "easy",
     "source": "BUNDLED_OFFLINE",
     "tags": [
+      "Clickbait",
       "Medienkompetenz",
+      "Internet",
       "Digitales"
     ],
+    "phoneJokerHint": "Zerleg das Wort einfach ins Englische: ‚Click‘ kennst du von der Maus, und ‚bait‘ ist beim Angeln der Köder am Haken – wer beißt da wohl an, wenn die Überschrift zu verrückt klingt?",
+    "quickAnswer": "Reißerische Klick-Köder",
+    "quickHint": "Übersetze das englische Wort ‚bait‘ aus dem Angelsport ins Deutsche – genau das wird hier digital ausgeworfen!",
+    "trueFalseStatement": "Das englische Wort ‚Clickbait‘ bedeutet wörtlich ‚Klick-Köder‘ und beschreibt übertrieben neugierig machende Überschriften, die Klicks anlocken sollen.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Ein Programm, das kaputte Maus-Tasten repariert",
-      "Ein kostenloses Musik-Archiv für Videos",
-      "Eine besonders sichere Verschlüsselung",
-      "Übertrieben neugierig machende Überschriften, die vor allem Klicks anlocken sollen"
+      "Ein technischer Fehler, bei dem ein Link auf eine völlig falsche Website weiterleitet",
+      "Ein kleines Programm, das automatisch hunderte Likes unter eigene Videos setzt",
+      "Eine geheime Werbeanzeige, die sich als normale Nachricht eines Freundes tarnt",
+      "Eine übertrieben neugierig machende Überschrift, die vor allem Klicks anlocken soll"
     ],
     "correctIndex": 3
   },
   {
     "id": "kultur-009",
     "category": "KULTUR_MEDIEN",
-    "question": "Klang-Experiment: Du füllst drei gleiche Trinkgläser unterschiedlich hoch mit Wasser und klopfst vorsichtig mit einem Löffel gegen den Rand. Welches Glas klingt am tiefsten?",
-    "explanation": "Je mehr Wasser im Glas ist, desto mehr Masse muss mitschwingen – die Schwingung wird langsamer und der Ton klingt tiefer! (Beim Pusten über den Rand ist es genau umgekehrt.)",
+    "question": "Studio-Experiment für Musiker: Auf dem Tisch stehen drei identische Trinkgläser – eins ist fast leer, eins halb voll und eins fast randvoll mit Wasser. Du klopfst jedes Glas vorsichtig mit einem Metalllöffel am Rand an. Welches Glas erzeugt den tiefsten Ton?",
+    "explanation": "Beim Anklopfen schwingt das Glas zusammen mit dem Wasser darin – je mehr Wasser im Glas ist, desto mehr Masse muss bewegt werden, die Schwingung wird langsamer und der Ton klingt tiefer! Beim Pusten über den Rand ist es übrigens genau umgekehrt, weil dann die Luft im Glas schwingt.",
     "difficulty": "hard",
     "source": "BUNDLED_OFFLINE",
     "tags": [
-      "Musik",
       "Akustik",
+      "Musik",
+      "Schall",
       "Experiment"
     ],
+    "phoneJokerHint": "Vorsicht, klassische Denkfalle! Beim Anklopfen schwingt nicht die Luft, sondern das Glas selbst mit dem ganzen Wasser drin – und je schwerer etwas ist, desto langsamer und tiefer brummt es!",
+    "quickAnswer": "Das fast volle Glas",
+    "quickHint": "Denk an ein großes, schweres Musikinstrument wie einen Kontrabass im Vergleich zu einer leichten Geige: Mehr Masse schwingt langsamer!",
+    "trueFalseStatement": "Wenn man mehrere gleiche Trinkgläser unterschiedlich hoch mit Wasser füllt und mit einem Löffel dagegenklopft, klingt das fast leere Glas am tiefsten.",
+    "trueFalseIsTrue": false,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Das Glas mit dem meisten Wasser",
-      "Das fast leere Glas",
-      "Alle drei Gläser klingen exakt gleich hoch",
-      "Nur das mittlere Glas erzeugt überhaupt einen Ton"
+      "Das fast leere Glas – weil es innen den größten leeren Resonanzraum besitzt",
+      "Das fast volle Glas – weil die größere Wassermasse das Glas langsamer schwingen lässt",
+      "Das halb volle Glas – weil sich Luft und Wasser genau im Gleichgewicht befinden",
+      "Alle drei Gläser klingen gleich hoch – nur die Lautstärke verändert sich deutlich"
     ],
-    "correctIndex": 0
+    "correctIndex": 1
   },
   {
     "id": "kultur-010",
     "category": "KULTUR_MEDIEN",
-    "question": "Film-Experiment: Du zeichnest auf die Ecken eines Notizblocks 25 leicht veränderte Strichmännchen-Bilder und blätterst sie blitzschnell mit dem Daumen durch. Was nimmt dein Auge wahr?",
-    "explanation": "Ab etwa 16 bis 24 Einzelbildern pro Sekunde verschmilzt unser Gehirn die Standbilder zu einer flüssigen Bewegung – so funktioniert jedes Daumenkino und jeder Kinofilm!",
+    "question": "Studio-Experiment mit dem Notizblock: Du zeichnest auf die unteren Ecken von 25 aufeinanderfolgenden Seiten ein Strichmännchen in winzig veränderten Schritt-Positionen und blätterst die Seiten blitzschnell mit dem Daumen durch. Was nimmt dein Gehirn wahr?",
+    "explanation": "Ab rund 16 bis 24 Einzelbildern pro Sekunde kann unser Auge die winzigen Pausen nicht mehr trennen – das Gehirn verschmilzt die starren Zeichnungen zu einer flüssigen Bewegung! Genau nach diesem Daumenkino-Trick funktioniert bis heute jeder Zeichentrick- und Kinofilm.",
     "difficulty": "easy",
     "source": "BUNDLED_OFFLINE",
     "tags": [
+      "Daumenkino",
       "Film",
-      "Medien",
+      "Optik",
       "Experiment"
     ],
+    "phoneJokerHint": "Das hast du bestimmt schon mal am Rand eines alten Schulhefts ausprobiert! Man nennt das Ganze ‚Daumenkino‘ – und das Wort ‚Kino‘ steckt da nicht umsonst drin!",
+    "quickAnswer": "Eine flüssige Bewegung",
+    "quickHint": "Dieses Mini-Spielzeug aus Papier trägt den Namen eines Fingers und eines Gebäudes, in dem Filme laufen.",
+    "trueFalseStatement": "Ab einer schnellen Abfolge von etwa 16 bis 24 Einzelbildern pro Sekunde verschmilzt unser Gehirn starre Zeichnungen zu einer flüssigen Bewegung.",
+    "trueFalseIsTrue": true,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Die Seiten bleiben optisch komplett leer",
-      "Eine flüssige Bewegung – genau nach dem Prinzip von Zeichentrickfilmen",
-      "Nur die erste und die letzte Zeichnung sind erkennbar",
-      "Die Striche erscheinen rückwärts auf dem Kopf"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "kultur-011",
-    "category": "KULTUR_MEDIEN",
-    "question": "Schätzfrage: Wie viele Tasten (weiße und schwarze zusammen) hat ein klassisches Konzertklavier?",
-    "explanation": "Ein Standard-Klavier besitzt genau 88 Tasten: 52 weiße und 36 schwarze Tasten – das umfasst etwas mehr als sieben Oktaven.",
-    "difficulty": "medium",
-    "source": "BUNDLED_OFFLINE",
-    "tags": [
-      "Musik",
-      "Instrumente",
-      "Schätzen"
-    ],
-    "type": "ESTIMATION",
-    "unit": "Tasten",
-    "minRange": 40,
-    "maxRange": 140,
-    "correctValue": 88,
-    "tolerancePercent": 15
-  },
-  {
-    "id": "kultur-012",
-    "category": "KULTUR_MEDIEN",
-    "question": "Schätzfrage: Wie viele Einzelbilder zeigt ein klassischer Kinofilm pro Sekunde auf der Leinwand?",
-    "explanation": "Seit fast 100 Jahren laufen klassische Kinofilme mit 24 Bildern pro Sekunde – bei 90 Minuten Spielzeit sind das fast 130.000 einzelne Fotos!",
-    "difficulty": "medium",
-    "source": "BUNDLED_OFFLINE",
-    "tags": [
-      "Film",
-      "Medien",
-      "Schätzen"
-    ],
-    "type": "ESTIMATION",
-    "unit": "Bilder/s",
-    "minRange": 5,
-    "maxRange": 80,
-    "correctValue": 24,
-    "tolerancePercent": 20
-  },
-  {
-    "id": "kultur-013",
-    "category": "KULTUR_MEDIEN",
-    "question": "Warum hängen beim Filmdreh von Fantasy- oder Sci-Fi-Filmen oft leuchtend grüne Wände (Greenscreens) hinter den Schauspielerinnen und Schauspielern?",
-    "explanation": "Die Technik heißt Chroma-Keying! Man nimmt knalliges Grün (oder Blau), weil diese Farbe in der menschlichen Haut nicht vorkommt – so verschwindet nur der Hintergrund und nicht das Gesicht.",
-    "difficulty": "easy",
-    "source": "JSON_IMPORT",
-    "tags": [
-      "Filmtricks",
-      "Medien",
-      "Film"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "Weil Kameras nur vor Grün scharf stellen können",
-      "Weil der Computer diese genau festgelegte Farbe später transparent machen und durch jeden beliebigen Hintergrund ersetzen kann",
-      "Weil grüne Wände die Stimmen im Studio besser dämpfen",
-      "Weil Schauspieler vor grünen Wänden weniger blinzeln"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "kultur-014",
-    "category": "KULTUR_MEDIEN",
-    "question": "Wie heißt die berühmte Technik bei Animationsfilmen wie „Shaun das Schaf“ oder „Wallace & Gromit“, bei der echte Knetfiguren winzig bewegt und Bild für Bild fotografiert werden?",
-    "explanation": "Bei Stop-Motion wird eine Figur für eine einzige Sekunde Film oft 12- bis 24-mal um Millimeter verstellt und abfotografiert – für einen ganzen Kinofilm dauert das oft mehrere Jahre!",
-    "difficulty": "medium",
-    "source": "JSON_IMPORT",
-    "tags": [
-      "Filmtricks",
-      "Animationsstudios",
-      "Film"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "Stop-Motion",
-      "Zeitraffer-Zoom",
-      "3D-Laserscan",
-      "Greenscreen"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "kultur-015",
-    "category": "KULTUR_MEDIEN",
-    "question": "Welche schwedische Kinderbuchautorin erfand „Pippi Langstrumpf“, „Michel aus Lönneberga“ und „Ronja Räubertochter“?",
-    "explanation": "Astrid Lindgren erfand Pippi Langstrumpf ursprünglich als Gute-Nacht-Geschichte für ihre kranke Tochter Karin – heute kennen Kinder auf der ganzen Welt die Villa Kunterbunt!",
-    "difficulty": "easy",
-    "source": "JSON_IMPORT",
-    "tags": [
-      "Kinderbuch-Klassiker",
-      "Literatur"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "Astrid Lindgren",
-      "Cornelia Funke",
-      "Christine Nöstlinger",
-      "Kirsten Boie"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "kultur-016",
-    "category": "KULTUR_MEDIEN",
-    "question": "Welches berühmte Filmstudio schuf 1995 mit „Toy Story“ den ersten komplett am Computer animierten abendfüllenden Kinofilm der Geschichte?",
-    "explanation": "Pixar revolutionierte mit ‚Toy Story‘ das Kino – später folgten Hits wie ‚Findet Nemo‘, ‚Alles steht Kopf‘ und ‚WALL-E‘.",
-    "difficulty": "medium",
-    "source": "JSON_IMPORT",
-    "tags": [
-      "Animationsstudios",
-      "Film",
-      "Medien"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "DreamWorks",
-      "Pixar",
-      "Aardman Animations",
-      "Studio Ghibli"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "kultur-017",
-    "category": "KULTUR_MEDIEN",
-    "question": "In welchem berühmten deutschen Kinderbuch-Klassiker von Erich Kästner verfolgt eine Gruppe Kinder gemeinsam einen Dieb quer durch Berlin?",
-    "explanation": "‚Emil und die Detektive‘ erschien schon 1929 und war eines der ersten Kinderbücher, das mitten im echten Alltag einer modernen Großstadt spielte.",
-    "difficulty": "easy",
-    "source": "JSON_IMPORT",
-    "tags": [
-      "Kinderbuch-Klassiker",
-      "Literatur"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "Die Vorstadtkrokodile",
-      "Emil und die Detektive",
-      "Tintenherz",
-      "Krabat"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "kultur-018",
-    "category": "KULTUR_MEDIEN",
-    "question": "Was verbirgt sich hinter dem Filmtrick „Motion Capture“, der zum Beispiel bei fantastischen Filmwesen eingesetzt wird?",
-    "explanation": "Mit Motion Capture (kurz MoCap) erwecken echte Schauspieler digitale Figuren wie Gollum oder die Na'vi aus ‚Avatar‘ täuschend echt zum Leben.",
-    "difficulty": "medium",
-    "source": "JSON_IMPORT",
-    "tags": [
-      "Filmtricks",
-      "Film",
-      "Digitales"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "Schauspieler tragen spezielle Anzüge mit Markern, die ihre echten Bewegungen und Mimik direkt auf eine digitale Computerfigur übertragen",
-      "Alle Figuren werden aus Papier ausgeschnitten",
-      "Die Stimmen werden doppelt so schnell abgespielt",
-      "Eine Kamera filmt den Film rückwärts ab"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "kultur-019",
-    "category": "KULTUR_MEDIEN",
-    "question": "Welches weltberühmte japanische Animationsstudio rund um Regisseur Hayao Miyazaki schuf Meisterwerke wie „Chihiros Reise ins Zauberland“ und „Mein Nachbar Totoro“?",
-    "explanation": "Studio Ghibli ist berühmt für seine liebevoll handgezeichneten Welten, starke junge Heldinnen und tiefgründige Geschichten über Natur und Mut.",
-    "difficulty": "medium",
-    "source": "JSON_IMPORT",
-    "tags": [
-      "Animationsstudios",
-      "Film",
-      "Kultur"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "Studio Ghibli",
-      "Pixar Animation",
-      "Illumination",
-      "Blue Sky Studios"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "kultur-020",
-    "category": "KULTUR_MEDIEN",
-    "question": "Wofür steht das Wort „Deepfake“ in der Medienwelt?",
-    "explanation": "Deepfakes können Gesichter oder Stimmen echter Menschen verblüffend realistisch nachahmen – deshalb lohnt es sich bei brisanten Clips immer, die Quelle genau zu prüfen!",
-    "difficulty": "medium",
-    "source": "JSON_IMPORT",
-    "tags": [
-      "Medienkompetenz",
-      "KI",
-      "Digitales"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "Für täuschend echt wirkende, von Künstlicher Intelligenz manipulierte Videos, Fotos oder Stimmen",
-      "Für ein Unterwasser-Foto mit Speziallinse",
-      "Für einen besonders tiefen Bass-Ton in Kinofilmen",
-      "Für ein extrem langes Theaterstück"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "kultur-021",
-    "category": "KULTUR_MEDIEN",
-    "question": "Welche deutsche Bestseller-Autorin schrieb die berühmten Jugendbuch-Welten „Tintenherz“, „Herr der Diebe“ und „Die Wilden Hühner“?",
-    "explanation": "Cornelia Funke begann zunächst als Illustratorin für Kinderbücher, bevor sie ihre eigenen Welten erschuf – ihre Bücher wurden in mehr als 40 Sprachen übersetzt.",
-    "difficulty": "medium",
-    "source": "JSON_IMPORT",
-    "tags": [
-      "Kinderbuch-Klassiker",
-      "Literatur"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "Suzanne Collins",
-      "Cornelia Funke",
-      "J. K. Rowling",
-      "Astrid Lindgren"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "kultur-022",
-    "category": "KULTUR_MEDIEN",
-    "question": "Wie heißen die Menschen beim Film, die im Tonstudio mit überraschenden Alltagsgegenständen – wie Kohlköpfen, Kies oder Lederhandschuhen – passende Filmgeräusche neu aufnehmen?",
-    "explanation": "Knirschender Schnee entsteht im Studio oft aus Kartoffelstärke in einem Lederbeutel, und das Flattern von Vogelflügeln aus echten Lederhandschuhen – die Kunst der Foley Artists!",
-    "difficulty": "medium",
-    "source": "JSON_IMPORT",
-    "tags": [
-      "Filmtricks",
-      "Film",
-      "Akustik"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "Stuntleute",
-      "Maskenbildner",
-      "Geräuschemacher (Foley Artists)",
-      "Requisiteure"
+      "Die einzelnen Striche verschwimmen zu einem einzigen grauen Fleck ohne Form",
+      "Das Auge erkennt scharf nur die allererste und die allerletzte Zeichnung",
+      "Das Strichmännchen scheint sich wie in einem kurzen Zeichentrickfilm flüssig zu bewegen",
+      "Die Figur wirkt doppelt so groß und scheint rückwärts über die Seite zu laufen"
     ],
     "correctIndex": 2
   },
   {
-    "id": "kultur-023",
+    "id": "kultur-011",
     "category": "KULTUR_MEDIEN",
-    "question": "In welcher bekannten Oper von Wolfgang Amadeus Mozart kommen der lustige Vogelfänger Papageno und die mächtige Königin der Nacht vor?",
-    "explanation": "‚Die Zauberflöte‘ wurde 1791 in Wien uraufgeführt und ist bis heute eine der beliebtesten und meistgespielten Opern der Welt.",
+    "question": "Schätzfrage im Konzertsaal: Ein großer Konzertflügel deckt fast den gesamten Tonumfang eines Sinfonieorchesters ab. Wie viele Tasten (weiße und schwarze zusammengerechnet) liegen auf seiner Klaviatur?",
+    "explanation": "Ein klassisches Konzertklavier besitzt genau 88 Tasten – 52 weiße für die Stammtöne und 36 schwarze für die Halbtöne! Zusammengenommen ergibt das sieben vollständige Oktaven plus drei zusätzliche Tasten am tiefen Ende.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Klavier",
+      "Musik",
+      "Instrumente",
+      "Schätzen"
+    ],
+    "phoneJokerHint": "Kleiner Rechentipp aus dem Studio: Sieben Oktaven mal zwölf Tasten sind schon 84 – zähl noch vier Extratasten dazu, und du landest bei einer unverwechselbaren Schnapszahl unter 100!",
+    "type": "ESTIMATION",
+    "unit": "Tasten",
+    "minRange": 30,
+    "maxRange": 120,
+    "correctValue": 88,
+    "tolerancePercent": 12,
+    "anchorHint": "Zum Vergleich: Eine einzelne Oktave besteht aus 12 Tasten (7 weißen und 5 schwarzen), und ein Klavier umfasst etwas mehr als sieben Oktaven."
+  },
+  {
+    "id": "kultur-012",
+    "category": "KULTUR_MEDIEN",
+    "question": "Schätzfrage aus dem Kinosaal: Eigentlich zeigt eine Kinoleinwand gar keine echte Bewegung, sondern blitzschnell wechselnde Standfotos. Wie viele Einzelbilder laufen bei einem klassischen Kinofilm pro Sekunde über die Leinwand?",
+    "explanation": "Seit der Einführung des Tonfilms Ende der 1920er-Jahre laufen klassische Kinofilme weltweit mit genau 24 Bildern pro Sekunde! Bei einem 90-minütigen Spielfilm flimmern also fast 130.000 einzelne Fotos an deinen Augen vorbei.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Kino",
+      "Filmtechnik",
+      "Medien",
+      "Schätzen"
+    ],
+    "phoneJokerHint": "Denk mal an die Zahl der Stunden an einem Tag! Genau so viele Fotos pro Sekunde hat sich Hollywood vor fast 100 Jahren als festen Kinostandard ausgesucht.",
+    "type": "ESTIMATION",
+    "unit": "Bilder/s",
+    "minRange": 8,
+    "maxRange": 72,
+    "correctValue": 24,
+    "tolerancePercent": 20,
+    "anchorHint": "Zum Vergleich: Moderne Videospiele laufen oft mit 60 Bildern pro Sekunde – klassisches Kino kommt aber mit deutlich weniger als der Hälfte aus."
+  },
+  {
+    "id": "kultur-013",
+    "category": "KULTUR_MEDIEN",
+    "question": "Drachenflüge über Vulkanen oder Spaziergänge auf dem Mars: Hinter den Kulissen vieler Blockbuster hängen einfach riesige knallgrüne Stoffwände. Wozu genau dienen diese Greenscreens beim Filmdreh?",
+    "explanation": "Mit dem sogenannten Chroma-Keying macht der Computer exakt diesen einheitlichen Grünton im fertigen Bild durchsichtig und setzt jede beliebige digitale Kulisse dahinter! Knallgrün wählt man, weil es kaum in Hautfarben vorkommt – nur grüne Kleidung darf am Set niemand tragen.",
     "difficulty": "easy",
     "source": "JSON_IMPORT",
     "tags": [
-      "Musik",
-      "Klassik",
-      "Kultur"
+      "Greenscreen",
+      "Filmtricks",
+      "Medien",
+      "Film"
     ],
+    "phoneJokerHint": "Stell dir mal eine Wetterkarte im Fernsehen vor: Der Moderator steht in echt vor einer grünen Wand, und für die Zuschauer erscheint dort plötzlich ganz Deutschland – der Computer tauscht also eine bestimmte Farbe aus!",
+    "quickAnswer": "Hintergrund digital ersetzen",
+    "quickHint": "Im Schnittprogramm am Computer wird genau diese eine Farbe wie mit einem digitalen Radiergummi entfernt.",
+    "trueFalseStatement": "Beim Filmdreh vor einem Greenscreen dürfen Schauspielerinnen und Schauspieler problemlos knallgrüne T-Shirts in exakt demselben Farbton tragen.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Hänsel und Gretel",
-      "Carmen",
-      "Der Nussknacker",
-      "Die Zauberflöte"
+      "Der Computer kann diesen genauen Farbton transparent machen und durch jeden Hintergrund ersetzen",
+      "Die leuchtende Oberfläche reflektiert das Studiolicht so, dass keinerlei harte Schatten entstehen",
+      "Der grüne Stoff schluckt störenden Hall im Studio und verbessert die Tonaufnahme der Stimmen",
+      "Die grelle Kontrastfarbe hilft modernen Filmkameras dabei, bewegte Personen automatisch scharf zu stellen"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "kultur-014",
+    "category": "KULTUR_MEDIEN",
+    "question": "Bei Kult-Animationsfilmen wie „Shaun das Schaf“ oder „Wallace & Gromit“ steckt unfassbare Handarbeit: Echte Knetfiguren werden winzig bewegt, fotografiert, wieder bewegt und erneut fotografiert. Wie heißt diese Filmtechnik?",
+    "explanation": "Bei Stop-Motion wird die Bewegung buchstäblich ‚angehalten‘ und Bild für Bild eingefangen! Für eine einzige Sekunde Film verstellen die Künstler eine Figur bis zu 24-mal um Millimeter – ein einziger Kinofilm dauert so oft drei bis fünf Jahre.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Stop-Motion",
+      "Animationsfilm",
+      "Filmtricks",
+      "Film"
+    ],
+    "phoneJokerHint": "Übersetze die englischen Begriffe mal wörtlich! Motion Capture fängt echte Bewegungen von Menschen ein, Chroma-Keying ist der Greenscreen – gesucht ist das Verfahren, bei dem die Bewegung für jedes Foto angehalten wird!",
+    "quickAnswer": "Stop-Motion",
+    "quickHint": "Der englische Fachbegriff bedeutet wörtlich ‚angehaltene Bewegung‘.",
+    "trueFalseStatement": "Bei der Stop-Motion-Technik werden echte Figuren wie Knetmodelle Stück für Stück minimal verändert und Bild für Bild abfotografiert.",
+    "trueFalseIsTrue": true,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Motion Capture",
+      "Zeitraffer-Kino",
+      "Chroma-Keying",
+      "Stop-Motion"
     ],
     "correctIndex": 3
   },
   {
-    "id": "kultur-024",
+    "id": "kultur-015",
     "category": "KULTUR_MEDIEN",
-    "question": "Warum darf man ein fremdes Foto aus einer Internet-Suchmaschine nicht einfach ohne Erlaubnis auf der eigenen Website oder im öffentlichen Kanal posten?",
-    "explanation": "Fast jedes Foto, Lied und Video ist durch das Urheberrecht geschützt. Für eigene Projekte nutzt man am besten eigene Aufnahmen oder Bilder mit freier Lizenz (z. B. Creative Commons).",
+    "question": "Ein Mädchen, das sein eigenes Pferd hochheben kann, ein Lausbub im Holzschuppen und eine mutige Räubertochter im Wald: Welche schwedische Schriftstellerin schenkte der Welt „Pippi Langstrumpf“, „Michel aus Lönneberga“ und „Ronja Räubertochter“?",
+    "explanation": "Astrid Lindgren erfand Pippi Langstrumpf im Jahr 1941 spontan als Gute-Nacht-Geschichte für ihre kranke Tochter Karin – der Name stammte sogar von Karin selbst! Heute gehören Lindgrens Bücher zu den meistübersetzten Kinderbüchern der gesamten Welt.",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Astrid Lindgren",
+      "Kinderbücher",
+      "Literatur",
+      "Schweden"
+    ],
+    "phoneJokerHint": "Länder-Check aus dem Studio: Cornelia Funke kommt aus Deutschland und Christine Nöstlinger aus Österreich. Gesucht ist die schwedische Autorin, die sich Pippi ursprünglich am Krankenbett ihrer Tochter ausgedacht hat!",
+    "quickAnswer": "Astrid Lindgren",
+    "quickHint": "Nach dieser berühmten schwedischen Autorin sind in Deutschland hunderte Grundschulen benannt.",
+    "trueFalseStatement": "Die berühmten Kinderbuchfiguren Pippi Langstrumpf und Ronja Räubertochter stammen aus der Feder der deutschen Autorin Cornelia Funke.",
+    "trueFalseIsTrue": false,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Christine Nöstlinger",
+      "Astrid Lindgren",
+      "Cornelia Funke",
+      "Selma Lagerlöf"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "kultur-016",
+    "category": "KULTUR_MEDIEN",
+    "question": "Als im Jahr 1995 „Toy Story“ in die Kinos kam, war das eine historische Sensation: Zum allerersten Mal entstand ein kompletter, abendfüllender Kinofilm ausschließlich am Computer! Welches berühmte Animationsstudio schuf diesen Meilenstein?",
+    "explanation": "Pixar Animation Studios revolutionierte mit ‚Toy Story‘ das Kino – die sprechenden Spielzeuge Woody und Buzz Lightyear starteten eine ganze Ära computeranimierter Filme! Später folgten Hits wie ‚Findet Nemo‘, ‚WALL-E‘ und ‚Alles steht Kopf‘.",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
-      "Medienkompetenz",
-      "Recht",
-      "Digitales"
+      "Pixar",
+      "Animationsfilm",
+      "Filmgeschichte",
+      "Medien"
     ],
+    "phoneJokerHint": "Denk sofort an das berühmte Studio-Logo vor dem Film! Aardman macht Knetfilme wie ‚Shaun das Schaf‘, Ghibli zeichnet in Japan – aber bei welchem Studio zerquetscht die kleine Schreibtischlampe das ‚I‘?",
+    "quickAnswer": "Pixar",
+    "quickHint": "Im berühmten Vorspann dieses Studios hüpft eine kleine weiße Schreibtischlampe auf den Buchstaben ‚I‘.",
+    "trueFalseStatement": "Mit ‚Toy Story‘ brachte das Studio Pixar im Jahr 1995 den ersten vollständig am Computer animierten abendfüllenden Kinofilm der Geschichte heraus.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Weil Browser keine fremden Bilder anzeigen können",
-      "Weil Fotos nur nachts geteilt werden dürfen",
-      "Weil das Urheberrecht die Fotografinnen und Fotografen schützt und erst ihre Zustimmung oder eine freie Lizenz nötig ist",
-      "Weil Internetbilder beim Herunterladen unscharf werden"
+      "DreamWorks Animation",
+      "Aardman Animations",
+      "Pixar",
+      "Studio Ghibli"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "kultur-017",
+    "category": "KULTUR_MEDIEN",
+    "question": "Ein Junge fährt allein im Zug nach Berlin, schläft kurz ein – und plötzlich ist sein ganzes Geld gestohlen! Doch bald trommelt er eine clevere Kinderbande zusammen und verfolgt den Dieb quer durch die Großstadt. Wie heißt dieser berühmte Klassiker von Erich Kästner?",
+    "explanation": "‚Emil und die Detektive‘ erschien bereits 1929 und war sofort ein Welterfolg, weil Kinder hier erstmals mutig und selbstständig mitten im echten Großstadtalltag ermittelten! Erich Kästner schrieb übrigens auch ‚Das fliegende Klassenzimmer‘ und ‚Das doppelte Lottchen‘.",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Erich Kästner",
+      "Kinderbücher",
+      "Literatur",
+      "Klassiker"
+    ],
+    "phoneJokerHint": "Kleiner Bücher-Check: ‚Pünktchen und Anton‘ ist zwar auch von Erich Kästner, spielt aber ohne Diebesjagd quer durch Berlin – in dem gesuchten Buch steckt das Wort für die kleinen Spürnasen direkt im Titel!",
+    "quickAnswer": "Emil und die Detektive",
+    "quickHint": "Die Geschichte heißt nach dem Vornamen des bestohlenen Jungen und den kleinen Ermittlern, die ihm in Berlin helfen.",
+    "trueFalseStatement": "Der Kinderbuchklassiker ‚Die Vorstadtkrokodile‘ handelt von einem Jungen, dem im Zug nach Berlin sein Geld gestohlen wird.",
+    "trueFalseIsTrue": false,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Emil und die Detektive",
+      "Die Vorstadtkrokodile",
+      "Pünktchen und Anton",
+      "Die rote Zora"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "kultur-018",
+    "category": "KULTUR_MEDIEN",
+    "question": "In modernen Fantasy-Filmen tragen Schauspieler manchmal eng anliegende graue Anzüge voller kleiner weißer Kugeln und winzige Punkte im Gesicht. Welcher clevere Filmtrick namens „Motion Capture“ steckt dahinter?",
+    "explanation": "Bei Motion Capture (kurz MoCap) zeichnen Spezialkameras jede kleinste Bewegung und Mimik echter Schauspieler auf und übertragen sie in Echtzeit auf digitale Filmwesen wie Gollum oder die Na'vi aus ‚Avatar‘! So wirken Computerfiguren verblüffend lebendig und menschlich.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Motion Capture",
+      "Filmtricks",
+      "Animation",
+      "Digitales"
+    ],
+    "phoneJokerHint": "Schau einfach auf die beiden englischen Wörter: ‚Motion‘ heißt Bewegung und ‚Capture‘ heißt einfangen – die Punkte am Anzug sind wie digitale Marionettenfäden für eine Computerfigur!",
+    "quickAnswer": "Bewegungen auf 3D-Figur übertragen",
+    "quickHint": "Übersetze ‚Motion‘ (Bewegung) und ‚Capture‘ (einfangen) – genau das machen die Kameras mit den weißen Punkten am Anzug!",
+    "trueFalseStatement": "Bei der Filmtechnik Motion Capture werden die echten Bewegungen und Gesichtsausdrücke von Schauspielern digital erfasst und auf Computerfiguren übertragen.",
+    "trueFalseIsTrue": true,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Die Anzüge schützen Stuntleute bei besonders gefährlichen Sprüngen vor Verletzungen",
+      "Die kleinen Kugeln leuchten im Dunkeln, damit Kameras Szenen ganz ohne Scheinwerfer filmen können",
+      "Die Punkte messen den Puls der Schauspieler, um besonders spannende Szenen auszuwählen",
+      "Die Marker erfassen echte Bewegungen und Mimik und übertragen sie auf digitale Filmfiguren"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "kultur-019",
+    "category": "KULTUR_MEDIEN",
+    "question": "Ein flauschiger Waldgeist an einer verregneten Bushaltestelle und ein mutiges Mädchen in einem verzauberten Badehaus: Welches weltberühmte japanische Animationsstudio rund um Regisseur Hayao Miyazaki schuf „Mein Nachbar Totoro“ und „Chihiros Reise ins Zauberland“?",
+    "explanation": "Studio Ghibli wurde 1985 in Tokio gegründet und ist weltberühmt für seine detailverliebten, von Hand gezeichneten Welten! ‚Chihiros Reise ins Zauberland‘ gewann als erster Anime überhaupt den Oscar für den besten Animationsfilm.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Studio Ghibli",
+      "Anime",
+      "Animationsfilm",
+      "Japan"
+    ],
+    "phoneJokerHint": "Ausschluss-Tipp aus dem Studio: Illumination macht die gelben ‚Minions‘ und Blue Sky erfand ‚Ice Age‘ – gesucht ist das legendäre japanische Studio, dessen Maskottchen der große graue Totoro ist!",
+    "quickAnswer": "Studio Ghibli",
+    "quickHint": "Der Name dieses japanischen Kult-Studios ist eigentlich der italienische Name für einen heißen Wüstenwind aus der Sahara.",
+    "trueFalseStatement": "Die berühmten japanischen Zeichentrickfilme ‚Mein Nachbar Totoro‘ und ‚Chihiros Reise ins Zauberland‘ wurden von Illumination Entertainment produziert.",
+    "trueFalseIsTrue": false,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Illumination Entertainment",
+      "Studio Ghibli",
+      "Toei Animation",
+      "Blue Sky Studios"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "kultur-020",
+    "category": "KULTUR_MEDIEN",
+    "question": "Ein Video zeigt plötzlich einen weltberühmten Star, wie er Dinge sagt, die er in Wahrheit nie ausgesprochen hat – Stimme und Lippenbewegungen wirken erschreckend echt! Wie nennt man solche KI-Fälschungen in der Medienwelt?",
+    "explanation": "Das Wort ‚Deepfake‘ kombiniert ‚Deep Learning‘ (eine Technik der Künstlichen Intelligenz) mit ‚Fake‘ (Fälschung). Weil KI heute Gesichter und Stimmen täuschend echt nachahmen kann, ist ein kritischer Quellencheck bei spektakulären Videos wichtiger denn je!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Deepfake",
+      "Künstliche Intelligenz",
+      "Medienkompetenz",
+      "Digitales"
+    ],
+    "phoneJokerHint": "Schau dir die beiden Wortteile genau an: ‚Fake‘ heißt Fälschung, und ‚Deep‘ kommt von tiefen neuronalen Netzen in der Künstlichen Intelligenz – damit lassen sich Gesichter und Stimmen täuschend echt vertauschen!",
+    "quickAnswer": "KI-manipulierte Videos und Stimmen",
+    "quickHint": "In dem Fachwort stecken ‚Deep Learning‘ aus der Künstlichen Intelligenz und das englische Wort für ‚Fälschung‘.",
+    "trueFalseStatement": "Der Begriff ‚Deepfake‘ setzt sich aus ‚Deep Learning‘ und ‚Fake‘ zusammen und bezeichnet täuschend echte, mit Künstlicher Intelligenz manipulierte Videos, Bilder oder Stimmen.",
+    "trueFalseIsTrue": true,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Künstlich erzeugte Musikstücke, die automatisch im Hintergrund von Videos laufen",
+      "Absichtlich falsch geschriebene Suchbegriffe, die Nutzer auf betrügerische Shops lenken",
+      "Täuschend echt wirkende, von Künstlicher Intelligenz manipulierte Videos, Fotos oder Stimmen",
+      "Versteckte Kamerawinkel, die Gegenstände im Film viel größer wirken lassen als sie sind"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "kultur-021",
+    "category": "KULTUR_MEDIEN",
+    "question": "Ein Buchbinder liest laut vor – und plötzlich purzeln echte Figuren aus den Seiten mitten ins Wohnzimmer! Welche deutsche Bestseller-Autorin erfand „Tintenherz“, „Herr der Diebe“ und „Die Wilden Hühner“?",
+    "explanation": "Cornelia Funke startete ihre Karriere zunächst als Illustratorin, bevor sie selbst fantastische Welten schrieb – heute sind ihre Romane in über 40 Sprachen übersetzt und vielfach verfilmt! Auch ‚Drachenreiter‘ und ‚Gespensterjäger‘ stammen von ihr.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Cornelia Funke",
+      "Fantasy",
+      "Kinderbücher",
+      "Literatur"
+    ],
+    "phoneJokerHint": "Autoren-Check aus dem Studio: J. K. Rowling schrieb ‚Harry Potter‘, Suzanne Collins ‚Die Tribute von Panem‘ und Kirsten Boie ‚Möwenweg‘ – gesucht ist die deutsche Fantasy-Königin mit dem feurigen Nachnamen!",
+    "quickAnswer": "Cornelia Funke",
+    "quickHint": "Ihr Nachname klingt nach einem winzigen glühenden Lichtteilchen, das aus einem Lagerfeuer aufsteigt.",
+    "trueFalseStatement": "Die Fantasy-Trilogie rund um ‚Tintenherz‘ und der Abenteuerroman ‚Herr der Diebe‘ wurden von der britischen Autorin J. K. Rowling geschrieben.",
+    "trueFalseIsTrue": false,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Cornelia Funke",
+      "Kirsten Boie",
+      "Suzanne Collins",
+      "J. K. Rowling"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "kultur-022",
+    "category": "KULTUR_MEDIEN",
+    "question": "Ein zertretener Kohlkopf klingt wie ein heftiger Schlag, ein Beutel voller Kartoffelstärke knirscht exakt wie frischer Schnee, und Lederhandschuhe flattern wie Vogelflügel: Wie heißen die Profis, die solche Filmgeräusche nachträglich im Tonstudio erschaffen?",
+    "explanation": "Geräuschemacher – international ‚Foley Artists‘ nach dem Tonpionier Jack Foley genannt – vertonen Schritte, Rascheln und Alltagsgeräusche perfekt synchron zum fertigen Film! Oft klingen ihre kreativen Tricks im Kino viel realistischer als die echten Originalgeräusche am Set.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Foley Artists",
+      "Filmton",
+      "Filmtricks",
+      "Akustik"
+    ],
+    "phoneJokerHint": "Lass uns die Filmberufe sortieren: Requisiteure kümmern sich um Gegenstände im Bild, Cutter schneiden den Film und Stunt-Profis machen Action – gesucht sind die genialen Klang-Tüftler im Tonstudio!",
+    "quickAnswer": "Geräuschemacher (Foley Artists)",
+    "quickHint": "Im Deutschen verrät schon der Berufsname direkt, dass diese Profis Klänge und Effekte künstlich herstellen.",
+    "trueFalseStatement": "Im Filmtonstudio erzeugen sogenannte Geräuschemacher (Foley Artists) Alltagsgeräusche wie Schneeknirschen oder Flügelschlagen oft kreativ mit Gegenständen wie Kartoffelstärke oder Lederhandschuhen.",
+    "trueFalseIsTrue": true,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Requisiteure",
+      "Cutter",
+      "Stunt-Koordinatoren",
+      "Geräuschemacher (Foley Artists)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "kultur-023",
+    "category": "KULTUR_MEDIEN",
+    "question": "Ein fröhlicher Vogelfänger namens Papageno, eine geheimnisvolle Königin der Nacht mit glasklaren extrem hohen Tönen und ein magisches Musikinstrument: In welcher weltberühmten Oper von Wolfgang Amadeus Mozart spielt diese Geschichte?",
+    "explanation": "‚Die Zauberflöte‘ wurde 1791 in Wien uraufgeführt – nur wenige Wochen vor Mozarts frühem Tod – und begeistert seit über 230 Jahren Kinder wie Erwachsene! Bis heute gehört sie zu den meistgespielten Opern der gesamten Welt.",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Mozart",
+      "Oper",
+      "Klassik",
+      "Musik"
+    ],
+    "phoneJokerHint": "Achtung bei den Werken! ‚Der Nussknacker‘ ist ein Ballett von Tschaikowsky, ‚Hänsel und Gretel‘ von Humperdinck – und bei der gesuchten Mozart-Oper steckt das magische Instrument schon direkt im Namen!",
+    "quickAnswer": "Die Zauberflöte",
+    "quickHint": "Schon der Titel verrät das magische Blasinstrument, das Prinz Tamino auf seiner abenteuerlichen Reise schützt.",
+    "trueFalseStatement": "Die berühmten Figuren Papageno und die Königin der Nacht stammen aus Mozarts Oper ‚Die Hochzeit des Figaro‘.",
+    "trueFalseIsTrue": false,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Hänsel und Gretel",
+      "Die Zauberflöte",
+      "Die Hochzeit des Figaro",
+      "Der Nussknacker"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "kultur-024",
+    "category": "KULTUR_MEDIEN",
+    "question": "Du gestaltest eine eigene Website oder einen öffentlichen Videokanal und findest über eine Suchmaschine ein tolles Foto. Warum darfst du dieses Bild nicht einfach ohne Weiteres kopieren und veröffentlichen?",
+    "explanation": "Fast jedes Foto, Musikstück und Video ist automatisch durch das Urheberrecht geschützt – ganz egal, ob ein Copyright-Zeichen draufsteht oder nicht! Für eigene Veröffentlichungen brauchst du entweder selbst gemachte Fotos, eine Erlaubnis oder Bilder mit freier Lizenz wie Creative Commons.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Urheberrecht",
+      "Medienkompetenz",
+      "Internet",
+      "Recht"
+    ],
+    "phoneJokerHint": "Stell dir vor, du fotografierst tagelang an einem genialen Bild – und plötzlich druckt jemand Fremdes es ungefragt auf T-Shirts oder postet es als seines! Genau davor schützt ein ganz bestimmtes Recht.",
+    "quickAnswer": "Wegen des Urheberrechts",
+    "quickHint": "Es gibt ein wichtiges Gesetz, das Kreative wie Fotografen, Musiker und Autoren davor schützt, dass ihre Werke ungefragt benutzt werden.",
+    "trueFalseStatement": "Auch ohne sichtbares Copyright-Zeichen sind fast alle Fotos im Internet automatisch durch das Urheberrecht geschützt und dürfen nicht einfach öffentlich geteilt werden.",
+    "trueFalseIsTrue": true,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Weil Suchmaschinen alle gefundenen Bilder technisch gegen das Hochladen sperren",
+      "Weil fremde Fotos nur dann benutzt werden dürfen, wenn man sie vorher schwarz-weiß färbt",
+      "Weil das Urheberrecht die Urheber schützt und eine Erlaubnis oder freie Lizenz nötig ist",
+      "Weil Bilder aus dem Internet grundsätzlich nur für schulische Zwecke geschützt sind"
     ],
     "correctIndex": 2
   },
   {
     "id": "kultur-025",
     "category": "KULTUR_MEDIEN",
-    "question": "Filmtrick-Experiment („Erzwungene Perspektive“): Eine Freundin steht weit weg im Hintergrund, und du hältst deine Hand ganz nah vor die Smartphone-Kamera. Wie wirkt das Foto am Ende?",
-    "explanation": "Unser Gehirn bewertet Größen im flachen Foto im Vergleich zueinander! Mit dieser ‚erzwungenen Perspektive‘ ließen Filmteams sogar die Hobbits in ‚Der Herr der Ringe‘ ohne Computer winzig wirken.",
+    "question": "Studio-Experiment für echte Filmtrickser („Erzwungene Perspektive“): Eine Freundin stellt sich zehn Meter weit entfernt in den Hintergrund, während du deine flache Hand direkt vor die Smartphone-Kamera hältst und perfekt ausrichtest. Wie wirkt das fertige Foto?",
+    "explanation": "Da ein Foto keine echte räumliche Tiefe zeigt, vergleicht unser Gehirn Objekte einfach direkt miteinander! Mit dieser ‚erzwungenen Perspektive‘ ließen Filmteams sogar die Hobbits in ‚Der Herr der Ringe‘ ganz ohne Computer winzig klein neben den großen Zauberern wirken.",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
+      "Perspektive",
       "Filmtricks",
       "Optik",
       "Experiment"
     ],
+    "phoneJokerHint": "Denk an die typischen Touristenfotos vor dem Eiffelturm oder dem Schiefen Turm von Pisa: Was nah an der Linse ist, wird riesig – und was weit weg steht, schrumpft im Bild auf Daumengröße!",
+    "quickAnswer": "Freundin wirkt winzig auf Hand",
+    "quickHint": "Du kennst bestimmt die lustigen Urlaubsfotos, auf denen jemand den Schiefen Turm von Pisa scheinbar mit einer Hand abstützt!",
+    "trueFalseStatement": "Bei der Filmtrick-Technik ‚erzwungene Perspektive‘ lässt man Menschen allein durch teure Computeranimationen winzig klein auf einer Hand stehen.",
+    "trueFalseIsTrue": false,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Das Foto wird komplett schwarz-weiß",
-      "Es sieht so aus, als würde deine kleine Freundin direkt auf deiner riesigen Handfläche stehen",
-      "Deine Freundin sieht plötzlich riesig aus",
-      "Die Kamera löscht automatisch den Hintergrund"
+      "Es sieht so aus, als würde deine winzige Freundin direkt auf deiner riesigen Hand stehen",
+      "Deine Freundin wirkt durch den großen Abstand plötzlich doppelt so groß wie deine Hand",
+      "Die Kamera rechnet die Entfernung automatisch um und zeigt beide wieder normal groß",
+      "Beide Motive erscheinen exakt gleich groß, als stünden sie direkt nebeneinander"
     ],
-    "correctIndex": 1
+    "correctIndex": 0
   },
   {
     "id": "kultur-026",
     "category": "KULTUR_MEDIEN",
-    "question": "Farb-Experiment: Du richtest eine rote, eine grüne und eine blaue farbige Lampe (Lichtfarben) in einem dunklen Zimmer genau auf denselben Fleck einer weißen Wand. Welche Farbe entsteht in der Mitte?",
-    "explanation": "Anders als im Wasserfarbkasten mischen sich Lichtfarben additiv: Rot + Grün + Blau ergeben zusammen reines Weiß! Genau aus winzigen roten, grünen und blauen Leuchtpunkten (RGB) bestehen auch Smartphone-Displays.",
+    "question": "Studio-Experiment im abgedunkelten Raum: Drei starke Scheinwerfer mit rotem, grünem und blauem Licht werden exakt auf denselben Punkt einer weißen Wand gerichtet. Welche Lichtfarbe leuchtet dort, wo sich alle drei Lichtkegel überlappen?",
+    "explanation": "Anders als im Deckfarbkasten mischen sich Lichtfarben additiv – es kommt immer mehr Licht hinzu, bis Rot, Grün und Blau zusammen strahlendes Weiß ergeben! Genau aus Millionen winziger roter, grüner und blauer Leuchtpunkte (RGB) zaubert auch dein Smartphone-Display reines Weiß.",
     "difficulty": "hard",
     "source": "JSON_IMPORT",
     "tags": [
-      "Licht",
+      "Lichtfarben",
+      "Optik",
       "Farben",
-      "Medien",
       "Experiment"
     ],
+    "phoneJokerHint": "Achtung, verwechsle Licht nicht mit Wasserfarben! Wenn du im Dunkeln immer mehr bunte Lampen auf denselben Fleck richtest, wird der Fleck garantiert nicht dunkler oder braun, sondern maximal hell!",
+    "quickAnswer": "Strahlendes Weiß",
+    "quickHint": "Denk an ein weißes Blatt im Sonnenlicht oder an einen Computerbildschirm: Wenn alle winzigen RGB-Lämpchen gleichzeitig voll leuchten, wird es nicht dunkel, sondern extrem hell!",
+    "trueFalseStatement": "Wenn man rotes, grünes und blaues Licht in einem dunklen Raum exakt übereinander projiziert, entsteht in der Mitte leuchtend weißes Licht.",
+    "trueFalseIsTrue": true,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Dunkles Lila",
-      "Tiefes Schwarz",
-      "Schlammiges Braun",
-      "Leuchtendes Weiß"
+      "Dunkles, matschiges Braun – genau wie beim Zusammenmischen im Farbkasten",
+      "Tiefes Schwarz – weil sich die drei verschiedenen Lichtwellen gegenseitig auslöschen",
+      "Leuchtendes Violett – weil Rot und Blau das schwächere grüne Licht überstrahlen",
+      "Strahlendes Weiß – weil sich die drei Grundfarben des Lichts additiv zu Weiß verbinden"
     ],
     "correctIndex": 3
   },
   {
     "id": "kultur-027",
     "category": "KULTUR_MEDIEN",
-    "question": "Akustik-Experiment: Du spannst ein Gummiband über eine offene Plastikdose und zupfst es an. Was passiert mit dem Ton, wenn du das Band danach deutlich straffer ziehst und erneut zupfst?",
-    "explanation": "Je stärker eine Saite gespannt ist, desto schneller schwingt sie hin und her – und schnellere Schwingungen hört unser Ohr als höheren Ton. Genau so stimmt man Gitarren, Geigen und Klaviere!",
+    "question": "Studio-Experiment für Saiten-Profis: Über eine offene Plastikdose ist ein elastisches Gummiband gespannt, das beim Anzupfen einen tiefen Ton brummt. Was passiert mit der Tonhöhe, wenn du das Gummiband spürbar straffer spannst und erneut anzupfst?",
+    "explanation": "Je stärker eine Saite oder ein Gummiband gespannt ist, desto schneller schnellt es nach dem Zupfen hin und her – und höhere Schwingungsfrequenzen nimmt unser Ohr als höheren Ton wahr! Genau so stimmen Musikerinnen und Musiker mit den Wirbeln Gitarren, Geigen und Klaviere.",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
-      "Musik",
-      "Schall",
       "Akustik",
+      "Schall",
+      "Musik",
       "Experiment"
     ],
+    "phoneJokerHint": "Mach den Kopf-Test mit einer Gitarre oder einem Luftballon-Hals: Wenn etwas schlabberig locker hängt, schwingt es gemütlich langsam und tief – ziehst du es straff, schnarrt es blitzschnell!",
+    "quickAnswer": "Der Ton wird höher",
+    "quickHint": "Stell dir vor, du drehst am Stimmwirbel einer Gitarre, um die Saite fester anzuziehen – wandert der Ton dann rauf oder runter?",
+    "trueFalseStatement": "Je lockerer eine Gitarrensaite oder ein Gummiband gespannt ist, desto höher klingt der Ton beim Anzupfen.",
+    "trueFalseIsTrue": false,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Das Gummiband erzeugt dann gar keinen Ton mehr",
-      "Der Ton bleibt exakt gleich hoch, wird nur leiser",
-      "Der Ton wird deutlich höher",
-      "Der Ton wird viel tiefer"
+      "Der Ton wird deutlich tiefer, weil das gespannte Band weniger Platz zum Ausschwingen hat",
+      "Der Ton wird deutlich höher, weil das straffere Band schneller hin- und herschwingt",
+      "Die Tonhöhe bleibt exakt gleich, aber der Klang hallt wesentlich länger nach",
+      "Der Ton klingt deutlich dumpfer und leiser, weil das Gummi dünner gedehnt wird"
     ],
-    "correctIndex": 2
+    "correctIndex": 1
   },
   {
     "id": "kultur-028",
     "category": "KULTUR_MEDIEN",
-    "question": "Schätzfrage: Wie viele Musikerinnen und Musiker spielen ungefähr in einem großen klassischen Sinfonieorchester zusammen?",
-    "explanation": "Ein großes Sinfonieorchester umfasst meist rund 80 bis 100 Musikerinnen und Musiker – den größten Teil davon bilden die Streichinstrumente wie Geigen, Bratschen, Celli und Kontrabässe.",
+    "question": "Schätzfrage aus der Klassikwelt: Wenn ein großes Sinfonieorchester ein gewaltiges Konzert aufführt, sitzt die ganze Bühne voller Geigen, Bläser und Schlagwerk. Wie viele Musikerinnen und Musiker spielen in einem großen Sinfonieorchester typischerweise zusammen?",
+    "explanation": "Ein voll besetztes großes Sinfonieorchester zählt meist rund 90 Musikerinnen und Musiker (oft zwischen 80 und 100)! Allein mehr als die Hälfte der gesamten Bühne nehmen dabei die Streichinstrumente ein – von bis zu 30 Geigen bis hin zu den tiefen Kontrabässen.",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
+      "Orchester",
+      "Klassik",
       "Musik",
-      "Instrumente",
       "Schätzen"
     ],
+    "phoneJokerHint": "Stell dir mal die riesige Bühne in einer Konzerthalle vor: Das sind locker drei bis dreieinhalb komplette Schulklassen voller Musikerinnen und Musiker – also knapp unter einer runden Hunderterzahl!",
     "type": "ESTIMATION",
     "unit": "Musiker",
-    "minRange": 20,
-    "maxRange": 180,
+    "minRange": 25,
+    "maxRange": 140,
     "correctValue": 90,
-    "tolerancePercent": 25
+    "tolerancePercent": 20,
+    "anchorHint": "Zum Vergleich: Eine normale Schulklasse hat ungefähr 25 bis 30 Schülerinnen und Schüler."
   },
   {
     "id": "kultur-029",
     "category": "KULTUR_MEDIEN",
-    "question": "Schätzfrage: In welchem Jahr kam mit Disneys „Schneewittchen und die sieben Zwerge“ der allererste abendfüllende Farb-Zeichentrickfilm der Welt ins Kino?",
-    "explanation": "‚Schneewittchen und die sieben Zwerge‘ feierte Ende 1937 Premiere – über 750 Künstlerinnen und Künstler zeichneten dafür Hunderttausende Einzelbilder von Hand!",
+    "question": "Schätzfrage aus der Filmgeschichte: Vor 1937 dauerten Zeichentrickfilme im Kino meistens nur kurze sieben Minuten. Als Walt Disney 1937 mit „Schneewittchen und die sieben Zwerge“ den allerersten abendfüllenden Farb-Zeichentrickfilm der Welt herausbrachte – wie viele Minuten dauerte dieser Meilenstein?",
+    "explanation": "‚Schneewittchen und die sieben Zwerge‘ läuft genau 83 Minuten lang! Dafür zeichneten über 750 Künstlerinnen und Künstler in drei Jahren hunderttausende Einzelbilder komplett von Hand – viele Kritiker hatten vorher gewettet, niemand würde so lange einen Zeichentrickfilm anschauen.",
     "difficulty": "hard",
     "source": "JSON_IMPORT",
     "tags": [
-      "Animationsstudios",
-      "Film",
-      "Geschichte",
+      "Animationsfilm",
+      "Filmgeschichte",
+      "Kino",
       "Schätzen"
     ],
+    "phoneJokerHint": "Denk an typische Kinder- und Familienfilme im Kino: Ein moderner Action-Blockbuster dauert oft über zwei Stunden, aber dieser allererste Zeichentrick-Spielfilm war ein kleines bisschen kürzer als ein 90-minütiges Fußballspiel!",
     "type": "ESTIMATION",
-    "unit": "Jahr",
-    "minRange": 1900,
-    "maxRange": 1990,
-    "correctValue": 1937,
-    "tolerancePercent": 1
+    "unit": "Minuten",
+    "minRange": 35,
+    "maxRange": 180,
+    "correctValue": 83,
+    "tolerancePercent": 15,
+    "anchorHint": "Zum Vergleich: Ein reguläres Fußballspiel dauert ohne Nachspielzeit genau 90 Minuten."
   },
   {
     "id": "ai-natur-101",
     "category": "NATUR_EXPERIMENTE",
-    "question": "Licht-Experiment: Du malst einen Pfeil auf ein Blatt Papier, stellst ein leeres Trinkglas davor und füllst es langsam mit Wasser. Was passiert mit dem Pfeil, wenn du durch das volle Glas hindurchschaust?",
-    "explanation": "Das runde Glas mit Wasser wirkt wie eine Sammellinse und bricht die Lichtstrahlen so stark, dass sie sich überkreuzen – deshalb erscheint das Bild dahinter seitenverkehrt.",
+    "question": "Studio-Experiment mit verblüffendem Effekt: Du malst einen dicken Pfeil nach rechts auf ein Blatt Papier, stellst eine Handbreit davor ein leeres, glattes Trinkglas und gießt es langsam voll Wasser. Was passiert mit dem Pfeil, wenn du durch das volle Wasserglas blickst?",
+    "explanation": "Das runde, mit Wasser gefüllte Glas wirkt wie eine starke zylindrische Sammellinse! Es bricht die einfallenden Lichtstrahlen so stark zur Mitte hin, dass sie sich hinter dem Brennpunkt überkreuzen – links und rechts vertauschen sich, und der Pfeil zeigt plötzlich in die genau entgegengesetzte Richtung!",
     "difficulty": "easy",
     "source": "AI_GENERATED",
     "tags": [
-      "licht",
-      "optik",
-      "experiment",
-      "brechung"
+      "Lichtbrechung",
+      "Optik",
+      "Physik",
+      "Experiment"
     ],
+    "phoneJokerHint": "Vielleicht hast du schon mal durch eine runde Lupe aus größerem Abstand geschaut: Da dreht sich das Bild dahinter komplett um – und das runde Wasserglas macht genau denselben Zaubertrick von links nach rechts!",
+    "quickAnswer": "Pfeil zeigt andersherum",
+    "quickHint": "Ein rundes Glas voller Wasser funktioniert in der Optik wie eine kleine Lupe oder Sammellinse, in der sich Lichtstrahlen kreuzen.",
+    "trueFalseStatement": "Ein rundes, mit Wasser gefülltes Trinkglas wirkt wie eine Sammellinse und kann einen dahinter platzierten Pfeil optisch in die entgegengesetzte Richtung umdrehen.",
+    "trueFalseIsTrue": true,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Der Pfeil scheint plötzlich in die entgegengesetzte Richtung zu zeigen.",
-      "Der Pfeil verschwindet komplett hinter der Wasseroberfläche.",
-      "Der Pfeil färbt sich durch das Wasser deutlich bläulich.",
-      "Der Pfeil wandert optisch nach oben bis zum Glasrand."
+      "Der Pfeil erscheint gestochen scharf, schrumpft aber auf die Hälfte seiner Größe",
+      "Der Pfeil wird durch die Spiegelung im Wasser komplett unsichtbar",
+      "Der Pfeil wandert optisch nach oben bis knapp unter die Wasseroberfläche",
+      "Der Pfeil dreht sich optisch um und zeigt plötzlich nach links"
     ],
-    "correctIndex": 0
+    "correctIndex": 3
   },
   {
     "id": "ai-natur-102",
