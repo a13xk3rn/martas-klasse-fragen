@@ -4519,343 +4519,453 @@
   {
     "id": "sport-004",
     "category": "SPORT_FREIZEIT",
-    "question": "Welche Figur darf beim Schach als einzige über andere Figuren auf dem Brett hinwegspringen?",
-    "explanation": "Der Springer zieht immer in einem L-förmigen Sprung (zwei Felder in eine Richtung und eines zur Seite) und lässt sich von besetzten Feldern dazwischen nicht blockieren.",
+    "question": "Auf dem Schachbrett stehen sich 32 Figuren oft dicht an dicht im Weg – doch eine einzige Figur darf bei ihrem normalen Zug einfach über eigene und gegnerische Figuren hinwegspringen! Welche Schachfigur hat diese Sonderfähigkeit?",
+    "explanation": "Der Springer zieht immer im markanten L-Sprung – zwei Felder geradeaus und eins zur Seite – und lässt sich von besetzten Feldern dazwischen überhaupt nicht aufhalten! Außerdem wechselt er bei jedem einzelnen Zug automatisch die Feldfarbe von Hell auf Dunkel oder umgekehrt.",
     "difficulty": "easy",
     "source": "BUNDLED_OFFLINE",
     "tags": [
       "Schach",
-      "Spiele"
+      "Brettspiele",
+      "Regeln",
+      "Strategie"
     ],
+    "phoneJokerHint": "Guck dir mal die Form der Figuren auf dem Brett an: Welche sieht aus wie ein Tier, das im echten Leben elegant über Hindernisse hüpft – und heißt im Deutschen sogar genau nach dieser Bewegung?",
+    "quickAnswer": "Der Springer",
+    "quickHint": "Diese Figur hat die Form eines Pferdekopfs und trägt ihre besondere Fortbewegung sogar direkt im Namen!",
+    "trueFalseStatement": "Beim Schach ist der Springer die einzige Figur, die bei einem normalen Zug über andere Figuren auf dem Brett hinwegsetzen darf.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
       "Der Läufer",
+      "Die Dame",
       "Der Springer",
-      "Der Turm",
-      "Die Dame"
+      "Der Turm"
     ],
-    "correctIndex": 1
+    "correctIndex": 2
   },
   {
     "id": "sport-005",
     "category": "SPORT_FREIZEIT",
-    "question": "Wie viele Felder besitzt ein klassisches Schachbrett insgesamt?",
-    "explanation": "Ein Schachbrett hat 8 Reihen mal 8 Linien – also genau 64 abwechselnd helle und dunkle Felder.",
+    "question": "Ein Schachbrett ist quadratisch aufgebaut mit acht senkrechten Linien (a bis h) und acht waagerechten Reihen (1 bis 8). Aus wie vielen abwechselnd hellen und dunklen Feldern besteht das Spielfeld insgesamt?",
+    "explanation": "8 mal 8 ergibt exakt 64 Felder – genau 32 helle und 32 dunkle! Zu Beginn einer Partie ist übrigens genau die Hälfte des ganzen Bretts besetzt, denn beide Spieler starten mit je 16 Figuren.",
     "difficulty": "easy",
     "source": "BUNDLED_OFFLINE",
     "tags": [
       "Schach",
+      "Brettspiele",
+      "Mathe",
       "Spiele"
     ],
+    "phoneJokerHint": "Kleiner Kopfrechen-Trick aus dem Studio: Schach hat die Buchstaben A bis H (das sind acht) und die Zahlen 1 bis 8 – einmal kurz das Einmaleins mit 8 bemühen, und du hast die perfekte Quadratzahl!",
+    "quickAnswer": "64 Felder",
+    "quickHint": "Rechne einfach die Quadratzahl von 8 im Kopf aus – acht Reihen mal acht Spalten!",
+    "trueFalseStatement": "Ein klassisches Schachbrett besteht aus insgesamt 81 abwechselnd hellen und dunklen Feldern.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "32",
-      "48",
-      "81",
-      "64"
-    ],
-    "correctIndex": 3
-  },
-  {
-    "id": "sport-006",
-    "category": "SPORT_FREIZEIT",
-    "question": "Wie oft darf eine Volleyball-Mannschaft den Ball höchstens berühren, bevor er wieder über das Netz gespielt werden muss (Block nicht mitgezählt)?",
-    "explanation": "Der klassische Spielzug im Volleyball heißt Annahme – Zuspiel – Angriff: genau drei Berührungen, wobei dieselbe Person nicht zweimal direkt hintereinander spielen darf.",
-    "difficulty": "easy",
-    "source": "BUNDLED_OFFLINE",
-    "tags": [
-      "Volleyball",
-      "Regeln"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "Dreimal",
-      "Zweimal",
-      "Viermal",
-      "Fünfmal"
+      "64 Felder",
+      "48 Felder",
+      "72 Felder",
+      "81 Felder"
     ],
     "correctIndex": 0
   },
   {
+    "id": "sport-006",
+    "category": "SPORT_FREIZEIT",
+    "question": "Blitzschnelle Reflexe am hohen Netz: Wie oft darf eine Volleyball-Mannschaft den Ball im laufenden Spielzug höchstens berühren, bevor er wieder über das Netz auf die gegnerische Seite gespielt werden muss (ein Block direkt am Netz zählt dabei nicht mit)?",
+    "explanation": "Im Volleyball gilt das berühmte Dreier-Prinzip: Annahme (Baggern), Zuspiel (Pritschen) und dann der krachende Angriffsschlag übers Netz! Dabei darf dieselbe Person den Ball allerdings niemals zweimal direkt hintereinander berühren.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Volleyball",
+      "Regeln",
+      "Ballsport",
+      "Sport"
+    ],
+    "phoneJokerHint": "Zähl einfach im Kopf einen perfekten Volleyball-Spielzug mit: Erste Berührung ist die Annahme, zweite das hohe Zuspiel ans Netz – und bei der nächsten muss der Ball rüber ins andere Feld!",
+    "quickAnswer": "Dreimal",
+    "quickHint": "Denk an die klassische Kette im Volleyball: erst annehmen, dann hoch zuspielen, dann schmettern!",
+    "trueFalseStatement": "Im Volleyball darf eine Mannschaft den Ball im regulären Spielzug höchstens dreimal berühren, bevor er wieder über das Netz gespielt werden muss.",
+    "trueFalseIsTrue": true,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Zweimal",
+      "Viermal",
+      "Fünfmal",
+      "Dreimal"
+    ],
+    "correctIndex": 3
+  },
+  {
     "id": "sport-007",
     "category": "SPORT_FREIZEIT",
-    "question": "In welcher Sportart zählen die Punkte innerhalb eines Spiels „15 – 30 – 40 – Spiel“?",
-    "explanation": "Die ungewöhnliche Tennis-Zählweise geht vermutlich auf alte Zifferblätter (15, 30, 45, 60 Minuten) zurück, wobei 45 später einfach zu 40 verkürzt wurde.",
+    "question": "In fast allen Sportarten zählt man ganz brav 1, 2, 3, 4 – doch in einer weltberühmten Rückschlagsportart ruft der Schiedsrichter plötzlich „15 – 30 – 40 – Spiel“! Welche Sportart hat diese verrückte Zählweise?",
+    "explanation": "Diese kuriose Zählweise beim Tennis stammt vermutlich aus dem Mittelalter: Damals drehte man zur Punkteanzeige angeblich Zeiger auf einem Zifferblatt um jeweils eine Viertelstunde (15, 30, 45, 60) weiter – aus ‚45‘ wurde irgendwann einfach der schneller aussprechbare Ruf ‚40‘!",
     "difficulty": "easy",
     "source": "BUNDLED_OFFLINE",
     "tags": [
       "Tennis",
-      "Regeln"
+      "Regeln",
+      "Sportgeschichte",
+      "Sport"
     ],
+    "phoneJokerHint": "Ausschluss-Check aus dem Studio: Bei Tischtennis und Squash geht ein Satz normal bis 11, bei Badminton bis 21 – gesucht ist der Sport aus Wimbledon, bei dem Null sogar ‚Love‘ genannt wird!",
+    "quickAnswer": "Tennis",
+    "quickHint": "Bei diesem Sport auf Rasen, Sand oder Hartplatz gibt es auch den berühmten Begriff ‚Einstand‘ und ‚Matchball‘ – und Null heißt auf Englisch ‚Love‘!",
+    "trueFalseStatement": "Die ungewöhnliche Punktefolge ‚15 – 30 – 40 – Spiel‘ wird bei offiziellen Turnieren im Tischtennis verwendet.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Tischtennis",
-      "Tennis",
       "Badminton",
-      "Handball"
+      "Tennis",
+      "Tischtennis",
+      "Squash"
     ],
     "correctIndex": 1
   },
   {
     "id": "sport-008",
     "category": "SPORT_FREIZEIT",
-    "question": "Wie nennt man es beim Bowling, wenn man mit dem allerersten Wurf eines Durchgangs sofort alle zehn Pins abräumt?",
-    "explanation": "Alle zehn Pins auf den ersten Wurf sind ein Strike! Räumt man sie erst mit dem zweiten Wurf komplett ab, nennt man das einen Spare.",
+    "question": "Die schwere Kugel rollt mit perfektem Drall die polierte Bahn entlang, kracht genau in die Lücke – und alle zehn weißen Kegel fliegen auf einen Schlag um! Wie nennt man diesen perfekten Abräumer im ersten Wurf beim Bowling?",
+    "explanation": "Alle zehn Pins direkt mit dem allerersten Wurf eines Durchgangs abzuräumen, heißt Strike – und bringt fette Bonuspunkte für die beiden nächsten Würfe! Schafft man alle zehn erst mit dem zweiten Wurf, nennt man das einen Spare.",
     "difficulty": "easy",
     "source": "BUNDLED_OFFLINE",
     "tags": [
+      "Bowling",
       "Freizeit",
+      "Fachbegriffe",
       "Spiele"
     ],
+    "phoneJokerHint": "Kleiner Bowling-Sprachkurs aus dem Studio: Ein ‚Split‘ ist die fiese Lücke links und rechts, ein ‚Spare‘ gelingt erst im zweiten Wurf und ein ‚Turkey‘ sind sogar drei Volltreffer hintereinander – gesucht ist der eine perfekte Volltreffer mit dem X!",
+    "quickAnswer": "Strike",
+    "quickHint": "Auf der Bowling-Anzeigetafel wird dieser Treffer mit einem großen ‚X‘ markiert.",
+    "trueFalseStatement": "Wenn beim Bowling alle zehn Pins direkt mit dem ersten Wurf eines Durchgangs fallen, nennt man das einen Strike.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
+      "Strike",
       "Spare",
       "Split",
-      "Strike",
-      "Ace"
+      "Turkey"
     ],
-    "correctIndex": 2
+    "correctIndex": 0
   },
   {
     "id": "sport-009",
     "category": "SPORT_FREIZEIT",
-    "question": "Welche beiden Sportarten kombiniert der beliebte Wintersport 'Biathlon', der auch im Schwarzwald viel trainiert wird?",
-    "explanation": "Beim Biathlon müssen Athletinnen und Athleten nach schnellem Langlauf ihren Puls blitzschnell beruhigen, um am Schießstand die fünf kleinen Scheiben zu treffen.",
+    "question": "Erst mit rasendem Puls steile Loipen hinaufhetzen – und nur Sekunden später völlig ruhig und ohne Zittern winzige Scheiben treffen! Welche beiden Disziplinen kombiniert die packende olympische Wintersportart Biathlon?",
+    "explanation": "Das griechische Wort ‚Biathlon‘ bedeutet wörtlich ‚Zweikampf‘: Die Athletinnen und Athleten verbinden hochintensiven Skilanglauf mit präzisem Kleinkaliber-Schießen im Liegen und Stehen! Jeder Fehlschuss kostet wertvolle Zeit durch eine Strafrunde oder eine Strafminute.",
     "difficulty": "medium",
     "source": "BUNDLED_OFFLINE",
     "tags": [
+      "Biathlon",
       "Wintersport",
-      "Schwarzwald"
+      "Olympia",
+      "Sport"
     ],
+    "phoneJokerHint": "Achtung, nicht mit der ‚Nordischen Kombination‘ verwechseln – dort wird von der Schanze gesprungen! Beim Biathlon haben die Sportler auf der Loipe ein ganz bestimmtes Sportgerät auf den Rücken geschnallt!",
+    "quickAnswer": "Skilanglauf und Sportschießen",
+    "quickHint": "Die Sportlerinnen und Sportler tragen dabei ein leichtes Gewehr wie einen Rucksack auf dem Rücken.",
+    "trueFalseStatement": "Die olympische Wintersportart Biathlon kombiniert Skispringen von der Schanze mit anschließendem Skilanglauf.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Skispringen und Eiskunstlauf",
-      "Abfahrt und Rodeln",
-      "Eishockey und Curling",
-      "Skilanglauf und Sportschießen"
+      "Skispringen und Skilanglauf",
+      "Ski Alpin und Slalom",
+      "Skilanglauf und Sportschießen",
+      "Eisschnelllauf und Bogenschießen"
     ],
-    "correctIndex": 3
+    "correctIndex": 2
   },
   {
     "id": "sport-010",
     "category": "SPORT_FREIZEIT",
-    "question": "Sport-Experiment: Du legst beim Balancieren auf einem schmalen Balken erst die Arme eng an den Körper und streckst sie beim zweiten Versuch weit zur Seite aus. Wann hältst du das Gleichgewicht leichter?",
-    "explanation": "Ausgestreckte Arme erhöhen dein Trägheitsmoment – du kippst langsamer zur Seite und hast mehr Zeit für kleine Gegenbewegungen, genau wie Seiltänzer mit ihrer Balancierstange!",
+    "question": "Studio-Experiment für echte Gleichgewichtskünstler: Du balancierst über einen schmalen Schwebebalken – im ersten Durchgang mit eng am Körper angelegten Armen, im zweiten Durchgang mit weit zur Seite ausgestreckten Armen. Wann hältst du die Balance deutlich leichter?",
+    "explanation": "Mit weit ausgestreckten Armen verteilst du einen Teil deiner Körpermasse weiter weg von der Körpermitte – dein physikalisches Trägheitsmoment steigt! Dadurch kippst du viel langsamer zur Seite und hast entscheidend mehr Zeit, dich auszubalancieren – genau wie Hochseilartisten mit ihrer langen Stange.",
     "difficulty": "medium",
     "source": "BUNDLED_OFFLINE",
     "tags": [
-      "Sport",
+      "Gleichgewicht",
+      "Trägheitsmoment",
       "Physik",
       "Experiment"
     ],
+    "phoneJokerHint": "Denk sofort an Seiltänzer im Zirkus oder an deine eigene Reaktion, wenn du auf einer Bordsteinkante ins Wackeln gerätst: Was machen deine Arme in diesem Moment ganz automatisch?",
+    "quickAnswer": "Mit weit ausgestreckten Armen",
+    "quickHint": "Stell dir einen Hochseilartisten hoch oben im Zirkus vor: Warum schleppt er wohl eine riesige, lange Stange quer über das Seil?",
+    "trueFalseStatement": "Wer beim Balancieren auf einem schmalen Balken die Arme weit zur Seite ausstreckt, erhöht sein Trägheitsmoment, kippt langsamer zur Seite und kann leichter das Gleichgewicht halten.",
+    "trueFalseIsTrue": true,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Mit weit ausgestreckten Armen, weil du dein Gleichgewicht langsamer und präziser ausgleichen kannst",
-      "Mit eng angelegten Armen, weil man dann weniger wiegt",
-      "Es gibt absolut keinen Unterschied",
-      "Mit ausgestreckten Armen kippt man doppelt so schnell um"
+      "Mit eng angelegten Armen, weil dein Körperschwerpunkt dann kompakter bleibt",
+      "Mit weit ausgestreckten Armen, weil du langsamer kippst und leichter ausgleichen kannst",
+      "Beide Haltungen sind exakt gleich schwer, weil sich dein Körpergewicht nicht ändert",
+      "Mit ausgestreckten Armen verlierst du schneller das Gleichgewicht wegen des Luftzugs"
     ],
-    "correctIndex": 0
+    "correctIndex": 1
   },
   {
     "id": "sport-011",
     "category": "SPORT_FREIZEIT",
-    "question": "Ball-Experiment: Du lässt einen gut aufgepumpten Basketball und einen kleinen Tennisball direkt übereinander (Tennisball obenauf) gemeinsam aus Brusthöhe fallen. Was passiert beim Aufprall?",
-    "explanation": "Beim Rückprall überträgt der schwere Basketball einen großen Teil seiner Bewegungsenergie auf den leichten Tennisball – der flitzt dadurch raketenartig nach oben!",
+    "question": "Studio-Experiment mit Raketen-Effekt: Du hältst einen prall aufgepumpten Basketball in Brusthöhe, legst einen kleinen Tennisball genau oben drauf und lässt beide Bälle im exakt selben Moment los, sodass sie zusammen auf den Hallenboden knallen. Was passiert beim Rückprall?",
+    "explanation": "Im Sekundenbruchteil des Aufpralls federt der schwere Basketball vom Boden nach oben und kracht frontal gegen den noch fallenden, leichten Tennisball! Dabei überträgt er einen großen Teil seiner Bewegungsenergie auf den kleinen Ball – der Tennisball schießt wie eine Rakete bis an die Hallendecke, während der Basketball fast schlaff unten bleibt!",
     "difficulty": "hard",
     "source": "BUNDLED_OFFLINE",
     "tags": [
-      "Sport",
+      "Impuls",
+      "Energieübertragung",
       "Physik",
       "Experiment"
     ],
+    "phoneJokerHint": "Geniales Physik-Katapult! Stell dir vor, ein schwerer Lkw stößt beim Rückprall fast seine ganze Bewegungsenergie in einen winzigen Tischtennisball – welcher von beiden fliegt da wohl gleich bis unter die Decke?",
+    "quickAnswer": "Tennisball schießt extrem hoch",
+    "quickHint": "Der schwere, große Ball gibt beim Aufprall fast seinen gesamten Schwung an den winzigen, leichten Ball über ihm ab!",
+    "trueFalseStatement": "Lässt man einen Tennisball genau auf einem Basketball gemeinsam zu Boden fallen, springt der schwere Basketball beim Aufprall deutlich höher zurück als der kleine Tennisball.",
+    "trueFalseIsTrue": false,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Beide Bälle bleiben sofort reglos am Boden liegen",
-      "Der Basketball fliegt dreimal höher als der Tennisball",
-      "Der Tennisball schießt extrem hoch in die Luft, während der Basketball kaum abspringt",
-      "Beide Bälle springen exakt gleich hoch zurück"
+      "Beide Bälle prallen gemeinsam exakt wieder bis auf Brusthöhe zurück",
+      "Der schwere Basketball springt hoch ab, während der Tennisball seitlich wegrollt",
+      "Beide Bälle bremsen sich gegenseitig komplett aus und bleiben am Boden liegen",
+      "Der Tennisball schießt extrem hoch in die Luft, während der Basketball kaum abspringt"
     ],
-    "correctIndex": 2
+    "correctIndex": 3
   },
   {
     "id": "sport-012",
     "category": "SPORT_FREIZEIT",
-    "question": "Schätzfrage: Wie viele Kilometer lang ist die offizielle Distanz eines Marathonlaufs (auf ganze Kilometer gerundet)?",
-    "explanation": "Ein offizieller Marathon ist exakt 42,195 Kilometer lang – diese genaue Strecke wurde bei den Olympischen Spielen 1908 in London festgelegt.",
+    "question": "Schätzfrage aus der Leichtathletik: Bis ins Ziel brennen die Beine, doch die Zuschauer jubeln an der gesamten Strecke – wie viele Kilometer (auf ganze Kilometer gerundet) misst ein offizieller Marathonlauf?",
+    "explanation": "Die offizielle Marathondistanz beträgt exakt 42,195 Kilometer (gerundet 42 km)! Die krumme Streckenlänge entstand bei den Olympischen Spielen 1908 in London, damit die Läufer direkt vor Schloss Windsor starten und exakt vor der königlichen Tribüne im Stadion ins Ziel laufen konnten.",
     "difficulty": "medium",
     "source": "BUNDLED_OFFLINE",
     "tags": [
+      "Marathon",
       "Leichtathletik",
       "Olympia",
       "Schätzen"
     ],
+    "phoneJokerHint": "Rechne ganz locker im Kopf mit: Zwei Stunden Dauerlauf bei etwas mehr als 20 Kilometern pro Stunde – da landest du punktgenau bei einer weltberühmten Zahl ganz knapp über 40!",
     "type": "ESTIMATION",
     "unit": "km",
-    "minRange": 10,
-    "maxRange": 80,
+    "minRange": 15,
+    "maxRange": 100,
     "correctValue": 42,
-    "tolerancePercent": 12
+    "tolerancePercent": 12,
+    "anchorHint": "Zum Vergleich: Die schnellsten Marathon-Profis schaffen die gesamte Strecke in knapp über zwei Stunden bei einem Tempo von gut 20 km/h."
   },
   {
     "id": "sport-013",
     "category": "SPORT_FREIZEIT",
-    "question": "Wie viele Jahre liegen regulär zwischen zwei Olympischen Sommerspielen?",
-    "explanation": "Seit der Antike zählt der vierjährige Abstand als eine ‚Olympiade‘. Seit 1994 wechseln sich Sommer- und Winterspiele im Zweijahres-Rhythmus ab, aber jedes Event findet alle 4 Jahre statt.",
+    "question": "Wenn das olympische Feuer erlischt, beginnt sofort der Countdown für die nächsten Spiele! Wie viele Jahre liegen regulär zwischen zwei Olympischen Sommerspielen?",
+    "explanation": "Seit den Olympischen Spielen im antiken Griechenland gilt der feste Vier-Jahres-Rhythmus – eine solche Zeitspanne heißt bis heute ‚Olympiade‘! Seit 1994 wechseln sich Sommer- und Winterspiele im Zwei-Jahres-Takt ab, sodass alle zwei Jahre irgendwo Olympia stattfindet, Sommerspiele aber immer alle 4 Jahre.",
     "difficulty": "easy",
     "source": "JSON_IMPORT",
     "tags": [
       "Olympia",
+      "Sportgeschichte",
+      "Wettkampf",
       "Sport"
     ],
+    "phoneJokerHint": "Nicht von den Winterspielen verwirren lassen! Sommer und Winter wechseln sich zwar alle zwei Jahre ab – aber von Sommerspielen bis zu den nächsten Sommerspielen gilt genau derselbe Abstand wie bei der Fußball-WM oder im Schaltjahr!",
+    "quickAnswer": "4 Jahre",
+    "quickHint": "Es ist exakt derselbe reguläre Abstand wie zwischen zwei Fußball-Weltmeisterschaften oder zwei Schaltjahren!",
+    "trueFalseStatement": "Zwischen zwei Olympischen Sommerspielen liegen regulär genau vier Jahre – eine Zeitspanne, die man auch als Olympiade bezeichnet.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
+      "4 Jahre",
       "2 Jahre",
       "3 Jahre",
-      "4 Jahre",
       "5 Jahre"
     ],
-    "correctIndex": 2
+    "correctIndex": 0
   },
   {
     "id": "sport-014",
     "category": "SPORT_FREIZEIT",
-    "question": "In welcher olympischen Sportart versuchen Teams, schwere geschliffene Granitsteine über Eis genau in ein Zielhaus zu schieben und dabei mit Besen das Eis zu wischen?",
-    "explanation": "Durch kräftiges Wischen mit den Curling-Besen schmilzt die oberste Eis-Mikroschicht minimal an – dadurch gleitet der fast 20 kg schwere Stein weiter und ändert sanft seine Kurve!",
+    "question": "Ein fast 20 Kilogramm schwerer, polierter Granitstein gleitet langsam über eine spiegelglatte Eisbahn Richtung Zielkreis – und zwei Teammitglieder wischen wie wild mit Besen direkt vor dem Stein über das Eis! Wie heißt diese faszinierende olympische Wintersportart?",
+    "explanation": "Beim Curling ist das hektische Wischen alles andere als Show: Durch die kräftige Reibung der Besen schmilzt die oberste hauchdünne Eisschicht minimal an und bildet einen winzigen Wasserfilm! So rutscht der schwere Stein mehrere Meter weiter und dreht weniger stark zur Seite ab.",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
+      "Curling",
       "Wintersport",
       "Olympia",
       "Physik"
     ],
+    "phoneJokerHint": "Achtung, nicht mit dem bayerischen Eisstockschießen verwechseln – das ist nämlich nicht olympisch und benutzt auch keine Besen! Der gesuchte englische Name kommt von der geschwungenen Kurve des Steins!",
+    "quickAnswer": "Curling",
+    "quickHint": "Der englische Name beschreibt die sanfte ‚Kurve‘ (curl), die der drehende Granitstein auf dem Eis beschreibt.",
+    "trueFalseStatement": "Beim Curling wischen die Spielerinnen und Spieler mit Besen vor dem Stein her, um losen Schnee von der Eisfläche zu fegen, nicht um das Eis anzuschmelzen.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
+      "Eisstockschießen",
+      "Shorttrack",
       "Curling",
-      "Bobfahren",
-      "Eisschnelllauf",
-      "Eishockey"
+      "Skeleton"
     ],
-    "correctIndex": 0
+    "correctIndex": 2
   },
   {
     "id": "sport-015",
     "category": "SPORT_FREIZEIT",
-    "question": "Wie nennt man beim Schwimmen die schnellste der vier olympischen Schwimmarten, bei der die Arme abwechselnd über Wasser nach vorn schwingen?",
-    "explanation": "Kraul ist die schnellste und strömungsgünstigste Technik – deshalb schwimmen bei den ‚Freistil‘-Rennen praktisch alle Athletinnen und Athleten im Kraulstil.",
+    "question": "Bei olympischen Schwimmwettkämpfen gibt es vier offizielle Schwimmarten – doch eine davon ist strömungstechnisch so unschlagbar schnell, dass praktisch alle Profis bei den „Freistil“-Rennen genau sie wählen. Welche Schwimmart ist gemeint?",
+    "explanation": "Beim Kraulschwimmen liegt der Körper flach und langgestreckt im Wasser, während die Arme abwechselnd über Wasser nach vorn schwingen und ein stetiger Beinschlag für ununterbrochenen Vortrieb sorgt! Deshalb schlägt Kraul beim Tempo Schmetterling, Rücken und Brust klar.",
     "difficulty": "easy",
     "source": "JSON_IMPORT",
     "tags": [
       "Schwimmen",
-      "Olympia"
+      "Kraul",
+      "Olympia",
+      "Sport"
     ],
+    "phoneJokerHint": "Denk an ein 50-Meter-Sprintrennen im Schwimmbad: Brust ist am langsamsten, Rücken braucht Sicht nach hinten, und Schmetterling frisst extrem viel Kraft – welche Technik fliegt mit abwechselnden Armzügen vornweg?",
+    "quickAnswer": "Kraulschwimmen",
+    "quickHint": "Der Name klingt im Deutschen ähnlich wie das englische Wort ‚crawl‘, und die Arme wirbeln wie Windmühlenflügel über dem Wasser nach vorn.",
+    "trueFalseStatement": "Kraulschwimmen gilt als die schnellste der vier olympischen Schwimmarten und wird deshalb bei Freistil-Wettkämpfen fast immer gewählt.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Kraulschwimmen (Freistil)",
+      "Brustschwimmen",
       "Rückenschwimmen",
-      "Seitenschwimmen",
-      "Brustschwimmen"
+      "Schmetterlingsschwimmen",
+      "Kraulschwimmen"
     ],
-    "correctIndex": 0
+    "correctIndex": 3
   },
   {
     "id": "sport-016",
     "category": "SPORT_FREIZEIT",
-    "question": "Wie viele Spielerinnen oder Spieler einer Handballmannschaft stehen regulär gleichzeitig auf dem Feld (inklusive Torwart)?",
-    "explanation": "Im Hallenhandball spielen 6 Feldspielerinnen bzw. Feldspieler plus 1 Person im Tor – also 7 pro Mannschaft, deutlich kleiner als beim Fußball, damit das Spiel blitzschnell bleibt!",
+    "question": "Tempo, Sprungwürfe und manchmal über 60 Tore in einem einzigen Spiel! Wie viele Spielerinnen oder Spieler einer Handballmannschaft stehen beim regulären Hallenhandball (inklusive Torwart) gleichzeitig auf dem Spielfeld?",
+    "explanation": "Im Hallenhandball treten pro Mannschaft genau 7 Personen an: 6 Feldspielerinnen bzw. Feldspieler plus 1 Person im Tor! Weil das Spielfeld deutlich kleiner ist als beim Fußball, bleibt das Spiel dadurch extrem schnell und torreich.",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
       "Handball",
-      "Regeln"
+      "Regeln",
+      "Mannschaftssport",
+      "Sport"
     ],
+    "phoneJokerHint": "Kleiner Hallensport-Vergleich aus dem Studio: Basketball spielt man zu fünft, Volleyball zu sechst – und beim Handball kommt genau noch eine Person dazu, nämlich sechs im Feld plus einer im Tor!",
+    "quickAnswer": "7 Spieler",
+    "quickHint": "Es ist genau eine Person mehr auf dem Feld als beim Volleyball (6) und zwei mehr als beim Basketball (5)!",
+    "trueFalseStatement": "Im regulären Hallenhandball stehen pro Mannschaft genau 9 Spielerinnen oder Spieler inklusive Torwart gleichzeitig auf dem Feld.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "5",
-      "7",
-      "9",
-      "11"
+      "5 Spieler",
+      "7 Spieler",
+      "6 Spieler",
+      "9 Spieler"
     ],
     "correctIndex": 1
   },
   {
     "id": "sport-017",
     "category": "SPORT_FREIZEIT",
-    "question": "Welcher Nährstoff in Lebensmitteln wie Vollkornbrot, Haferflocken und Nudeln liefert unseren Muskeln beim Sport am schnellsten verfügbare Energie?",
-    "explanation": "Kohlenhydrate werden im Körper in Glukose umgewandelt und in Muskeln und Leber als Glykogen gespeichert – der wichtigste Treibstoff für Ausdauer und Konzentration!",
+    "question": "Vor einem langen Wettkampf oder einer knackigen Sportstunde essen viele Sportlerinnen und Sportler gezielt Nudeln, Vollkornbrot oder Haferflocken. Welcher Nährstoff in diesen Lebensmitteln liefert unseren Muskeln die am schnellsten verfügbare Energie?",
+    "explanation": "Kohlenhydrate werden bei der Verdauung in Traubenzucker (Glukose) zerlegt und als Glykogen direkt in Muskeln und Leber zwischengespeichert – genau dieser Treibstoff lässt sich beim Sprinten oder Ausdauerlauf blitzschnell abrufen! Vitamine und Mineralstoffe sind zwar lebenswichtig, liefern aber selbst keine Kalorien.",
     "difficulty": "easy",
     "source": "JSON_IMPORT",
     "tags": [
       "Ernährung",
-      "Körper",
+      "Kohlenhydrate",
+      "Biologie",
       "Sport"
     ],
+    "phoneJokerHint": "Denk mal an die klassische ‚Pasta-Party‘ vor großen Laufwettbewerben: Vitamine und Mineralstoffe sind super wichtig für Gesundheit und Krämpfe, aber die pure Energie-Tankstelle in Nudeln und Haferflocken heißt anders!",
+    "quickAnswer": "Kohlenhydrate",
+    "quickHint": "Marathonläufer machen am Abend vor dem Rennen oft eine berühmte ‚Pasta-Party‘, um genau diese Energiespeicher bis obenhin aufzufüllen!",
+    "trueFalseStatement": "Kohlenhydrate aus Lebensmitteln wie Haferflocken, Brot oder Nudeln liefern dem Körper beim Sport besonders schnell verfügbare Energie.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Salz",
+      "Kohlenhydrate",
       "Vitamine",
-      "Wasser",
-      "Kohlenhydrate"
+      "Mineralstoffe",
+      "Ballaststoffe"
     ],
-    "correctIndex": 3
+    "correctIndex": 0
   },
   {
     "id": "sport-018",
     "category": "SPORT_FREIZEIT",
-    "question": "Warum schwitzt unser Körper beim Laufen oder Fahrradfahren besonders stark?",
-    "explanation": "Verdunstungskälte ist ein genialer Trick der Natur: Wenn Schweiß auf der Haut verdunstet, kühlt er das Blut dicht unter der Haut ab – darum ist Trinken beim Sport so wichtig!",
+    "question": "Nach einer schnellen Fahrradrunde oder einem spannenden Fußballmatch laufen dir plötzlich Schweißtropfen über die Stirn. Welche raffinierte physikalische Funktion erfüllt das Schwitzen für deinen Körper?",
+    "explanation": "Schwitzen ist die eingebaute Klimaanlage unseres Körpers! Wenn der flüssige Schweiß auf der Haut verdunstet, entzieht er ihr jede Menge Wärme (Verdunstungskälte) und schützt unsere Organe zuverlässig vor Überhitzung – darum musst du beim Sport unbedingt genug Wasser nachfüllen.",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
+      "Schwitzen",
       "Körper",
-      "Sport",
+      "Verdunstungskälte",
       "Biologie"
     ],
+    "phoneJokerHint": "Erinnerst du dich an das Gefühl, wenn du im Sommer nass aus dem Freibad kommst und eine kleine Brise weht? Plötzlich frierst du! Genau diesen physikalischen Effekt nutzt dein Körper gegen Überhitzung.",
+    "quickAnswer": "Kühlung durch Verdunstungskälte",
+    "quickHint": "Puste dir mal leicht über deinen nassen Handrücken – genau denselben frischen Kühleffekt nutzt deine Haut!",
+    "trueFalseStatement": "Der Hauptzweck des Schwitzens beim Sport ist es, überschüssiges Wasser loszuwerden, um beim Laufen leichter zu werden.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Um überschüssiges Wasser loszuwerden, weil wir sonst zu schwer werden",
-      "Damit die Muskeln geschmeidiger aneinander vorbeirutschen",
-      "Weil sich beim Sport die Knochen erhitzen",
-      "Weil der verdunstende Schweiß der Haut Wärme entzieht und uns wie eine natürliche Klimaanlage abkühlt"
-    ],
-    "correctIndex": 3
-  },
-  {
-    "id": "sport-019",
-    "category": "SPORT_FREIZEIT",
-    "question": "Was bedeutet der Begriff „Fair Play“ im Sport am treffendsten?",
-    "explanation": "Zum Fair Play gehört zum Beispiel, den Ball ins Aus zu spielen, wenn sich jemand verletzt hat, oder ein eigenes Foul ehrlich zuzugeben.",
-    "difficulty": "easy",
-    "source": "JSON_IMPORT",
-    "tags": [
-      "Sport",
-      "Fairplay"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "Dass jedes Spiel unentschieden enden muss",
-      "Dass der Schiedsrichter gar keine Regeln anwendet",
-      "Dass man Regeln achtet, Gegnerinnen und Gegner respektiert und ehrlich spielt – auch wenn niemand hinschaut",
-      "Dass man niemals ein Tor schießen darf"
+      "Es spült überschüssige Salze aus, die beim Laufen die Muskeln verkrampfen würden",
+      "Es hält die Haut elastisch, damit sie sich bei schnellen Bewegungen besser dehnen kann",
+      "Der verdunstende Schweiß entzieht der Haut Wärme und kühlt den Körper zuverlässig ab",
+      "Es verringert rasch das Körpergewicht, damit Herz und Beine weniger tragen müssen"
     ],
     "correctIndex": 2
   },
   {
+    "id": "sport-019",
+    "category": "SPORT_FREIZEIT",
+    "question": "Ein Spieler merkt, dass er den Ball im Strafraum ganz leicht mit der Hand berührt hat – der Schiedsrichter hat es nicht gesehen, aber der Spieler gibt es trotzdem ehrlich zu! Welches wichtige Prinzip im Sport beschreibt genau so ein Verhalten?",
+    "explanation": "Unter ‚Fair Play‘ versteht man weit mehr als nur das bloße Befolgen von Regeln: Man respektiert Gegnerinnen, Gegner und Schiedsrichter, spielt ehrlich, selbst wenn niemand hinschaut, und hilft verletzten Mitspielenden – auch wenn man dafür einen eigenen Vorteil aufgibt!",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Fair Play",
+      "Respekt",
+      "Regeln",
+      "Sport"
+    ],
+    "phoneJokerHint": "Hör auf den Namen ‚Fair Play‘: Das heißt nicht, dass man nicht gewinnen will – sondern WIE man gewinnt oder verliert! Nämlich mit Respekt, Sportsgeist und absoluter Ehrlichkeit.",
+    "quickAnswer": "Regeln achten, ehrlich spielen",
+    "quickHint": "Es geht um Respekt, Anstand und Ehrlichkeit auf dem Platz – egal ob der Schiedsrichter gerade hinschaut oder nicht.",
+    "trueFalseStatement": "Zum Fair Play im Sport gehört es, Regeln zu achten, Gegnerinnen und Gegner zu respektieren und auch dann ehrlich zu handeln, wenn der Schiedsrichter einen eigenen Fehler nicht bemerkt hat.",
+    "trueFalseIsTrue": true,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Dass man bei einem deutlichen Vorsprung absichtlich keine weiteren Tore mehr schießt",
+      "Dass man Regeln achtet, andere respektiert und ehrlich spielt – auch ohne Kontrolle",
+      "Dass beide Mannschaften vor dem Anpfiff gemeinsam ihre eigenen Spielregeln festlegen",
+      "Dass der Schiedsrichter bei kleineren Regelverstößen grundsätzlich keine Strafen ausspricht"
+    ],
+    "correctIndex": 1
+  },
+  {
     "id": "sport-020",
     "category": "SPORT_FREIZEIT",
-    "question": "Welche Sportart zählt in der Leichtathletik zu den sogenannten „Mehrkämpfen“, bei denen eine Person an zwei Tagen gleich 7 verschiedene Disziplinen (Frauen) bzw. 10 Disziplinen (Männer) absolviert?",
-    "explanation": "Sieben- und Zehnkämpferinnen bzw. -kämpfer gelten als die Allrounder der Leichtathletik: Sie müssen sprinten, hoch und weit springen, werfen, stoßen und am Ende noch Mittelstrecke laufen!",
+    "question": "Sprinten, Hürden, Hochsprung, Weitsprung, Kugelstoßen, Speerwurf und zum krönenden Abschluss noch ein schweißtreibender Mittelstreckenlauf – alles innerhalb von zwei Tagen! Wie heißen diese extrem vielseitigen „Mehrkämpfe“ in der Leichtathletik für Frauen und Männer?",
+    "explanation": "Im Siebenkampf (Frauen) und Zehnkampf (Männer) werden die absoluten Allround-Talente der Leichtathletik gekürt – nicht umsonst nennt man die Sieger oft ‚Königin und König der Athleten‘! Für jede einzelne Leistung gibt es Punkte, die am Ende zusammengezählt werden.",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
       "Leichtathletik",
-      "Olympia"
+      "Mehrkampf",
+      "Olympia",
+      "Sport"
     ],
+    "phoneJokerHint": "Kurzer Sportarten-Check aus dem Studio: Beim Triathlon wird geschwommen und Rad gefahren, und im Modernen Fünfkampf wird sogar gefochten und geschossen – gesucht sind die reinen Leichtathletik-Allrounder mit 7 und 10 Disziplinen!",
+    "quickAnswer": "Siebenkampf und Zehnkampf",
+    "quickHint": "Die beiden Namen verraten schon ganz direkt die exakte Anzahl der Disziplinen – 7 bei den Frauen und 10 bei den Männern!",
+    "trueFalseStatement": "In der olympischen Leichtathletik absolvieren sowohl Frauen als auch Männer denselben Zweitage-Mehrkampf aus genau fünf Disziplinen.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Hürdensprint",
-      "Staffellauf",
-      "Hindernislauf",
+      "Triathlon und Duathlon",
+      "Moderner Fünfkampf",
+      "Hürden- und Hindernislauf",
       "Siebenkampf und Zehnkampf"
     ],
     "correctIndex": 3
@@ -4863,167 +4973,203 @@
   {
     "id": "sport-021",
     "category": "SPORT_FREIZEIT",
-    "question": "In welcher bekannten Sportart fliegt der Spielball – genauer gesagt ein Federball – direkt nach dem Schmetterschlag der Profis über 400 km/h schnell, bremst aber durch die Federn sofort stark ab?",
-    "explanation": "Badminton hält den absoluten Geschwindigkeitsrekord bei Rückschlagsportarten (über 500 km/h im Spitzensport direkt nach dem Treffpunkt) – der kleine Federkorb bremst ihn jedoch blitzschnell wieder herunter.",
+    "question": "Hättest du das gedacht? In welcher olympischen Rückschlagsportart hält der Spielball den absoluten Geschwindigkeitsrekord – er rast direkt nach dem Schmetterschlag der Profis mit weit über 400 km/h (im Rekord sogar über 500 km/h) los, bremst aber in der Luft blitzschnell wieder ab?",
+    "explanation": "Kaum zu glauben, aber wahr: Badminton schlägt Tennis, Golf und Squash locker! Direkt nach dem harten Smash fliegt der leichte Federball kurzzeitig schneller als ein Formel-1-Auto – doch sein luftiger Federkorb wirkt sofort wie ein Mini-Fallschirm und bremst ihn auf dem kurzen Weg übers Netz extrem stark ab.",
     "difficulty": "hard",
     "source": "JSON_IMPORT",
     "tags": [
       "Badminton",
-      "Rekorde",
+      "Weltrekord",
+      "Physik",
       "Sport"
     ],
+    "phoneJokerHint": "Vorsicht, hier tippen fast alle spontan auf Tennis oder Squash! Aber überleg mal, welches leichte Spielgerät wie ein kleiner Fallschirm gebaut ist – erst unfassbar explosiv beim Abschlag, und eine Sekunde später schwebt es fast sanft herunter!",
+    "quickAnswer": "Badminton",
+    "quickHint": "Das Spielgerät hat einen Korkkopf und kleine Federn, die es nach dem rasenden Start wie ein Fallschirm wieder abbremsen!",
+    "trueFalseStatement": "Ein Badminton-Federball kann direkt nach dem Schmetterschlag der Profis kurzzeitig schneller als 400 km/h fliegen, bremst aber durch seinen hohen Luftwiderstand extrem schnell wieder ab.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
       "Badminton",
-      "Golf",
-      "Tischtennis",
-      "Squash"
+      "Tennis",
+      "Squash",
+      "Tischtennis"
     ],
     "correctIndex": 0
   },
   {
     "id": "sport-022",
     "category": "SPORT_FREIZEIT",
-    "question": "Welche wichtige Sicherheitsregel gilt beim Fahrradfahren im Straßenverkehr für die Sichtbarkeit im Dunkeln?",
-    "explanation": "Weiß vorn und Rot hinten (plus Speichen- und Pedalreflektoren) zeigen Autos sofort, ob du auf sie zufährst oder vor ihnen herfährst – ein echter Lebensretter!",
+    "question": "Wenn es im Herbst schon auf dem Heimweg dunkel wird, ist gutes Licht am Fahrrad ein echter Lebensretter! Welche Beleuchtung ist laut deutscher Straßenverkehrs-Zulassungs-Ordnung (StVZO) für ein verkehrssicheres Fahrrad Pflicht?",
+    "explanation": "Vorn muss ein weißer Scheinwerfer mit weißem Reflektor sitzen, hinten ein rotes Rücklicht mit rotem Reflektor – plus gelbe Pedalreflektoren und reflektierende Speichen oder Reifenringe! So erkennen Autofahrer sofort aus großer Entfernung, ob du auf sie zufährst oder vor ihnen herfährst.",
     "difficulty": "easy",
     "source": "JSON_IMPORT",
     "tags": [
       "Fahrrad",
-      "Freizeit",
-      "Sicherheit"
+      "Verkehrssicherheit",
+      "Alltag",
+      "Freizeit"
     ],
+    "phoneJokerHint": "Denk einfach an ein normales Auto im Dunkeln: Welche Farbe leuchtet dir entgegen, wenn es auf dich zufährt, und welche siehst du von hinten? Genau so – plus Reflektoren an Pedalen und Rädern – muss auch dein Fahrrad leuchten!",
+    "quickAnswer": "Weiß vorn, rot hinten, Reflektoren",
+    "quickHint": "Es gelten genau dieselben Lichtfarben wie bei jedem Auto auf der Straße – und Akkulichter sind heute übrigens längst erlaubt!",
+    "trueFalseStatement": "Laut deutscher Straßenverkehrsordnung dürfen an Fahrrädern ausschließlich Dynamo-Lampen verwendet werden, während abnehmbare Akkulichter verboten sind.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Ein weißer Scheinwerfer vorn, ein rotes Rücklicht hinten sowie Reflektoren an Pedalen und Rädern sind Pflicht",
-      "Nur hinten ein rotes Licht reicht völlig aus",
-      "Im Dunkeln darf man ausschließlich ohne Licht auf dem Gehweg fahren",
-      "Die Farbe der Fahrradlichter kann man frei wählen"
+      "Ein weißer Scheinwerfer vorn genügt, solange man eine helle Warnweste trägt",
+      "Ein rotes Blinklicht hinten und ein beliebig farbiges LED-Licht vorn am Lenker",
+      "Weißes Licht vorn, rotes Rücklicht hinten sowie vorgeschriebene Reflektoren rundum",
+      "Nur ein fest eingebauter Dynamo-Scheinwerfer, denn Akkulichter sind nicht erlaubt"
     ],
-    "correctIndex": 0
+    "correctIndex": 2
   },
   {
     "id": "sport-023",
     "category": "SPORT_FREIZEIT",
-    "question": "Körper-Experiment: Du stellst dich mit dem Rücken und den Fersen press an eine Wand und versuchst, dich nach vorn zu bücken, um deine Zehenspitzen zu berühren – ohne die Knie zu beugen. Was passiert?",
-    "explanation": "Normalerweise schieben wir beim Bücken automatisch das Gesäß nach hinten, damit unser Körperschwerpunkt über den Füßen bleibt. Die Wand verhindert diesen Ausgleich – schwupps, kippt man nach vorn!",
+    "question": "Studio-Experiment zum sofort Nachmachen: Du stellst dich mit dem Rücken, dem Po und beiden Fersen ganz dicht press an eine Zimmerwand. Jetzt versuchst du, dich mit gestreckten Beinen langsam nach vorn zu bücken, um deine Zehenspitzen zu berühren – ohne die Fersen von der Wand zu lösen. Was passiert?",
+    "explanation": "Mitten im Raum schieben wir beim Vorbeugen ganz automatisch unbewusst das Gesäß nach hinten, damit unser Körperschwerpunkt genau über unseren Füßen bleibt! Die feste Wand blockiert diesen Ausgleich nach hinten – dein Schwerpunkt wandert vor deine Zehenspitzen, und schwupps kippst du unweigerlich nach vorn!",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
-      "Körper",
-      "Physik",
       "Schwerpunkt",
+      "Gleichgewicht",
+      "Physik",
       "Experiment"
     ],
+    "phoneJokerHint": "Stell dir vor, du bückst dich nach deinem Schulranzen: Dein Oberkörper geht nach vorn – und dein Hintern geht als Gegengewicht nach hinten! Was passiert wohl, wenn eine massive Wand dieses Gegengewicht verhindert?",
+    "quickAnswer": "Du kippst nach vorn um",
+    "quickHint": "Beobachte mal, wohin dein Po beim normalen Bücken mitten im Raum wandert – genau das blockiert jetzt die Wand!",
+    "trueFalseStatement": "Stellt man sich mit Fersen und Rücken press an eine Wand, kann man sich mit gestreckten Beinen nicht nach vorn zu den Zehen bücken, ohne das Gleichgewicht zu verlieren und nach vorn zu kippen.",
+    "trueFalseIsTrue": true,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Es gelingt viel leichter als mitten im Raum",
-      "Du verlierst sofort das Gleichgewicht und kippst nach vorn weg",
-      "Du bleibst fest an der Wand kleben",
-      "Deine Arme werden plötzlich länger"
+      "Es gelingt deutlich leichter als frei im Raum, weil die Wand dich stabil abstützt",
+      "Du verlierst sofort das Gleichgewicht und kippst unweigerlich nach vorn weg",
+      "Du kommst problemlos bis zu den Knien, bleibst dann aber starr an der Wand stehen",
+      "Deine Beine knicken automatisch nach hinten ein, obwohl die Wand dahinter steht"
     ],
     "correctIndex": 1
   },
   {
     "id": "sport-024",
     "category": "SPORT_FREIZEIT",
-    "question": "Reaktions-Experiment: Eine Partnerin hält ein 30-cm-Lineal senkrecht an der oberen Spitze zwischen deinen leicht geöffneten Fingern (bei 0 cm) und lässt es ohne Vorwarnung los. Warum fängst du es nie sofort bei 0 cm?",
-    "explanation": "Reize wandern blitzschnell über Nerven ins Gehirn und zurück in die Hand, aber die rund 200 Millisekunden Reaktionszeit reichen beim freien Fall schon für knapp 20 Zentimeter Fallstrecke – genau wie beim Startschuss im 100-m-Sprint!",
+    "question": "Studio-Experiment für schnelle Reflexe: Deine Partnerin hält ein 30-Zentimeter-Lineal senkrecht an der oberen Spitze, sodass das untere Ende (0 cm) genau zwischen deinem offenen Daumen und Zeigefinger schwebt – und lässt es plötzlich ohne Vorwarnung fallen. Warum schaffst du es niemals, das Lineal direkt bei 0 cm zu fangen?",
+    "explanation": "Erst müssen deine Augen das Fallen erkennen, dann wandert das Signal über Nerven ins Gehirn, dort fällt der Befehl ‚Zupacken!‘ und reist zurück in die Handmuskeln! Diese rund 0,2 Sekunden (200 Millisekunden) Reaktionszeit reichen im freien Fall schon aus, dass das Lineal etwa 15 bis 20 Zentimeter durch deine Finger rauscht!",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
-      "Körper",
-      "Sport",
-      "Reaktion",
+      "Reaktionszeit",
+      "Nervensystem",
+      "Physik",
       "Experiment"
     ],
+    "phoneJokerHint": "Denk an den Startschuss beim 100-Meter-Sprint: Selbst die schnellsten Olympiasieger der Welt brauchen über eine Zehntelsekunde, bis ihre Muskeln auf den Knall reagieren – und im freien Fall rauscht das Lineal in dieser Zeit schon ein ordentliches Stück runter!",
+    "quickAnswer": "Wegen ca. 0,2 s Reaktionszeit",
+    "quickHint": "Zwischen ‚Ich sehe es fallen!‘ und ‚Meine Finger schnappen zu!‘ braucht das Nervensignal eine messbare Zeitspanne – und währenddessen wirkt die Schwerkraft schon!",
+    "trueFalseStatement": "Beim Lineal-Fangtest schaffen geübte Sportlerinnen und Sportler es problemlos, ein ohne Vorwarnung fallendes Lineal noch innerhalb der ersten zwei Zentimeter bei 0 Sekunden Reaktionszeit zu fangen.",
+    "trueFalseIsTrue": false,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Weil das Lineal magnetisch angezogen wird",
-      "Weil Augen, Gehirn und Handmuskeln zusammen etwa 0,2 Sekunden Reaktionszeit brauchen – in der Zeit fällt das Lineal schon 15 bis 20 cm tief",
-      "Weil Finger unter 10 Zentimeter nicht greifen können",
-      "Weil Luftwiderstand das Lineal schneller macht"
+      "Weil die Schwerkraft das Lineal in der ersten Sekunde sofort mit voller Kraft beschleunigt",
+      "Weil deine Finger aus anatomischen Gründen mindestens eine halbe Sekunde zum Schließen brauchen",
+      "Weil der Luftzug des fallenden Lineals deine Fingerspitzen leicht auseinanderdrückt",
+      "Weil Augen, Gehirn und Muskeln rund 0,2 Sekunden brauchen und das Lineal solange schon fällt"
     ],
-    "correctIndex": 1
+    "correctIndex": 3
   },
   {
     "id": "sport-025",
     "category": "SPORT_FREIZEIT",
-    "question": "Dreh-Experiment: Du sitzt auf einem gut geölten Bürodrehstuhl, drehst dich mit weit ausgestreckten Armen an und ziehst die Arme plötzlich ganz eng an deinen Körper heran. Was geschieht?",
-    "explanation": "Das ist die Drehimpulserhaltung! Ziehst du die Masse (deine Arme) näher an die Drehachse heran, steigt die Drehgeschwindigkeit sprunghaft an – streckst du sie wieder aus, wirst du wieder langsamer.",
+    "question": "Studio-Experiment auf dem Drehstuhl: Du sitzt auf einem super leichtgängigen Bürodrehstuhl, stößt dich mit weit ausgestreckten Armen kräftig in eine Drehung an – und ziehst während der Drehung plötzlich beide Arme ganz eng an deine Brust heran. Was passiert sofort mit deiner Drehung?",
+    "explanation": "Das ist die berühmte Drehimpulserhaltung aus der Physik! Weil dein Drehimpuls gleich bleibt, musst du dich automatisch viel schneller drehen, sobald du deine Masse näher an die Drehachse heranholst – genau diesen genialen Trick nutzen Eiskunstläuferinnen bei atemberaubenden Pirouetten!",
     "difficulty": "hard",
     "source": "JSON_IMPORT",
     "tags": [
-      "Sport",
-      "Physik",
+      "Drehimpuls",
       "Eiskunstlauf",
+      "Physik",
       "Experiment"
     ],
+    "phoneJokerHint": "Schau mal im Kopf einer Eiskunstläuferin bei einer Pirouette zu: Am Anfang dreht sie sich gemütlich mit offenen Armen – und in dem Moment, in dem sie die Arme ganz eng an die Brust zieht, verwandelt sie sich in einen echten Turbo-Kreisel!",
+    "quickAnswer": "Du drehst dich viel schneller",
+    "quickHint": "Denk an eine Eiskunstläuferin oder einen Turmspringer beim Salto: Wann wirbeln sie am allerschnellsten herum – ausgestreckt oder ganz klein zusammengekugelt?",
+    "trueFalseStatement": "Zieht man auf einem sich drehenden Bürostuhl die weit ausgestreckten Arme plötzlich eng an den Körper heran, erhöht sich die Drehgeschwindigkeit deutlich.",
+    "trueFalseIsTrue": true,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Deine Geschwindigkeit verändert sich überhaupt nicht",
-      "Du drehst dich auf einmal deutlich schneller – genau wie Eiskunstläuferinnen bei einer Pirouette",
-      "Deine Drehrichtung kehrt sich schlagartig um",
-      "Du bremst sofort vollständig ab"
+      "Du drehst dich schlagartig viel schneller – genau wie bei einer Pirouette auf dem Eis",
+      "Du wirst sofort spürbar langsamer, weil der Schwung deiner ausgestreckten Arme fehlt",
+      "Deine Drehgeschwindigkeit bleibt exakt gleich, aber der Stuhl wackelt weniger stark",
+      "Deine Drehung stoppt fast sofort, weil sich die Bewegungsenergie nach innen ausgleicht"
     ],
-    "correctIndex": 1
+    "correctIndex": 0
   },
   {
     "id": "sport-026",
     "category": "SPORT_FREIZEIT",
-    "question": "Schätzfrage: Wie viele Meter lang ist genau eine komplette Runde auf der innersten Bahn einer offiziellen Leichtathletik-Laufbahn im Stadion?",
-    "explanation": "Eine Stadionrunde auf Bahn 1 misst exakt 400 Meter (zwei Geraden und zwei Kurven) – für 10.000 Meter müssen die Profis also ganze 25 Runden drehen!",
+    "question": "Schätzfrage im Leichtathletik-Stadion: Bei Olympia laufen Sprinter, Mittelstreckler und Langstreckler Runde um Runde auf der roten Kunststoffbahn. Wie viele Meter lang ist genau eine komplette Runde auf der innersten Bahn (Bahn 1)?",
+    "explanation": "Eine offizielle Stadionrunde auf der innersten Bahn misst exakt 400 Meter – aufgeteilt in zwei Geraden und zwei Kurven! Für einen 10.000-Meter-Lauf müssen die Athletinnen und Athleten also genau 25 volle Runden drehen.",
     "difficulty": "easy",
     "source": "JSON_IMPORT",
     "tags": [
       "Leichtathletik",
+      "Stadion",
       "Olympia",
       "Schätzen"
     ],
+    "phoneJokerHint": "Denk an die berühmten Sprintdistanzen im Stadion: Der 100-Meter-Lauf geht nur eine Gerade entlang, beim 200-Meter-Lauf läuft man eine halbe Runde – und bei welcher berühmten Strecke geht es exakt einmal komplett rum?",
     "type": "ESTIMATION",
     "unit": "m",
     "minRange": 100,
-    "maxRange": 800,
+    "maxRange": 600,
     "correctValue": 400,
-    "tolerancePercent": 10
+    "tolerancePercent": 10,
+    "anchorHint": "Zum Vergleich: Die gerade Sprintstrecke auf einer Seite des Stadions ist gut 100 Meter lang – und die ganze Runde führt rund um ein komplettes Fußballfeld herum."
   },
   {
     "id": "sport-027",
     "category": "SPORT_FREIZEIT",
-    "question": "Schätzfrage: Wie viele Meter lang ist ein offizielles olympisches Schwimmbecken (Langbahn) von Beckenrand zu Beckenrand?",
-    "explanation": "Ein olympisches Becken ist exakt 50 Meter lang (und mindestens 2 Meter tief). In vielen Hallenbädern gibt es dagegen 25-Meter-Kurzbahnbecken.",
+    "question": "Schätzfrage am Beckenrand: Auf die Plätze, fertig, los – die Schwimmerinnen und Schwimmer hechten ins Wasser! Wie viele Meter lang ist eine einzige Bahn in einem offiziellen olympischen Schwimmbecken (Langbahn) von Wand zu Wand?",
+    "explanation": "Ein olympisches Langbahn-Schwimmbecken misst exakt 50 Meter in der Länge (und ist mindestens 2 Meter tief)! In vielen städtischen Hallenbädern schwimmt man dagegen auf der genau halb so langen 25-Meter-Kurzbahn.",
     "difficulty": "easy",
     "source": "JSON_IMPORT",
     "tags": [
       "Schwimmen",
       "Olympia",
+      "Sportstätten",
       "Schätzen"
     ],
+    "phoneJokerHint": "Kleiner Hallenbad-Vergleich aus dem Studio: Im normalen Schul- oder Hallenbad ist eine Bahn oft 25 Meter lang – bei Olympia verdoppelt sich genau diese Länge auf eine super runde Zahl!",
     "type": "ESTIMATION",
     "unit": "m",
-    "minRange": 15,
+    "minRange": 20,
     "maxRange": 120,
     "correctValue": 50,
-    "tolerancePercent": 15
+    "tolerancePercent": 15,
+    "anchorHint": "Zum Vergleich: Ein normales Fußballfeld ist etwa 100 Meter lang – ein olympisches Schwimmbecken ist exakt halb so lang wie ein Fußballplatz."
   },
   {
     "id": "sport-028",
     "category": "SPORT_FREIZEIT",
-    "question": "Schätzfrage: Wie hoch ist ein reguläres großes Fußballtor vom Rasen bis zur Unterkante der Querlatte (in Zentimetern)?",
-    "explanation": "Ein reguläres Fußballtor ist genau 2,44 Meter (244 cm) hoch und 7,32 Meter breit – die krummen Meter-Werte stammen aus England: exakt 8 Fuß hoch und 8 Yards breit!",
+    "question": "Schätzfrage im Strafraum: Selbst ein 1,95 Meter großer Torwart muss sich ordentlich strecken, um einen Schuss direkt unter die Querlatte abzuwehren! Wie hoch ist ein reguläres großes Fußballtor vom Rasen bis zur Unterkante der Latte (in Zentimetern)?",
+    "explanation": "Ein offizielles Fußballtor ist weltweit genau 244 Zentimeter (2,44 Meter) hoch und 732 Zentimeter (7,32 Meter) breit! Die krummen Zahlen stammen aus dem Mutterland des Fußballs, England: Es sind exakt 8 englische Fuß in der Höhe und 8 Yards in der Breite.",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
       "Fußball",
       "Regeln",
+      "Sportstätten",
       "Schätzen"
     ],
+    "phoneJokerHint": "Stell dir einen fast zwei Meter großen Torwart im Tor vor: Wenn er einfach nur gerade steht, hat er über seinem Kopf noch knapp einen halben Meter Luft bis zur Latte – fast genau so hoch wie eine normale Zimmerdecke!",
     "type": "ESTIMATION",
     "unit": "cm",
-    "minRange": 120,
-    "maxRange": 400,
+    "minRange": 140,
+    "maxRange": 320,
     "correctValue": 244,
-    "tolerancePercent": 12
+    "tolerancePercent": 12,
+    "anchorHint": "Zum Vergleich: Eine normale Zimmertür zu Hause ist genau 200 Zentimeter (2 Meter) hoch, und die Decke in vielen Wohnzimmern liegt bei rund 250 Zentimetern."
   },
   {
     "id": "ai-wissen-101",
