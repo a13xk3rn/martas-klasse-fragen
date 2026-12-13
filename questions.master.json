@@ -3894,56 +3894,75 @@
   {
     "id": "schaetz-011",
     "category": "SCHAETZEN_LOGIK",
-    "question": "Geometrie-Rätsel: Wie groß ist die Summe aller drei Innenwinkel in jedem beliebigen Dreieck?",
-    "explanation": "Egal ob spitz, rechtwinklig oder ganz schmal: Die drei Innenwinkel eines Dreiecks ergeben zusammen immer exakt 180 Grad.",
+    "question": "Ob hauchdünnes Geodreieck, schiefes Dachgiebel-Dreieck oder gigantisches Segel: Wenn du alle drei Innenwinkel eines beliebigen flachen Dreiecks zusammenzählst, kommt immer genau dieselbe Zahl heraus! Wie groß ist diese Winkelsumme?",
+    "explanation": "Egal wie spitz, stumpf oder schräg ein Dreieck auf dem Papier liegt – seine drei Innenwinkel ergeben zusammengerechnet immer exakt 180 Grad! Reißt man alle drei Ecken eines Papierdreiecks ab und legt sie aneinander, bilden sie immer eine schnurgerade Linie.",
     "difficulty": "easy",
     "source": "BUNDLED_OFFLINE",
     "tags": [
+      "Geometrie",
+      "Dreieck",
       "Mathe",
-      "Geometrie"
+      "Winkel"
     ],
+    "phoneJokerHint": "Super Trick aus dem Matheheft: Zerschneide im Kopf mal ein Rechteck diagonal in zwei Dreiecke! Ein Rechteck hat vier rechte Winkel (4 mal 90 = 360 Grad) – also wie viel bleibt für jedes halbe Dreieck übrig?",
+    "quickAnswer": "180 Grad",
+    "quickHint": "Es ist genau halb so viel wie eine komplette Kreisdrehung oder die Winkelsumme in einem Rechteck.",
+    "trueFalseStatement": "Die drei Innenwinkel jedes beliebigen flachen Dreiecks ergeben zusammengerechnet immer genau 180 Grad.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "90 Grad",
-      "120 Grad",
-      "360 Grad",
-      "180 Grad"
+      "Exakt 90 Grad",
+      "Exakt 270 Grad",
+      "Exakt 180 Grad",
+      "Exakt 360 Grad"
     ],
-    "correctIndex": 3
+    "correctIndex": 2
   },
   {
     "id": "schaetz-012",
     "category": "SCHAETZEN_LOGIK",
-    "question": "Wahrscheinlichkeits-Experiment: Du wirfst eine faire Münze viermal hintereinander und bekommst viermal „Kopf“. Wie hoch ist die Chance beim fünften Wurf auf „Zahl“?",
-    "explanation": "Eine faire Münze „merkt“ sich frühere Würfe nicht. Bei jedem einzelnen Wurf stehen die Chancen für Kopf und Zahl immer wieder genau 50 zu 50!",
+    "question": "Studio-Experiment mit Glückssträhne: Eine absolut faire 1-Euro-Münze wird viermal hintereinander geworfen – und unglaublicherweise landet sie viermal auf „Kopf“! Wie hoch ist beim fünften Wurf die Wahrscheinlichkeit, dass endlich „Zahl“ fällt?",
+    "explanation": "Eine faire Münze hat kein Gedächtnis und führt keine Strichliste! Auch nach viermal oder sogar zehnmal ‚Kopf‘ hintereinander bleibt die Chance auf ‚Zahl‘ beim nächsten Wurf exakt 50 Prozent – die Fehleinschätzung, dass ‚Zahl‘ jetzt überfällig sei, nennt man Spielerfehlschluss.",
     "difficulty": "hard",
     "source": "BUNDLED_OFFLINE",
     "tags": [
+      "Wahrscheinlichkeit",
       "Logik",
       "Mathe",
       "Experiment"
     ],
+    "phoneJokerHint": "Vorsicht, berühmter Denk-Stolperstein! Unser Bauch ruft sofort ‚Jetzt muss aber endlich Zahl kommen!‘ – aber mal ehrlich: Woher soll die Münze wissen, was bei den vier Würfen davor passiert ist?",
+    "quickAnswer": "Genau 50 Prozent",
+    "quickHint": "Frag dich kurz: Kann sich ein Stück Metall wirklich merken, auf welcher Seite es vor zehn Sekunden gelandet ist?",
+    "trueFalseStatement": "Wenn bei einer fairen Münze viermal hintereinander ‚Kopf‘ fällt, steigt die Wahrscheinlichkeit für ‚Zahl‘ beim fünften Wurf auf über 80 Prozent.",
+    "trueFalseIsTrue": false,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Fast 100 %, weil Zahl jetzt überfällig ist",
-      "Genau 50 % – die Münze hat kein Gedächtnis",
-      "Weniger als 10 %, weil heute ein Kopf-Tag ist",
-      "Exakt 25 %"
+      "Genau 50 % – weil die Münze kein Gedächtnis für frühere Würfe besitzt",
+      "Über 90 % – weil nach viermal Kopf statistisch dringend Zahl dran ist",
+      "Knapp 75 % – weil sich beide Seiten über fünf Würfe ausgleichen müssen",
+      "Nur 25 % – weil die Münze an diesem Tag spürbar Richtung Kopf tendiert"
     ],
-    "correctIndex": 1
+    "correctIndex": 0
   },
   {
     "id": "schaetz-013",
     "category": "SCHAETZEN_LOGIK",
-    "question": "Logik-Knobelei: Ein Teich ist mit Seerosen bedeckt, deren Fläche sich jeden einzelnen Tag verdoppelt. Nach genau 20 Tagen ist der ganze Teich komplett bedeckt. An welchem Tag war der Teich genau halb bedeckt?",
-    "explanation": "Rückwärts denken hilft sofort! Wenn sich die Fläche jeden Tag verdoppelt und am 20. Tag 100 % voll ist, muss sie genau einen Tag vorher – also am 19. Tag – bei 50 % gewesen sein!",
+    "question": "Logik-Härtetest am Seerosenteich: Auf einem See wächst eine schnell wuchernde Seerosenart, die ihre bedeckte Fläche jeden einzelnen Tag exakt verdoppelt. Nach genau 20 Tagen ist der komplette Teich zu 100 Prozent zugewachsen. An welchem Tag war exakt die Hälfte des Teichs bedeckt?",
+    "explanation": "Wer vorwärts schätzt, tappt fast immer in die ‚Tag 10‘-Falle! Denkst du dagegen nur einen einzigen Tag vom vollen 20. Tag zurück, ist die Lösung sofort glasklar: Wenn sich die Fläche jeden Tag verdoppelt, muss am 19. Tag exakt die Hälfte bedeckt gewesen sein!",
     "difficulty": "hard",
     "source": "JSON_IMPORT",
     "tags": [
       "Logik",
-      "Mathe",
-      "Rätsel"
+      "Wachstum",
+      "Knobeln",
+      "Mathe"
     ],
+    "phoneJokerHint": "Stopp, nicht einfach 20 durch 2 teilen! Geh den Film im Kopf einen Schritt rückwärts: Wenn der Teich heute an Tag 20 komplett voll ist und sich die Fläche seit gestern verdoppelt hat – wie viel Prozent waren dann gestern bedeckt?",
+    "quickAnswer": "Am 19. Tag",
+    "quickHint": "Denk einfach vom voll bedeckten 20. Tag genau einen Tag rückwärts statt die Tage zu halbieren!",
+    "trueFalseStatement": "Verdoppelt sich eine Seerosenfläche jeden Tag und ist der Teich am 20. Tag komplett bedeckt, dann war genau einen Tag vorher – am 19. Tag – exakt die Hälfte zugewachsen.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
       "Am 10. Tag",
@@ -3956,436 +3975,546 @@
   {
     "id": "schaetz-014",
     "category": "SCHAETZEN_LOGIK",
-    "question": "Mathe-Klassiker: Ein Tennisschläger und ein Tennisball kosten zusammen 110 Euro. Der Schläger kostet genau 100 Euro mehr als der Ball. Wie viel kostet der Tennisball?",
-    "explanation": "Fast jeder ruft spontan 10 Euro – aber dann würde der Schläger 110 Euro kosten und beides zusammen 120 Euro! Richtig ist: Ball = 5 Euro, Schläger = 105 Euro (Differenz genau 100 Euro, Summe 110 Euro).",
+    "question": "Die berühmteste Fangfrage der Psychologie: Ein Tennisschläger und ein Tennisball kosten zusammen genau 110 Euro. Der Schläger kostet exakt 100 Euro mehr als der Ball. Wie viel kostet der Tennisball allein?",
+    "explanation": "Fast jedes Gehirn schreit blitzschnell ‚10 Euro!‘ – aber mach die Probe: Kostet der Ball 10 Euro und der Schläger 100 Euro mehr (also 110 Euro), wären es zusammen 120 Euro! Richtig sind 5 Euro für den Ball und 105 Euro für den Schläger: Differenz exakt 100 Euro, Summe genau 110 Euro!",
     "difficulty": "hard",
     "source": "JSON_IMPORT",
     "tags": [
+      "Fangfrage",
+      "Kopfrechnen",
       "Logik",
       "Mathe"
     ],
+    "phoneJokerHint": "Achtung, mach unbedingt die kurze Probe im Kopf! Wenn der Ball 10 Euro kosten würde, wie viel müsste der Schläger dann kosten, damit er 100 Euro TEURER ist? Schon 110 Euro allein – das wäre zusammen zu viel!",
+    "quickAnswer": "5 Euro",
+    "quickHint": "Mach unbedingt die Gegenprobe: Ziehe deinen geschätzten Ballpreis vom Schlägerpreis ab – der Unterschied muss genau 100 Euro sein!",
+    "trueFalseStatement": "Wenn ein Tennisschläger und ein Ball zusammen 110 Euro kosten und der Schläger 100 Euro teurer ist als der Ball, dann kostet der Ball genau 10 Euro.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "1 Euro",
-      "5 Euro",
       "10 Euro",
-      "15 Euro"
+      "5 Euro",
+      "15 Euro",
+      "1 Euro"
     ],
     "correctIndex": 1
   },
   {
     "id": "schaetz-015",
     "category": "SCHAETZEN_LOGIK",
-    "question": "Zahlen-Logik: Welche dieser Zahlen ist eine echte Primzahl (also nur durch 1 und durch sich selbst ohne Rest teilbar)?",
-    "explanation": "21 = 3 × 7, 27 = 3 × 9 und 33 = 3 × 11 – alle drei sind zusammengesetzte Zahlen. Nur 29 hat außer 1 und 29 keine weiteren Teiler!",
+    "question": "Primzahlen sind die geheimnisvollen Bausteine der Mathematik – sie lassen sich nur durch 1 und sich selbst ohne Rest teilen. Welche dieser vier ungeraden Zahlen ist eine echte Primzahl?",
+    "explanation": "Drei der vier Zahlen haben heimliche Teiler in der 3er-Reihe: 21 = 3 × 7, 27 = 3 × 9 und 33 = 3 × 11! Nur die 29 lässt sich durch keine kleinere Zahl außer 1 glatt teilen und ist damit eine echte Primzahl.",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
-      "Mathe",
-      "Zahlen"
+      "Primzahlen",
+      "Teilbarkeit",
+      "Zahlen",
+      "Mathe"
     ],
+    "phoneJokerHint": "Genialer Mathe-Hack aus dem Studio: Prüfe alle vier Zahlen mal blitzschnell mit der 3er-Reihe (Quersumme durch 3 teilbar)! Drei davon fliegen sofort raus – die einzige Überlebende ist dein Treffer!",
+    "quickAnswer": "29",
+    "quickHint": "Teste bei jeder Zahl die Quersummen-Regel für die 3er-Reihe – drei von vier fallen sofort raus!",
+    "trueFalseStatement": "Von den vier ungeraden Zahlen 21, 27, 29 und 33 ist einzig die 29 eine echte Primzahl.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
+      "29",
       "21",
       "27",
-      "29",
       "33"
     ],
-    "correctIndex": 2
+    "correctIndex": 0
   },
   {
     "id": "schaetz-016",
     "category": "SCHAETZEN_LOGIK",
-    "question": "Rätsel: In einer dunklen Schublade liegen lose 10 blaue und 10 gelbe Socken. Wie viele Socken musst du im Dunkeln mindestens herausholen, um garantiert ein gleichfarbiges Paar zu haben?",
-    "explanation": "Nach dem Schubfachprinzip reichen schon 3 Socken! Selbst wenn die ersten beiden verschieden sind (1 blau, 1 gelb), passt die dritte Socke garantiert zu einer der beiden Farben.",
+    "question": "Stromausfall im Schlafzimmer! In deiner Schublade liegen wild durcheinander 10 einzelne blaue und 10 einzelne gelbe Socken. Wie viele Socken musst du im Stockdunkeln mindestens blind herausgreifen, um garantiert ein farblich passendes Paar in der Hand zu halten?",
+    "explanation": "Dank des mathematischen Schubfachprinzips reichen schon winzige 3 Socken! Im allerschlimmsten Pech-Fall erwischst du erst eine blaue und dann eine gelbe Socke – doch die dritte Socke ist entweder blau oder gelb und bildet damit zu 100 Prozent ein passendes Paar!",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
+      "Schubfachprinzip",
       "Logik",
+      "Knobeln",
       "Rätsel"
     ],
+    "phoneJokerHint": "Lass dich von der großen Zahl 10 nicht nervös machen! Du willst ja nicht unbedingt ein BLAUES Paar, sondern einfach irgendein passendes Paar – wenn du schon eine blaue und eine gelbe in der Hand hältst, was kann die nächste Socke dann überhaupt noch sein?",
+    "quickAnswer": "3 Socken",
+    "quickHint": "Stell dir vor, du hast maximales Pech und greifst erst eine blaue und dann eine gelbe – was passiert beim allerersten Griff danach?",
+    "trueFalseStatement": "Liegen 10 blaue und 10 gelbe Socken lose in einer dunklen Schublade, muss man mindestens 11 Socken ziehen, um garantiert ein gleichfarbiges Paar zu bekommen.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
       "2 Socken",
+      "11 Socken",
       "3 Socken",
-      "10 Socken",
-      "11 Socken"
+      "10 Socken"
     ],
-    "correctIndex": 1
+    "correctIndex": 2
   },
   {
     "id": "schaetz-017",
     "category": "SCHAETZEN_LOGIK",
-    "question": "Knobelei: Lisa ist größer als Tom, und Mia ist kleiner als Tom. Ben ist größer als Lisa. Wer von den vier Kindern ist am kleinsten?",
-    "explanation": "Sortiert von groß nach klein ergibt sich eindeutig: Ben > Lisa > Tom > Mia. Damit ist Mia sicher die Kleinste!",
+    "question": "Klassenfoto-Knobelei im Kopf: Lisa ist größer als Tom, Mia ist kleiner als Tom, und Ben überragt sogar Lisa noch um einen halben Kopf. Wer von den vier Kindern muss sich fürs Foto ganz nach vorn stellen, weil sie oder er am kleinsten ist?",
+    "explanation": "Wenn du die Hinweise Schritt für Schritt sortierst, entsteht eine glasklare Reihenfolge von groß nach klein: Ben ist am größten, dahinter folgt Lisa, dann Tom – und noch kleiner als Tom ist nur Mia! Mia steht also ganz vorn.",
     "difficulty": "easy",
     "source": "JSON_IMPORT",
     "tags": [
+      "Kombinieren",
       "Logik",
-      "Kombinieren"
+      "Rätsel",
+      "Reihenfolge"
     ],
+    "phoneJokerHint": "Stell dir einfach eine kleine Treppe vor: Ganz oben steht Ben, eine Stufe tiefer Lisa, dann Tom – und wer steht laut Aufgabe noch eine Stufe unter Tom?",
+    "quickAnswer": "Mia",
+    "quickHint": "Ordne die vier Namen einfach gedanklich wie auf einer Treppe von ganz oben nach ganz unten.",
+    "trueFalseStatement": "Wenn Ben größer ist als Lisa, Lisa größer ist als Tom und Mia kleiner ist als Tom, dann ist Mia die Kleinste der vier.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
       "Ben",
-      "Mia",
+      "Lisa",
       "Tom",
-      "Lisa"
+      "Mia"
     ],
-    "correctIndex": 1
+    "correctIndex": 3
   },
   {
     "id": "schaetz-018",
     "category": "SCHAETZEN_LOGIK",
-    "question": "Geometrie-Blick: Wie viele einzelne Ecken und wie viele gleich große quadratische Flächen besitzt ein normaler Spielwürfel?",
-    "explanation": "Ein Würfel hat 6 quadratische Flächen, 8 Ecken und 12 gleich lange Kanten. Tipp für Schnellraterunden: Gegenüberliegende Augenzahlen ergeben bei echten Würfeln immer zusammen 7!",
+    "question": "Egal ob bei ‚Mensch ärgere Dich nicht‘ oder ‚Kniffel‘ – jeder hatte ihn tausendmal in der Hand. Aber weißt du aus dem Kopf, wie viele Ecken und wie viele quadratische Flächen ein klassischer sechsseitiger Spielwürfel genau besitzt?",
+    "explanation": "Ein geometrischer Würfel hat genau 6 gleich große quadratische Flächen (mit den Augenzahlen 1 bis 6), 8 spitze Ecken (vier oben, vier unten) und 12 gleich lange Kanten! Bonus-Fakt: Bei jedem echten Spielwürfel ergeben zwei gegenüberliegende Seiten immer zusammen 7.",
     "difficulty": "easy",
     "source": "JSON_IMPORT",
     "tags": [
-      "Mathe",
-      "Geometrie"
+      "Würfel",
+      "Geometrie",
+      "Körper",
+      "Mathe"
     ],
+    "phoneJokerHint": "Vorsicht, nicht Ecken und Kanten verwechseln! Ein Quadrat oben hat vier Ecken, das Quadrat unten auch vier Ecken – zusammen sind das die Ecken. Und wie viele Zahlen stehen auf einem normalen Würfel?",
+    "quickAnswer": "8 Ecken und 6 Flächen",
+    "quickHint": "Zähle kurz ab: Bis zu welcher Zahl gehen die Augen auf den Flächen – und wie viele Ecken sitzen oben und unten am Quadrat?",
+    "trueFalseStatement": "Ein regulärer Spielwürfel besitzt genau 12 Ecken, 8 Kanten und 6 gleich große quadratische Flächen.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "12 Ecken und 6 Flächen",
-      "8 Ecken und 4 Flächen",
+      "6 Ecken und 8 Flächen",
       "8 Ecken und 6 Flächen",
-      "6 Ecken und 8 Flächen"
+      "12 Ecken und 6 Flächen",
+      "8 Ecken und 12 Flächen"
     ],
-    "correctIndex": 2
+    "correctIndex": 1
   },
   {
     "id": "schaetz-019",
     "category": "SCHAETZEN_LOGIK",
-    "question": "Zahlenreihe: Welche Zahl fehlt am Ende dieser Musterfolge? 3 – 6 – 12 – 24 – 48 – ?",
-    "explanation": "Jede Zahl wird genau verdoppelt (× 2): 48 × 2 = 96. Solches Wachstum nennt man in der Mathematik exponentielles Wachstum!",
+    "question": "Zahlen-Turbo im Kopf! Schau dir diese Folge genau an: 3 – 6 – 12 – 24 – 48 – ? Welche Zahl setzt das Muster logisch fort?",
+    "explanation": "Jeder einzelne Schritt ist eine glatte Verdopplung (mal 2): 3 → 6 → 12 → 24 → 48 – und 48 × 2 ergibt genau 96! Dieses rasante Wachstumsprinzip nennt man in der Mathematik exponentielles Wachstum.",
     "difficulty": "easy",
     "source": "JSON_IMPORT",
     "tags": [
+      "Zahlenreihe",
+      "Kopfrechnen",
       "Logik",
       "Mathe"
     ],
+    "phoneJokerHint": "Super schnelles Kopfrechnen: Von jeder Zahl zur nächsten verdoppelt sich der Wert! Nimm einfach 50 mal 2 und zieh am Ende zweimal die fehlende 2 wieder ab – zack, fertig!",
+    "quickAnswer": "96",
+    "quickHint": "Vergleiche immer eine Zahl mit der nächsten: Sie wird jedes Mal genau mit der kleinsten geraden Zahl multipliziert!",
+    "trueFalseStatement": "In der Verdopplungsreihe 3 – 6 – 12 – 24 – 48 lautet die nächste logische Zahl genau 96.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "72",
-      "84",
       "96",
+      "84",
+      "72",
       "100"
     ],
-    "correctIndex": 2
+    "correctIndex": 0
   },
   {
     "id": "schaetz-020",
     "category": "SCHAETZEN_LOGIK",
-    "question": "Papier-Experiment: Du nimmst einen langen Papierstreifen, drehst ein Ende genau einmal halb herum (180 Grad), klebst beide Enden zu einer Schleife (Möbiusband) zusammen und schneidest das Band danach genau in der Mitte entlang durch. Was erhältst du?",
-    "explanation": "Das berühmte Möbiusband hat nur eine einzige Fläche und eine einzige Kante! Schneidest du es in der Mitte entlang auf, zerfällt es verblüffenderweise nicht in zwei Teile, sondern wird zu einem doppelt so langen Ring!",
+    "question": "Studio-Experiment aus der verrückten Geometrie: Du nimmst einen langen Papierstreifen, drehst ein Ende genau einmal halb herum (180 Grad), klebst beide Enden zu einem sogenannten Möbiusband zusammen und schneidest das Band danach rundherum genau in der Mitte entlang durch. Was hältst du am Ende in der Hand?",
+    "explanation": "Ein Möbiusband ist ein echtes Mathe-Wunder mit nur einer einzigen Fläche und einer einzigen Kante! Schneidest du es genau in der Mitte entlang auf, fällt es völlig unerwartet nicht in zwei Teile, sondern entfaltet sich zu einem einzigen, doppelt so großen Ring!",
     "difficulty": "hard",
     "source": "JSON_IMPORT",
     "tags": [
-      "Mathe",
+      "Möbiusband",
       "Geometrie",
+      "Mathe",
       "Experiment"
     ],
+    "phoneJokerHint": "Vorsicht, eines der coolsten Zauber-Experimente der Mathematik! Bei einem normalen Papier-Ring bekämst du natürlich zwei Ringe – aber durch die halbe Drehung wandert deine Schere zweimal herum und zaubert ein überraschend großes Einzelstück!",
+    "quickAnswer": "Einen doppelt so großen Ring",
+    "quickHint": "Durch die halbe Drehung vor dem Kleben hängen beide Hälften heimlich aneinander – beim Schneiden entsteht KEIN zweites loses Teil!",
+    "trueFalseStatement": "Schneidet man ein einmal halb verdrehtes Möbiusband genau entlang seiner Mittellinie komplett durch, zerfällt es in zwei völlig getrennte kleine Ringe.",
+    "trueFalseIsTrue": false,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Drei ineinander verkettete Ringe",
-      "Vier einzelne kurze Papierstücke",
-      "Einen einzigen, doppelt so großen Ring",
-      "Zwei völlig getrennte kleine Ringe"
+      "Zwei völlig getrennte, gleich große schmale Papier-Ringe",
+      "Zwei schmale Ringe, die wie Kettenglieder ineinander verhakt sind",
+      "Einen einzigen, doppelt so langen zusammenhängenden Ring",
+      "Einen einzigen kurzen, flachen Streifen mit zwei losen Enden"
     ],
     "correctIndex": 2
   },
   {
     "id": "schaetz-021",
     "category": "SCHAETZEN_LOGIK",
-    "question": "Würfel-Experiment: Du wirfst zwei normale sechsseitige Spielwürfel gleichzeitig und addierst beide Augenzahlen. Welche Summe taucht bei sehr vielen Würfen statistisch am häufigsten auf?",
-    "explanation": "Die 2 (nur 1+1) und die 12 (nur 6+6) gehen jeweils nur auf eine Art. Die 7 dagegen hat 6 verschiedene Kombinationen (1+6, 2+5, 3+4, 4+3, 5+2, 6+1) und gewinnt darum haushoch – super nützlich bei Brettspielen wie ‚Siedler von Catan‘!",
+    "question": "Studio-Experiment für Brettspiel-Profis: Du würfelst hundertmal hintereinander mit zwei normalen sechsseitigen Spielwürfeln gleichzeitig und zählst jedes Mal beide Augenzahlen zusammen. Welche Augensumme taucht statistisch gesehen mit Abstand am häufigsten auf?",
+    "explanation": "Für die 2 gibt es nur eine einzige Möglichkeit (1+1) und für die 12 ebenfalls nur eine (6+6). Für die 7 dagegen passen ganze sechs Kombinationen (1+6, 2+5, 3+4, 4+3, 5+2 und 6+1) – deshalb fällt die 7 bei jedem sechsten Wurf und ist der unangefochtene Spitzenreiter!",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
-      "Mathe",
       "Wahrscheinlichkeit",
+      "Würfel",
+      "Brettspiele",
       "Experiment"
     ],
+    "phoneJokerHint": "Kennst du ‚Die Siedler von Catan‘? Genau die Zahl, bei der jedes Mal der Räuber wandert, liegt exakt in der Mitte zwischen der kleinsten Summe 2 und der größten Summe 12 – für sie gibt es die meisten Treffer-Paare!",
+    "quickAnswer": "Die 7",
+    "quickHint": "Denk an ‚Die Siedler von Catan‘: Bei welcher verflixten Würfelzahl kommt der Räuber immer ins Spiel?",
+    "trueFalseStatement": "Beim gleichzeitigen Werfen zweier sechsseitiger Spielwürfel ist die Augensumme 7 statistisch am häufigsten, weil sie sich auf sechs verschiedene Arten würfeln lässt.",
+    "trueFalseIsTrue": true,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Die 7",
-      "Die 12",
-      "Alle Summen von 2 bis 12 sind exakt gleich häufig",
-      "Die 2"
+      "Die 6 – weil es die höchste Zahl auf einem einzelnen Würfel ist",
+      "Die 12 – weil beide Würfel ihre größten Zahlen kombinieren",
+      "Alle Summen von 2 bis 12 tauchen langfristig genau gleich oft auf",
+      "Die 7 – weil sie durch die meisten Würfel-Kombinationen entsteht"
     ],
-    "correctIndex": 0
+    "correctIndex": 3
   },
   {
     "id": "schaetz-022",
     "category": "SCHAETZEN_LOGIK",
-    "question": "Schätzfrage: Wie viele Kilometer beträgt der Umfang unserer Erde genau am Äquator ungefähr?",
-    "explanation": "Der Erdumfang am Äquator beträgt ziemlich genau 40.075 Kilometer – ein Flugzeug mit 800 km/h bräuchte ohne Pause rund 50 Stunden für eine Weltumrundung!",
+    "question": "Schätzfrage einmal rund um die Welt: Wenn du ein riesiges Maßband genau am Äquator straff um unseren gesamten Planeten spannen würdest – wie viele Kilometer lang ist der Umfang der Erde ungefähr?",
+    "explanation": "Am Äquator misst der Erdumfang ziemlich genau 40.075 Kilometer! Ein Passagierflugzeug mit 800 km/h bräuchte für eine komplette Umrundung ohne jeden Zwischenstopp rund 50 Stunden am Stück.",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
+      "Erde",
+      "Äquator",
       "Erdkunde",
       "Schätzen"
     ],
+    "phoneJokerHint": "Kleiner Mega-Merksatz aus der Schule: Unsere Erde ist eine ziemlich runde Sache – der Äquator liegt extrem nah an einer super glatten Zehntausender-Zahl mit einer Vier vorne!",
     "type": "ESTIMATION",
     "unit": "km",
-    "minRange": 10000,
-    "maxRange": 80000,
+    "minRange": 15000,
+    "maxRange": 90000,
     "correctValue": 40075,
-    "tolerancePercent": 15
+    "tolerancePercent": 15,
+    "anchorHint": "Zum Vergleich: Die Strecke von Deutschland quer durch Europa und Asien bis nach Australien beträgt rund 15.000 Kilometer – etwas weniger als die halbe Erdumrundung."
   },
   {
     "id": "schaetz-023",
     "category": "SCHAETZEN_LOGIK",
-    "question": "Schätzfrage: Wie viele Kilometer Luftlinie liegen ungefähr zwischen Hamburg im Norden und München im Süden Deutschlands?",
-    "explanation": "Die Luftlinie zwischen Hamburg und München beträgt rund 612 Kilometer – mit dem Auto über die Autobahn sind es wegen der Kurven und Streckenführung knapp 780 Kilometer.",
+    "question": "Schätzfrage quer durch Deutschland: Wenn ein Vogel schnurgerade ohne eine einzige Kurve vom Hamburger Hafen im Norden bis zum Marienplatz in München im Süden fliegt – wie viele Kilometer Luftlinie legt er ungefähr zurück?",
+    "explanation": "Die direkte Luftlinie zwischen Hamburg und München beträgt rund 612 Kilometer! Wer stattdessen mit dem Auto über die Autobahn fährt, muss wegen der Umwege und Kurven deutlich länger sitzen – knapp 780 Kilometer.",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
       "Deutschland",
       "Geografie",
+      "Entfernung",
       "Schätzen"
     ],
+    "phoneJokerHint": "Denk an eine typische Urlaubsfahrt quer durch Deutschland: Über die Autobahn sind es zwischen Hamburg und München fast 800 Kilometer – aber die schnurgerade Luftlinie spart ordentlich Strecke ein und liegt gut über 500!",
     "type": "ESTIMATION",
     "unit": "km",
     "minRange": 200,
-    "maxRange": 1200,
+    "maxRange": 850,
     "correctValue": 612,
-    "tolerancePercent": 15
+    "tolerancePercent": 15,
+    "anchorHint": "Zum Vergleich: Von ganz im Norden (Flensburg) bis ganz in den Süden Deutschlands (Alpenrand) sind es knapp 875 Kilometer Luftlinie."
   },
   {
     "id": "schaetz-024",
     "category": "SCHAETZEN_LOGIK",
-    "question": "Schätzfrage: Wie viele Zähne hat das vollständige bleibende Gebiss eines erwachsenen Menschen (inklusive aller vier Weisheitszähne)?",
-    "explanation": "Ein vollständiges Erwachsenengebiss umfasst 32 Zähne (16 oben und 16 unten). Das Milchgebiss kleiner Kinder hat dagegen nur 20 Zähne!",
+    "question": "Schätzfrage beim Zahnarzt: Kleine Kinder kauen erst mit ihrem Milchgebiss, später rücken die bleibenden Zähne nach. Wie viele Zähne umfasst ein vollständiges erwachsenes Gebiss inklusive aller vier Weisheitszähne?",
+    "explanation": "Ein vollständiges Erwachsenengebiss besteht aus exakt 32 Zähnen – 16 im Oberkiefer und 16 im Unterkiefer! Das kindliche Milchgebiss kommt dagegen mit genau 20 Zähnen aus.",
     "difficulty": "easy",
     "source": "JSON_IMPORT",
     "tags": [
-      "Mensch",
+      "Zähne",
+      "Menschlicher Körper",
       "Biologie",
       "Schätzen"
     ],
+    "phoneJokerHint": "Zähl einfach im Kopf eine einzige Kieferhälfte ab! Von der Mitte nach hinten stehen Schneide-, Eck- und Backenzähne plus ganz hinten der Weisheitszahn: acht Stück pro Viertel – mal vier ergibt die Gesamtzahl!",
     "type": "ESTIMATION",
     "unit": "Zähne",
     "minRange": 16,
-    "maxRange": 50,
+    "maxRange": 64,
     "correctValue": 32,
-    "tolerancePercent": 12
+    "tolerancePercent": 12,
+    "anchorHint": "Zum Vergleich: Das Milchgebiss eines Kleinkinds besteht aus genau 20 Zähnen."
   },
   {
     "id": "schaetz-025",
     "category": "SCHAETZEN_LOGIK",
-    "question": "Schätzfrage: Wie viele Stunden hat eine komplette Woche (7 Tage) insgesamt?",
-    "explanation": "7 Tage × 24 Stunden ergeben genau 168 Stunden pro Woche (Rechentrick: 7 × 20 = 140 plus 7 × 4 = 28 → 168!).",
+    "question": "Schätzfrage aus dem Kalender: Schule, Schlafen, Hobbys, Wochenende – wie viele Stunden stehen uns in einer einzigen kompletten Woche (7 Tage) insgesamt zur Verfügung?",
+    "explanation": "7 Tage mal 24 Stunden ergeben exakt 168 Stunden pro Woche! Wenn du jede Nacht 8 Stunden schläfst, verschläfst du davon übrigens ziemlich genau ein Drittel – nämlich 56 Stunden.",
     "difficulty": "easy",
     "source": "JSON_IMPORT",
     "tags": [
-      "Mathe",
       "Zeit",
+      "Kopfrechnen",
+      "Mathe",
       "Schätzen"
     ],
+    "phoneJokerHint": "Zerleg 7 mal 24 einfach blitzschnell im Kopf: Erst 7 mal 20 macht 140 – und dann zählst du nur noch 7 mal 4 obendrauf!",
     "type": "ESTIMATION",
     "unit": "Stunden",
     "minRange": 80,
-    "maxRange": 300,
+    "maxRange": 220,
     "correctValue": 168,
-    "tolerancePercent": 10
+    "tolerancePercent": 10,
+    "anchorHint": "Zum Vergleich: Vier komplette Tage ergeben knapp 100 Stunden (genau 96 Stunden)."
   },
   {
     "id": "schaetz-026",
     "category": "SCHAETZEN_LOGIK",
-    "question": "Schätzfrage: Wie viele Tausend Kilometer ist der Mond im Durchschnitt von der Erde entfernt?",
-    "explanation": "Der Mond kreist im Schnitt rund 384.000 Kilometer von uns entfernt – dazwischen würden sogar alle anderen sieben Planeten unseres Sonnensystems nebeneinander hineinpassen!",
+    "question": "Schätzfrage Richtung Nachthimmel: Am Abend wirkt der Mond manchmal zum Greifen nah – dabei liegt gigantisch viel leerer Weltraum zwischen uns! Wie viele Tausend Kilometer ist der Mond im Durchschnitt von der Erde entfernt?",
+    "explanation": "Im Durchschnitt trennen uns rund 384.000 Kilometer (also 384 Tsd. km) vom Mond! Unglaublicher Weltraum-Fakt: In diesen riesigen Abstand würden alle anderen sieben Planeten unseres Sonnensystems – inklusive Giganten wie Jupiter und Saturn – dicht an dicht nebeneinander hineinpassen!",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
+      "Mond",
       "Weltraum",
+      "Astronomie",
       "Schätzen"
     ],
+    "phoneJokerHint": "Super Anker aus dem Studio: Der Erdumfang beträgt etwa 40.000 Kilometer – wickle das Maßband knapp zehnmal um die Erde, dann reichst du fast exakt bis zur Mondoberfläche!",
     "type": "ESTIMATION",
     "unit": "Tsd. km",
     "minRange": 100,
-    "maxRange": 800,
+    "maxRange": 950,
     "correctValue": 384,
-    "tolerancePercent": 15
+    "tolerancePercent": 15,
+    "anchorHint": "Zum Vergleich: Eine komplette Umrundung der Erde am Äquator ist rund 40 Tsd. km lang – bis zum Mond müsste man diese Strecke fast zehnmal fahren."
   },
   {
     "id": "schaetz-027",
     "category": "SCHAETZEN_LOGIK",
-    "question": "Schätzfrage: Wie viele Kilogramm wiegt ein ausgewachsener Afrikanischer Elefantenbulle im Durchschnitt ungefähr?",
-    "explanation": "Ausgewachsene Afrikanische Elefantenbullen bringen im Schnitt rund 5.000 bis 6.000 Kilogramm auf die Waage – so viel wie drei bis vier voll beladene Pkw!",
+    "question": "Schätzfrage aus der afrikanischen Savanne: Kein anderes Tier an Land ist so gewaltig wie ein ausgewachsener Afrikanischer Elefantenbulle. Wie viele Kilogramm bringt so ein grauer Riese im Durchschnitt auf die Waage?",
+    "explanation": "Ein ausgewachsener Afrikanischer Elefantenbulle wiegt im Schnitt stolze 5.500 Kilogramm (typischerweise zwischen 5.000 und 6.000 kg) – das entspricht dem Gewicht von rund drei bis vier normalen Pkw! Allein sein muskulöser Rüssel wiegt über 100 Kilogramm.",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
-      "Tiere",
-      "Rekorde",
+      "Elefant",
+      "Tierrekorde",
+      "Biologie",
       "Schätzen"
     ],
+    "phoneJokerHint": "Stell dir mal eine riesige Wippe vor: Auf der einen Seite steht der Afrikanische Elefantenbulle – auf der anderen Seite brauchst du fast vier komplette Mittelklasse-Autos, um ihn überhaupt anzuheben!",
     "type": "ESTIMATION",
     "unit": "kg",
     "minRange": 1500,
-    "maxRange": 10000,
+    "maxRange": 7500,
     "correctValue": 5500,
-    "tolerancePercent": 20
+    "tolerancePercent": 20,
+    "anchorHint": "Zum Vergleich: Ein mittelgroßes Auto wiegt ungefähr 1.500 Kilogramm."
   },
   {
     "id": "schaetz-028",
     "category": "SCHAETZEN_LOGIK",
-    "question": "Schätzfrage: Aus wie vielen einzelnen Muskeln besteht der menschliche Körper ungefähr insgesamt?",
-    "explanation": "Rund 650 Skelettmuskeln bewegen unseren Körper – allein zum Lächeln arbeiten etwa 17 Muskeln zusammen, während Stirnrunzeln deutlich mehr braucht!",
+    "question": "Schätzfrage quer durch deinen Körper: Vom kräftigen Oberschenkel bis zu den winzigen Muskeln, die deine Augen blinzeln lassen – aus wie vielen einzelnen Skelettmuskeln besteht der menschliche Körper insgesamt ungefähr?",
+    "explanation": "Rund 650 einzelne Skelettmuskeln sorgen dafür, dass wir rennen, kauen, greifen und Grimassen schneiden können! Allein für ein fröhliches Lächeln arbeiten etwa 17 Gesichtsmuskeln perfekt zusammen – fürs grimmige Stirnrunzeln sogar über 40!",
     "difficulty": "hard",
     "source": "JSON_IMPORT",
     "tags": [
-      "Mensch",
+      "Muskeln",
+      "Menschlicher Körper",
       "Biologie",
       "Schätzen"
     ],
+    "phoneJokerHint": "Kleiner Bio-Rechentrick aus dem Studio: Merk dir die gut 200 Knochen im Körper – für die Muskeln darfst du diese Zahl locker verdreifachen und noch ein kleines bisschen obendrauf legen!",
     "type": "ESTIMATION",
     "unit": "Muskeln",
-    "minRange": 150,
-    "maxRange": 1200,
+    "minRange": 200,
+    "maxRange": 1500,
     "correctValue": 650,
-    "tolerancePercent": 20
+    "tolerancePercent": 20,
+    "anchorHint": "Zum Vergleich: Unser Skelett hat rund 206 Knochen – und wir besitzen mehr als dreimal so viele einzelne Muskeln wie Knochen."
   },
   {
     "id": "schaetz-029",
     "category": "SCHAETZEN_LOGIK",
-    "question": "Schätzfrage zum Alltag: Wie viele Liter Trinkwasser verbraucht eine Person in Deutschland im Durchschnitt pro Tag (für Duschen, WC, Waschen, Kochen)?",
-    "explanation": "Im Schnitt verbraucht jeder Mensch in Deutschland rund 123 Liter Wasser am Tag – über 60 % davon gehen allein fürs Duschen/Baden und die Toilettenspülung drauf, nur rund 4 % zum Trinken und Kochen.",
+    "question": "Schätzfrage aus dem Badezimmer und der Küche: Duschen, Klospülung, Waschmaschine, Zähneputzen und Kochen – wie viele Liter Trinkwasser verbraucht eine einzelne Person in Deutschland im Durchschnitt an einem einzigen Tag?",
+    "explanation": "Im Schnitt fließen pro Person und Tag rund 123 Liter frisches Trinkwasser durch deutsche Leitungen – fast eine volle Badewanne jeden Tag! Über 60 Prozent davon gehen allein fürs Duschen, Baden und die Toilettenspülung drauf, aber nur rund 4 bis 5 Liter wirklich zum Trinken und Kochen.",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
+      "Wasserverbrauch",
       "Alltag",
       "Umwelt",
       "Schätzen"
     ],
+    "phoneJokerHint": "Rechne mal einen normalen Tag grob zusammen: Einmal Duschen braucht schon 40 bis 60 Liter, dazu mehrmals Toilettenspülung, Händewaschen und anteilig die Waschmaschine – da landest du knapp unter einer vollen Badewanne!",
     "type": "ESTIMATION",
     "unit": "Liter",
-    "minRange": 30,
-    "maxRange": 300,
+    "minRange": 40,
+    "maxRange": 320,
     "correctValue": 123,
-    "tolerancePercent": 20
+    "tolerancePercent": 20,
+    "anchorHint": "Zum Vergleich: Ein normaler Putzeimer fasst 10 Liter, und eine gut gefüllte Badewanne rund 140 bis 150 Liter."
   },
   {
     "id": "ai-sport-101",
     "category": "SPORT_FREIZEIT",
-    "question": "Die fünf olympischen Ringe sind ein weltberühmtes Symbol für Fairness und Zusammenhalt. Was stellen die fünf ineinander verschlungenen Ringe dar?",
-    "explanation": "Die fünf Ringe stehen für die fünf Erdteile Afrika, Amerika, Asien, Australien und Europa – und mindestens eine ihrer Farben (samt weißem Hintergrund) kommt in jeder Nationalflagge der Welt vor.",
+    "question": "Blau, Gelb, Schwarz, Grün und Rot – fünf ineinander verschlungene Ringe gehören zu den berühmtesten Symbolen der ganzen Welt. Was genau stellen diese fünf olympischen Ringe dar?",
+    "explanation": "Die fünf verschlungenen Ringe symbolisieren die fünf bewohnten Kontinente Afrika, Amerika, Asien, Australien/Ozeanien und Europa, die durch friedlichen Sport verbunden sind! Übrigens gehört heute keine einzelne Farbe fest zu einem bestimmten Erdteil.",
     "difficulty": "easy",
     "source": "AI_GENERATED",
     "tags": [
-      "olympia",
-      "sport",
-      "symbole",
-      "weltwissen"
+      "Olympia",
+      "Sport",
+      "Symbole",
+      "Weltwissen"
     ],
+    "phoneJokerHint": "Denk an die olympische Idee von Frieden auf der ganzen Welt: Warum sind die Ringe wohl fest miteinander verschlungen? Sie stehen für die großen Regionen unserer Erde, aus denen alle Athletinnen und Athleten anreisen!",
+    "quickAnswer": "Die fünf bewohnten Kontinente",
+    "quickHint": "Die Ringe greifen wie Kettenglieder ineinander – als Zeichen dafür, dass Sportler aus allen bewohnten Erdteilen zusammenkommen.",
+    "trueFalseStatement": "Laut den offiziellen Regeln des Olympischen Komitees steht jede einzelne Ringfarbe der olympischen Flagge fest für genau einen bestimmten Kontinent.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Die fünf ältesten olympischen Sportarten der Antike.",
-      "Die fünf bewohnten Kontinente der Erde, die durch Sport verbunden sind.",
-      "Die fünf Jahre Pause, die früher zwischen zwei Spielen lagen.",
-      "Die fünf wertvollsten Metalle, aus denen Medaillen bestehen."
+      "Die fünf ältesten olympischen Disziplinen aus dem antiken Griechenland",
+      "Die fünf bewohnten Kontinente der Erde, die durch Sport verbunden sind",
+      "Die fünf Gründungsstaaten, die 1896 die ersten modernen Spiele ausrichteten",
+      "Die fünf sportlichen Grundwerte Fairness, Tempo, Kraft, Ausdauer und Mut"
     ],
     "correctIndex": 1
   },
   {
     "id": "ai-sport-102",
     "category": "SPORT_FREIZEIT",
-    "question": "Schach-Regelwissen: Bei welchem besonderen Spielzug im Schach dürfen ausnahmsweise zwei eigene Figuren – nämlich König und Turm – gleichzeitig in einem einzigen Zug bewegt werden?",
-    "explanation": "Bei der Rochade zieht der König zwei Felder Richtung Turm und der Turm springt direkt über ihn hinweg – so bringt man den König blitzschnell in Sicherheit.",
+    "question": "Ausnahmeregel auf den 64 Feldern! Eigentlich darf man im Schach pro Zug immer nur eine einzige Figur bewegen – doch bei einem ganz speziellen Schutz-Manöver ziehen König und Turm ausnahmsweise gleichzeitig. Wie heißt dieser besondere Schachzug?",
+    "explanation": "Bei der Rochade rückt der König zwei Felder Richtung Turm, und der Turm springt direkt über ihn auf das Nachbarfeld! So wandert der empfindliche König blitzschnell hinter eine schützende Bauernmauer, während der starke Turm ins Spielzentrum kommt.",
     "difficulty": "hard",
     "source": "AI_GENERATED",
     "tags": [
-      "schach",
-      "brettspiele",
-      "regeln",
-      "logik"
+      "Schach",
+      "Brettspiele",
+      "Regeln",
+      "Strategie"
     ],
+    "phoneJokerHint": "Schach-Check aus dem Studio: ‚En passant‘ ist ein spezieller Bauern-Schlagzug, und Gabelung oder Fesselung sind Angriffstaktiken – gesucht ist der elegante Zug, dessen Name noch das alte Wort für den Turm (‚Rook‘ auf Englisch) enthält!",
+    "quickAnswer": "Rochade",
+    "quickHint": "Der Name dieses Zugs leitet sich vom persischen Wort ‚Roch‘ für den Schachturm ab.",
+    "trueFalseStatement": "Bei der Rochade im Schach dürfen König und Turm ausnahmsweise in einem einzigen Spielzug gleichzeitig bewegt werden.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Schachmatt",
-      "Patt",
+      "Rochade",
       "En passant",
-      "Rochade"
+      "Gabelung",
+      "Fesselung"
     ],
-    "correctIndex": 3
+    "correctIndex": 0
   },
   {
     "id": "ai-sport-103",
     "category": "SPORT_FREIZEIT",
-    "question": "Schätzfrage aus der Leichtathletik: Wie viele Kilometer lang ist die offizielle Wettkampfstrecke eines Marathonlaufs ungefähr?",
-    "explanation": "Ein offizieller Marathon ist genau 42,195 Kilometer lang – diese krumme Distanz geht auf die Olympischen Spiele 1908 in London zurück, bei denen die Strecke vom Schloss Windsor bis ins Stadion führte.",
+    "question": "Schätzfrage für echte Ausdauer-Asse: Der Marathon ist die legendäre Königsdisziplin im Langstreckenlauf – bei Olympischen Spielen genauso wie in Berlin oder New York. Wie viele Kilometer lang ist eine offizielle Marathonstrecke ungefähr?",
+    "explanation": "Ein offizieller Marathon misst exakt 42,195 Kilometer (gerundet 42 km)! Die ungewöhnlich krumme Zahl entstand 1908 bei den Olympischen Spielen in London, damit die Strecke genau vor Schloss Windsor starten und direkt vor der königlichen Loge im Stadion enden konnte.",
     "difficulty": "medium",
     "source": "AI_GENERATED",
     "tags": [
-      "leichtathletik",
-      "marathon",
-      "sport",
-      "olympia"
+      "Marathon",
+      "Leichtathletik",
+      "Olympia",
+      "Schätzen"
     ],
+    "phoneJokerHint": "Fast jeder Lauf-Fan kennt diese berühmte Zahl knapp über 40! Ein flotter Läufer rennt diese Strecke in rund zwei Stunden – also im Schnitt etwas über 20 km/h.",
     "type": "ESTIMATION",
     "unit": "km",
-    "minRange": 10,
-    "maxRange": 60,
+    "minRange": 15,
+    "maxRange": 55,
     "correctValue": 42,
-    "tolerancePercent": 12
+    "tolerancePercent": 12,
+    "anchorHint": "Zum Vergleich: Ein Halbmarathon ist gut 21 Kilometer lang, und eine normale Stadionrunde misst 400 Meter (für einen Marathon bräuchte man über 105 Runden!)."
   },
   {
     "id": "sport-001",
     "category": "SPORT_FREIZEIT",
-    "question": "Wie viele Spielerinnen oder Spieler einer Fußballmannschaft stehen regulär gleichzeitig auf dem Spielfeld (inklusive Torwart)?",
-    "explanation": "Eine Fußballmannschaft besteht aus 10 Feldspielerinnen bzw. Feldspielern plus 1 Person im Tor – also insgesamt 11.",
+    "question": "Anpfiff im großen Stadion! Wie viele Spielerinnen oder Spieler einer einzelnen Fußballmannschaft stehen bei einem regulären Spiel auf Großfeld (inklusive Torhüterin bzw. Torhüter) gleichzeitig auf dem Rasen?",
+    "explanation": "Im regulären Fußball treten zwei Mannschaften mit je 11 Personen gegeneinander an: 10 Feldspielerinnen bzw. Feldspieler plus 1 Person im Tor! Genau deshalb nennen Reporter ein Fußballteam auch oft kurz ‚die Elf‘.",
     "difficulty": "easy",
     "source": "BUNDLED_OFFLINE",
     "tags": [
       "Fußball",
-      "Regeln"
+      "Regeln",
+      "Mannschaftssport",
+      "Sport"
     ],
+    "phoneJokerHint": "Achtung, nicht den Torwart doppelt draufrechnen! Denk einfach an den berühmten Fußball-Spruch ‚… Freunde müsst ihr sein‘ oder an das Wort ‚Start-…‘ – da steckt die Zahl direkt drin!",
+    "quickAnswer": "11 Spieler",
+    "quickHint": "Reporter sprechen beim Fußball oft von ‚der Start-...‘ oder dem berühmten Spruch ‚... Freunde müsst ihr sein‘!",
+    "trueFalseStatement": "Bei einem regulären Fußballspiel stehen pro Mannschaft genau 11 Feldspieler plus ein zusätzlicher Torwart – also insgesamt 12 Personen – auf dem Platz.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "9",
-      "10",
-      "11",
-      "12"
+      "9 Spieler",
+      "10 Spieler",
+      "11 Spieler",
+      "12 Spieler"
     ],
     "correctIndex": 2
   },
   {
     "id": "sport-002",
     "category": "SPORT_FREIZEIT",
-    "question": "Wofür stehen die fünf ineinander verschlungenen Ringe auf der olympischen Flagge?",
-    "explanation": "Die fünf Ringe symbolisieren die Verbundenheit der fünf Kontinente (Europa, Asien, Afrika, Amerika und Australien/Ozeanien) durch fairen Sport.",
+    "question": "Vor jeder Eröffnungsfeier der Olympischen Spiele wird feierlich die weiße olympische Flagge mit den fünf farbigen, ineinander verschlungenen Ringen gehisst. Wofür stehen diese fünf Ringe?",
+    "explanation": "Die fünf Ringe stehen für die Verbundenheit der fünf bewohnten Kontinente – Europa, Asien, Afrika, Amerika und Australien/Ozeanien – im fairen sportlichen Wettkampf! Die fünf Farben plus das Weiß der Flagge wurden 1913 übrigens so gewählt, dass in jeder Nationalflagge der Erde mindestens eine davon vorkam.",
     "difficulty": "easy",
     "source": "BUNDLED_OFFLINE",
     "tags": [
       "Olympia",
+      "Flagge",
+      "Symbole",
       "Sport"
     ],
+    "phoneJokerHint": "Denk an den Abstand zwischen zwei Spielen: Das sind vier Jahre, nicht fünf! Die fünf ineinander verschlungenen Ringe zeigen, dass die gesamte bewohnte Welt im Sport zusammenhält!",
+    "quickAnswer": "Die fünf bewohnten Kontinente",
+    "quickHint": "Auf der ganzen Welt kommen Sportlerinnen und Sportler aus fünf großen, bewohnten Erdteilen zusammen.",
+    "trueFalseStatement": "Die Farben der fünf olympischen Ringe wurden zusammen mit dem weißen Hintergrund ursprünglich so ausgewählt, dass mindestens eine dieser Farben in jeder Nationalflagge der Welt vorkam.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Für die fünf bewohnten Kontinente der Welt",
-      "Für die fünf ältesten Sportarten der Antike",
-      "Für fünf Jahre Pause zwischen den Spielen",
-      "Für die fünf höchsten Berge Griechenlands"
+      "Für die fünf olympischen Kernsportarten der modernen Neuzeit",
+      "Für die fünf bewohnten Kontinente unserer Erde",
+      "Für die fünf Jahre Vorbereitungszeit zwischen zwei Spielen",
+      "Für die fünf wichtigsten Tempel im antiken Olympia"
     ],
-    "correctIndex": 0
+    "correctIndex": 1
   },
   {
     "id": "sport-003",
     "category": "SPORT_FREIZEIT",
-    "question": "Schätzfrage: In welcher Höhe hängt der offizielle Basketballkorb-Ring über dem Hallenboden?",
-    "explanation": "Weltweit hängt ein offizieller Basketballring genau 305 Zentimeter (10 Fuß) über dem Boden – schon seit den Anfängen des Spiels 1891!",
+    "question": "Schätzfrage unterm Brett: Wenn Basketball-Profis zum spektakulären Dunking abheben, müssen sie ziemlich hoch hinaus. In welcher Höhe (in Zentimetern) hängt der obere Rand eines offiziellen Basketballkorbs über dem Hallenboden?",
+    "explanation": "Ob in der NBA, bei Olympia oder in der deutschen Bundesliga – ein offizieller Basketballring hängt weltweit exakt 305 Zentimeter (genau 10 englische Fuß) über dem Boden! Diese Höhe gilt unverändert seit den allerersten Basketball-Regeln im Jahr 1891.",
     "difficulty": "medium",
     "source": "BUNDLED_OFFLINE",
     "tags": [
       "Basketball",
+      "Regeln",
+      "Sport",
       "Schätzen"
     ],
+    "phoneJokerHint": "Stell dir die Decke in einem normalen Zimmer (rund 250 cm) oder ein 244 cm hohes Fußballtor vor: Der Basketballkorb hängt noch deutlich höher – ziemlich genau bei einer runden Drei-Meter-Marke plus ein winziges Stück!",
     "type": "ESTIMATION",
     "unit": "cm",
     "minRange": 150,
-    "maxRange": 450,
+    "maxRange": 380,
     "correctValue": 305,
-    "tolerancePercent": 15
+    "tolerancePercent": 15,
+    "anchorHint": "Zum Vergleich: Ein richtig großer Basketball-Profi ist oft über 200 Zentimeter (2 Meter) groß – und muss trotzdem noch kräftig hochspringen, um an den Ring zu kommen."
   },
   {
     "id": "sport-004",
