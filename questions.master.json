@@ -1,5 +1,49 @@
 [
   {
+    "id": "ai-technik-alltag-108",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Warum sind die Streifen auf den Strichcodes (Barcodes) im Supermarkt nicht alle gleich breit, sondern bestehen aus unterschiedlich dicken und dünnen Linien?",
+    "explanation": "Der Scanner misst mit einem Lichtstrahl, wie viel Licht von den weißen Lücken zurückgeworfen und von den schwarzen Balken geschluckt wird. Die genauen Breiten ergeben einen Zahlencode, über den die Kasse das Produkt in ihrer Datenbank findet.",
+    "difficulty": "hard",
+    "source": "AI_GENERATED",
+    "tags": [
+      "Technik",
+      "Alltag",
+      "Informatik",
+      "Scanner"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Die Breite der Linien zeigt dem Kassierer direkt den Preis in Euro an.",
+      "Die breiten Streifen verhindern, dass der Laser beim Scannen das Etikett erhitzt.",
+      "Die unterschiedlichen Breiten von schwarzen und weißen Streifen codieren Ziffern für den Scanner.",
+      "Die Streifenmuster sind rein zufällig und dienen nur als Diebstahlschutz."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "ai-technik-schall-104",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Alltags-Experiment: Du lässt auf deinem Smartphone Musik laufen und legst es mit dem Lautsprecher nach unten in eine leere, trockene Keramikschüssel. Was passiert mit dem Klang?",
+    "explanation": "Die harte, gebogene Wand der Schüssel wirft die Schallwellen gebündelt in eine Richtung zurück, statt sie im Raum verpuffen zu lassen. So wirkt die Schüssel wie ein kleiner Trichter und verstärkt den Klang ganz ohne Strom.",
+    "difficulty": "easy",
+    "source": "AI_GENERATED",
+    "tags": [
+      "Schall",
+      "Smartphone",
+      "Alltag",
+      "Experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Die Musik wird sofort viel dumpfer und fast unhörbar.",
+      "Die Musik klingt deutlich lauter und voller.",
+      "Die Musik spielt durch das Echo spürbar langsamer ab.",
+      "Nur noch die tiefen Bässe sind zu hören, die Stimmen verschwinden."
+    ],
+    "correctIndex": 1
+  },
+  {
     "id": "tech-001",
     "category": "ALLTAG_TECHNIK",
     "question": "Wofür steht das 'QR' im Namen des bekannten QR-Codes?",
@@ -596,6 +640,48 @@
     "tolerancePercent": 15
   },
   {
+    "id": "ai-geschichte-alltag-109",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Woher stammt eigentlich die Redewendung „etwas auf dem Kerbholz haben“, wenn jemand heimlich etwas angestellt hat?",
+    "explanation": "Im Mittelalter konnten viele Menschen nicht schreiben, deshalb schnitzte man Schulden in ein der Länge nach gespaltenes Holzstück. Gläubiger und Schuldner behielten je eine Hälfte – so konnte niemand heimlich Kerben hinzufügen oder wegschnitzen.",
+    "difficulty": "medium",
+    "source": "AI_GENERATED",
+    "tags": [
+      "Geschichte",
+      "Sprache",
+      "Mittelalter",
+      "Alltag"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Aus der Seefahrt, wo Seeleute jeden überstandenen Sturm in den Schiffsmast schnitzten.",
+      "Aus alten Schulklassen, in denen Fehler in die hölzerne Schulbank geritzt wurden.",
+      "Aus der Römerzeit, als Soldaten ihre Dienstjahre auf einem Holzbrett zählten.",
+      "Aus dem Mittelalter, als Schulden mit Kerben in ein geteiltes Holzstäbchen geritzt wurden."
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "ai-geschichte-pyramide-110",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Schätzfrage aus der Weltgeschichte: Wie hoch war die berühmte Cheops-Pyramide im Alten Ägypten ursprünglich, als sie vor über 4500 Jahren fertiggestellt wurde?",
+    "explanation": "Ursprünglich ragte die Cheops-Pyramide rund 147 Meter in den Himmel und war damit fast 4000 Jahre lang das höchste Bauwerk der Erde. Heute ist sie durch Verwitterung und die fehlende Spitze etwa 139 Meter hoch.",
+    "difficulty": "hard",
+    "source": "AI_GENERATED",
+    "tags": [
+      "Geschichte",
+      "Ägypten",
+      "Bauwerke",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "m",
+    "minRange": 50,
+    "maxRange": 220,
+    "correctValue": 147,
+    "tolerancePercent": 15
+  },
+  {
     "id": "gesch-001",
     "category": "GESCHICHTE_GESELLSCHAFT",
     "question": "Welche Erfindung von Johannes Gutenberg im 15. Jahrhundert veränderte die Verbreitung von Wissen weltweit?",
@@ -1183,6 +1269,70 @@
     "maxRange": 300,
     "correctValue": 147,
     "tolerancePercent": 15
+  },
+  {
+    "id": "ai-kultur-film-105",
+    "category": "KULTUR_MEDIEN",
+    "question": "Warum nutzen Filmstudios für Spezialeffekte heute meistens ausgerechnet eine knallgrüne Wand – den sogenannten Greenscreen – statt einer roten oder gelben Wand?",
+    "explanation": "In menschlicher Haut und Haaren kommen kaum knallgrüne Farbtöne vor, sodass der Computer den Hintergrund sauber von den Schauspielern trennen kann. Außerdem reagieren die Sensoren moderner Digitalkameras besonders empfindlich auf grünes Licht.",
+    "difficulty": "medium",
+    "source": "AI_GENERATED",
+    "tags": [
+      "Film",
+      "Medien",
+      "Spezialeffekte",
+      "Kameratechnik"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Weil menschliche Haut kaum reine Grüntöne enthält und Digitalkameras Grün besonders scharf erfassen.",
+      "Weil grünes Licht im Filmstudio keine Schatten auf den Boden wirft.",
+      "Weil Schauspieler vor grünen Wänden ihren Text nachweislich schneller auswendig lernen.",
+      "Weil Computerprogramme aus technischen Gründen nur grüne Pixel entfernen können."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "ai-kultur-klavier-107",
+    "category": "KULTUR_MEDIEN",
+    "question": "Schätzfrage aus der Musikwelt: Wie viele Tasten (weiße und schwarze zusammen) hat ein klassisches, vollwertiges Klavier oder ein Konzertflügel?",
+    "explanation": "Ein Standardklavier hat genau 88 Tasten: 52 weiße und 36 schwarze. Dieser riesige Tonumfang reicht über mehr als sieben Oktaven und deckt fast alle Töne ab, die im Orchester vorkommen.",
+    "difficulty": "medium",
+    "source": "AI_GENERATED",
+    "tags": [
+      "Musik",
+      "Klavier",
+      "Schätzen",
+      "Instrumente"
+    ],
+    "type": "ESTIMATION",
+    "unit": "Tasten",
+    "minRange": 40,
+    "maxRange": 110,
+    "correctValue": 88,
+    "tolerancePercent": 12
+  },
+  {
+    "id": "ai-kultur-musik-106",
+    "category": "KULTUR_MEDIEN",
+    "question": "Wenn ein großes Orchester vor einem Konzert alle Instrumente aufeinander einstimmt, gibt meistens ein ganz bestimmtes Holzblasinstrument den Ton an. Welches ist es?",
+    "explanation": "Die Oboe hat einen sehr klaren, durchdringenden Klang und lässt sich selbst kaum umstimmen. Deshalb spielt sie das berühmte Kammerton-A, nach dem sich alle anderen Musikerinnen und Musiker im Orchester richten.",
+    "difficulty": "easy",
+    "source": "AI_GENERATED",
+    "tags": [
+      "Musik",
+      "Orchester",
+      "Instrumente",
+      "Kultur"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Die Querflöte",
+      "Die Oboe",
+      "Das Fagott",
+      "Die Blockflöte"
+    ],
+    "correctIndex": 1
   },
   {
     "id": "kultur-001",
@@ -1776,6 +1926,138 @@
     "maxRange": 1990,
     "correctValue": 1937,
     "tolerancePercent": 1
+  },
+  {
+    "id": "ai-natur-101",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Licht-Experiment: Du malst einen Pfeil auf ein Blatt Papier, stellst ein leeres Trinkglas davor und füllst es langsam mit Wasser. Was passiert mit dem Pfeil, wenn du durch das volle Glas hindurchschaust?",
+    "explanation": "Das runde Glas mit Wasser wirkt wie eine Sammellinse und bricht die Lichtstrahlen so stark, dass sie sich überkreuzen – deshalb erscheint das Bild dahinter seitenverkehrt.",
+    "difficulty": "easy",
+    "source": "AI_GENERATED",
+    "tags": [
+      "licht",
+      "optik",
+      "experiment",
+      "brechung"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Der Pfeil scheint plötzlich in die entgegengesetzte Richtung zu zeigen.",
+      "Der Pfeil verschwindet komplett hinter der Wasseroberfläche.",
+      "Der Pfeil färbt sich durch das Wasser deutlich bläulich.",
+      "Der Pfeil wandert optisch nach oben bis zum Glasrand."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "ai-natur-102",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Schall-Experiment: Du bindest einen Metalllöffel in die Mitte einer Schnur, wickelst beide Enden um deine Zeigefinger, hältst dir damit leicht die Ohren zu und lässt den Löffel sanft gegen eine Tischkante schwingen. Was hörst du?",
+    "explanation": "Feste Stoffe wie Metall und die gespannte Schnur leiten Schallwellen viel besser und mit weniger Verlust direkt an dein Ohr als die Luft – darum klingt der kleine Löffel plötzlich riesig.",
+    "difficulty": "medium",
+    "source": "AI_GENERATED",
+    "tags": [
+      "schall",
+      "akustik",
+      "experiment",
+      "alltag"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Fast gar nichts, weil die Schnur die Schwingungen verschluckt.",
+      "Ein kurzes, hohes Zischen wie bei einer geöffneten Sprudelflasche.",
+      "Einen überraschend tiefen, vollen Klang wie von einer großen Kirchenglocke.",
+      "Nur das normale leise Klirren, genau wie ohne Schnur."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "ai-natur-103",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Spiegel-Experiment: Du hältst einen blitzblanken Suppenlöffel mit der nach innen gewölbten Seite etwa eine Armlänge vor dein Gesicht und schaust hinein. Wie siehst du dein eigenes Spiegelbild?",
+    "explanation": "Die Innenseite des Löffels wirkt wie ein Hohlspiegel: Ab einer bestimmten Entfernung überkreuzen sich die reflektierten Lichtstrahlen im Brennpunkt, sodass dein Spiegelbild kopfüber erscheint.",
+    "difficulty": "hard",
+    "source": "AI_GENERATED",
+    "tags": [
+      "spiegel",
+      "optik",
+      "licht",
+      "experiment"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Genau richtig herum, aber extrem in die Breite gezogen.",
+      "Auf dem Kopf stehend, also um 180 Grad gedreht.",
+      "Doppelt nebeneinander, weil der Löffel zwei Ränder hat.",
+      "Völlig unscharf, weil Metall Licht nicht geradlinig zurückwirft."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "ai-natur-licht-101",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Licht-Experiment: Du legst eine 1-Euro-Münze in eine leere, undurchsichtige Tasse und gehst so weit zurück, bis die Münze gerade hinter dem Tassenrand verschwindet. Dann gießt jemand vorsichtig Wasser in die Tasse, während du stehen bleibst. Was passiert?",
+    "explanation": "Das Wasser bricht die Lichtstrahlen, die von der Münze kommen, genau an der Wasseroberfläche in Richtung deiner Augen. Dadurch scheint die Münze höher zu liegen und wird über den Tassenrand hinweg wieder sichtbar.",
+    "difficulty": "easy",
+    "source": "AI_GENERATED",
+    "tags": [
+      "Licht",
+      "Experiment",
+      "Optik",
+      "Alltag"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Die Münze taucht wie von Zauberhand wieder in deinem Blickfeld auf.",
+      "Die Münze bleibt unsichtbar, weil Wasser das Licht nach unten ablenkt.",
+      "Die Münze schwimmt durch den Wasserdruck plötzlich an die Oberfläche.",
+      "Die Münze erscheint als dunkler Schatten an der Außenwand der Tasse."
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "ai-natur-schall-102",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Schall-Experiment: Du drückst ein Ende eines Trinkhalms flach, schneidest es spitz zu und pustest kräftig hinein, sodass ein lustiger Trötton entsteht. Während du weiterpustest, schneidet jemand mit einer Schere Stück für Stück vom anderen Ende ab. Wie verändert sich der Ton?",
+    "explanation": "Je kürzer die Luftsäule im Trinkhalm wird, desto schneller kann die Luft darin hin und her schwingen. Schnellere Schwingungen bedeuten für unsere Ohren immer einen höheren Ton – genau wie bei einer Blockflöte.",
+    "difficulty": "medium",
+    "source": "AI_GENERATED",
+    "tags": [
+      "Schall",
+      "Experiment",
+      "Musik",
+      "Physik"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Der Ton wird mit jedem abgeschnittenen Stück tiefer und dumpfer.",
+      "Der Ton bleibt genau gleich hoch, wird aber spürbar leiser.",
+      "Der Ton wird mit jedem abgeschnittenen Stück deutlich höher.",
+      "Der Ton verstummt sofort, sobald ein Stück abgeschnitten wird."
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "ai-natur-spiegel-103",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Spiegel-Experiment: Du stellst dich genau 1 Meter vor einen großen, ganz flachen Wandspiegel und trittst dann noch einen halben Meter weiter zurück. Wie groß ist danach der scheinbare Abstand zwischen dir und deinem Spiegelbild?",
+    "explanation": "Ein flacher Spiegel lässt dein Spiegelbild immer genau so weit hinter der Spiegelfläche erscheinen, wie du davor stehst. Bei 1,5 Metern Abstand vor dem Spiegel ergibt sich also ein scheinbarer Gesamtabstand von 3 Metern.",
+    "difficulty": "hard",
+    "source": "AI_GENERATED",
+    "tags": [
+      "Spiegel",
+      "Experiment",
+      "Licht",
+      "Optik"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "1,5 Meter",
+      "2 Meter",
+      "2,5 Meter",
+      "3 Meter"
+    ],
+    "correctIndex": 3
   },
   {
     "id": "exp-001",
@@ -2966,6 +3248,70 @@
     "tolerancePercent": 20
   },
   {
+    "id": "ai-sport-101",
+    "category": "SPORT_FREIZEIT",
+    "question": "Die fünf olympischen Ringe sind ein weltberühmtes Symbol für Fairness und Zusammenhalt. Was stellen die fünf ineinander verschlungenen Ringe dar?",
+    "explanation": "Die fünf Ringe stehen für die fünf Erdteile Afrika, Amerika, Asien, Australien und Europa – und mindestens eine ihrer Farben (samt weißem Hintergrund) kommt in jeder Nationalflagge der Welt vor.",
+    "difficulty": "easy",
+    "source": "AI_GENERATED",
+    "tags": [
+      "olympia",
+      "sport",
+      "symbole",
+      "weltwissen"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Die fünf ältesten olympischen Sportarten der Antike.",
+      "Die fünf bewohnten Kontinente der Erde, die durch Sport verbunden sind.",
+      "Die fünf Jahre Pause, die früher zwischen zwei Spielen lagen.",
+      "Die fünf wertvollsten Metalle, aus denen Medaillen bestehen."
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "ai-sport-102",
+    "category": "SPORT_FREIZEIT",
+    "question": "Schach-Regelwissen: Bei welchem besonderen Spielzug im Schach dürfen ausnahmsweise zwei eigene Figuren – nämlich König und Turm – gleichzeitig in einem einzigen Zug bewegt werden?",
+    "explanation": "Bei der Rochade zieht der König zwei Felder Richtung Turm und der Turm springt direkt über ihn hinweg – so bringt man den König blitzschnell in Sicherheit.",
+    "difficulty": "hard",
+    "source": "AI_GENERATED",
+    "tags": [
+      "schach",
+      "brettspiele",
+      "regeln",
+      "logik"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Schachmatt",
+      "Patt",
+      "En passant",
+      "Rochade"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "ai-sport-103",
+    "category": "SPORT_FREIZEIT",
+    "question": "Schätzfrage aus der Leichtathletik: Wie viele Kilometer lang ist die offizielle Wettkampfstrecke eines Marathonlaufs ungefähr?",
+    "explanation": "Ein offizieller Marathon ist genau 42,195 Kilometer lang – diese krumme Distanz geht auf die Olympischen Spiele 1908 in London zurück, bei denen die Strecke vom Schloss Windsor bis ins Stadion führte.",
+    "difficulty": "medium",
+    "source": "AI_GENERATED",
+    "tags": [
+      "leichtathletik",
+      "marathon",
+      "sport",
+      "olympia"
+    ],
+    "type": "ESTIMATION",
+    "unit": "km",
+    "minRange": 10,
+    "maxRange": 60,
+    "correctValue": 42,
+    "tolerancePercent": 12
+  },
+  {
     "id": "sport-001",
     "category": "SPORT_FREIZEIT",
     "question": "Wie viele Spielerinnen oder Spieler einer Fußballmannschaft stehen regulär gleichzeitig auf dem Spielfeld (inklusive Torwart)?",
@@ -3531,6 +3877,90 @@
     "maxRange": 400,
     "correctValue": 244,
     "tolerancePercent": 12
+  },
+  {
+    "id": "ai-wissen-101",
+    "category": "WISSEN_QUIZ",
+    "question": "Schätzfrage zu Tierrekorden: Wie viele Kilometer pro Stunde erreicht ein Wanderfalke – das schnellste Tier der Erde – im steilen Sturzflug ungefähr?",
+    "explanation": "Mit rund 320 km/h im Sturzflug übertrifft der Wanderfalke sogar einen ICE auf voller Fahrt und lässt selbst den Geparden an Land weit hinter sich.",
+    "difficulty": "medium",
+    "source": "AI_GENERATED",
+    "tags": [
+      "tierrekorde",
+      "voegel",
+      "geschwindigkeit",
+      "natur"
+    ],
+    "type": "ESTIMATION",
+    "unit": "km/h",
+    "minRange": 100,
+    "maxRange": 450,
+    "correctValue": 320,
+    "tolerancePercent": 15
+  },
+  {
+    "id": "ai-wissen-102",
+    "category": "WISSEN_QUIZ",
+    "question": "Schätzfrage zu Überlebenskünstlern: Winzige Bärtierchen können extremste Bedingungen überstehen. Bis zu wie viel Grad Celsius Hitze halten sie in ihrem ausgetrockneten Ruhezustand kurzzeitig aus?",
+    "explanation": "In ihrem speziellen Ruhezustand (Kryptobiose) überleben Bärtierchen kurzzeitig bis zu 150 °C Hitze – und sogar eisige Kälte bis fast zum absoluten Nullpunkt im Weltall.",
+    "difficulty": "hard",
+    "source": "AI_GENERATED",
+    "tags": [
+      "ueberlebenskuenstler",
+      "tierrekorde",
+      "biologie",
+      "extrem"
+    ],
+    "type": "ESTIMATION",
+    "unit": "°C",
+    "minRange": 40,
+    "maxRange": 220,
+    "correctValue": 150,
+    "tolerancePercent": 15
+  },
+  {
+    "id": "ai-wissen-103",
+    "category": "WISSEN_QUIZ",
+    "question": "Meister der Tarnung im Meer: Welches Meerestier kann innerhalb weniger Sekunden nicht nur seine Farbe, sondern sogar die raue Struktur seiner Haut an Korallen oder Steine anpassen?",
+    "explanation": "Oktopusse besitzen Millionen winziger Farbzellen und feine Hautmuskeln, mit denen sie blitzschnell Farben, Muster und sogar kleine Zacken ihrer Umgebung nachahmen können.",
+    "difficulty": "easy",
+    "source": "AI_GENERATED",
+    "tags": [
+      "tarnung",
+      "meerestiere",
+      "tiere",
+      "biologie"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Seepferdchen",
+      "Mantarochen",
+      "Clownfisch",
+      "Oktopus"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "ai-wissen-104",
+    "category": "WISSEN_QUIZ",
+    "question": "Tierwissen auf dem Prüfstand: Wozu wechseln Chamäleons in der Natur eigentlich am häufigsten ihre Hautfarbe?",
+    "explanation": "Anders als oft gedacht dient der Farbwechsel bei Chamäleons gar nicht nur der Tarnung, sondern vor allem der Verständigung mit Artgenossen und dem Aufwärmen in der Sonne.",
+    "difficulty": "medium",
+    "source": "AI_GENERATED",
+    "tags": [
+      "tarnung",
+      "tiere",
+      "natur",
+      "alltagswissen"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Vor allem zur Kommunikation, um Stimmungen zu zeigen und Wärme zu regulieren.",
+      "Ausschließlich, um sich exakt an bunte Blüten oder Blätter anzupassen.",
+      "Um reife Früchte anhand der passenden Farbe besser zu erkennen.",
+      "Nur nachts im Schlaf, damit sie von Eulen übersehen werden."
+    ],
+    "correctIndex": 0
   },
   {
     "id": "quiz-001",
