@@ -5174,510 +5174,657 @@
   {
     "id": "ai-wissen-101",
     "category": "WISSEN_QUIZ",
-    "question": "Schätzfrage zu Tierrekorden: Wie viele Kilometer pro Stunde erreicht ein Wanderfalke – das schnellste Tier der Erde – im steilen Sturzflug ungefähr?",
-    "explanation": "Mit rund 320 km/h im Sturzflug übertrifft der Wanderfalke sogar einen ICE auf voller Fahrt und lässt selbst den Geparden an Land weit hinter sich.",
+    "question": "Schätzfrage aus der Vogelwelt: Wenn der Wanderfalke hoch am Himmel eine Beute erspäht, legt er die Flügel eng an und stürzt wie ein Pfeil hinab – damit ist er das schnellste Tier der Erde! Wie viele Kilometer pro Stunde erreicht er im steilen Sturzflug ungefähr?",
+    "explanation": "Im steilen Jagdsturzflug rast ein Wanderfalke mit rund 320 km/h (in extremen Messungen sogar noch schneller) durch die Luft! Damit zieht der kleine Greifvogel locker an einem ICE auf voller Fahrt vorbei und hängt selbst den Geparden an Land um fast das Dreifache ab.",
     "difficulty": "medium",
     "source": "AI_GENERATED",
     "tags": [
-      "tierrekorde",
-      "voegel",
-      "geschwindigkeit",
-      "natur"
+      "Tierrekorde",
+      "Vögel",
+      "Geschwindigkeit",
+      "Schätzen"
     ],
+    "phoneJokerHint": "Stell dir ein Wettrennen zwischen dem Wanderfalken und einem deutschen ICE auf der Schnellfahrstrecke vor: Im Sturzflug überholt der Vogel sogar den 300 km/h schnellen Zug noch ganz knapp!",
     "type": "ESTIMATION",
     "unit": "km/h",
     "minRange": 100,
-    "maxRange": 450,
+    "maxRange": 420,
     "correctValue": 320,
-    "tolerancePercent": 15
+    "tolerancePercent": 15,
+    "anchorHint": "Zum Vergleich: Ein Gepard schafft im Sprint rund 110 km/h, und ein ICE 3 fährt in Deutschland regulär bis zu 300 km/h."
   },
   {
     "id": "ai-wissen-102",
     "category": "WISSEN_QUIZ",
-    "question": "Schätzfrage zu Überlebenskünstlern: Winzige Bärtierchen können extremste Bedingungen überstehen. Bis zu wie viel Grad Celsius Hitze halten sie in ihrem ausgetrockneten Ruhezustand kurzzeitig aus?",
-    "explanation": "In ihrem speziellen Ruhezustand (Kryptobiose) überleben Bärtierchen kurzzeitig bis zu 150 °C Hitze – und sogar eisige Kälte bis fast zum absoluten Nullpunkt im Weltall.",
+    "question": "Schätzfrage zu den härtesten Überlebenskünstlern der Natur: Winzige Bärtierchen sind kleiner als ein Millimeter, überleben aber sogar das eisige Vakuum im Weltall! Bis zu wie viel Grad Celsius Hitze halten sie in ihrem ausgetrockneten Ruhezustand kurzzeitig aus?",
+    "explanation": "Im sogenannten Tönnchenstadium (Kryptobiose) fahren Bärtierchen ihren gesamten Stoffwechsel fast auf Null herunter und überstehen kurzzeitig sagenhafte 150 °C Hitze – kochendes Wasser macht ihnen also gar nichts aus! Umgekehrt überleben sie sogar eisige Kälte bis knapp an den absoluten Nullpunkt von minus 273 °C.",
     "difficulty": "hard",
     "source": "AI_GENERATED",
     "tags": [
-      "ueberlebenskuenstler",
-      "tierrekorde",
-      "biologie",
-      "extrem"
+      "Bärtierchen",
+      "Tierrekorde",
+      "Biologie",
+      "Schätzen"
     ],
+    "phoneJokerHint": "Krasse kleine Superhelden! Kochendes Wasser bei 100 Grad reicht bei weitem nicht aus, um sie auszuknocken – sie halten kurzzeitig sogar ziemlich genau die Mitte zwischen kochendem Wasser und einem 200 Grad heißen Backofen aus!",
     "type": "ESTIMATION",
     "unit": "°C",
-    "minRange": 40,
-    "maxRange": 220,
+    "minRange": 50,
+    "maxRange": 320,
     "correctValue": 150,
-    "tolerancePercent": 15
+    "tolerancePercent": 15,
+    "anchorHint": "Zum Vergleich: Wasser kocht bei 100 °C, und ein vorgeheizter Backofen für Tiefkühlpizza liegt meistens bei 200 bis 220 °C."
   },
   {
     "id": "ai-wissen-103",
     "category": "WISSEN_QUIZ",
-    "question": "Meister der Tarnung im Meer: Welches Meerestier kann innerhalb weniger Sekunden nicht nur seine Farbe, sondern sogar die raue Struktur seiner Haut an Korallen oder Steine anpassen?",
-    "explanation": "Oktopusse besitzen Millionen winziger Farbzellen und feine Hautmuskeln, mit denen sie blitzschnell Farben, Muster und sogar kleine Zacken ihrer Umgebung nachahmen können.",
+    "question": "Ein echter Verwandlungskünstler am Meeresboden: Welches Meerestier kann innerhalb eines einzigen Wimpernschlags nicht nur seine komplette Hautfarbe und Muster wechseln, sondern seine Haut sogar zackig wie eine Koralle oder rau wie einen Stein verformen?",
+    "explanation": "Oktopusse (Kraken) besitzen Millionen winziger Farbzellen sowie spezielle Hautmuskeln namens Papillen, mit denen sie ihre glatte Haut blitzschnell in zackige Felsen oder Algen verwandeln! Obendrein haben sie gleich drei Herzen und extrem schlaue Gehirne.",
     "difficulty": "easy",
     "source": "AI_GENERATED",
     "tags": [
-      "tarnung",
-      "meerestiere",
-      "tiere",
-      "biologie"
+      "Tarnung",
+      "Meerestiere",
+      "Biologie",
+      "Tiere"
     ],
+    "phoneJokerHint": "Denk an einen super intelligenten Bewohner der Tiefsee und Korallenriffe, der sich durch winzige Felsspalten quetschen kann – sein Name verrät im Griechischen übrigens direkt seine acht Arme!",
+    "quickAnswer": "Der Oktopus",
+    "quickHint": "Dieser schlaue Kopffüßer hat acht bewegliche Arme voller Saugnäpfe und kann bei Gefahr eine dunkle Tintenwolke ausstoßen.",
+    "trueFalseStatement": "Ein Oktopus kann innerhalb von Sekunden nicht nur seine Farbe und Musterung wechseln, sondern mithilfe winziger Hautmuskeln sogar die raue Struktur von Steinen oder Korallen nachahmen.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Seepferdchen",
-      "Mantarochen",
-      "Clownfisch",
-      "Oktopus"
+      "Der Mantarochen",
+      "Das Seepferdchen",
+      "Der Oktopus",
+      "Der Clownfisch"
     ],
-    "correctIndex": 3
+    "correctIndex": 2
   },
   {
     "id": "ai-wissen-104",
     "category": "WISSEN_QUIZ",
-    "question": "Tierwissen auf dem Prüfstand: Wozu wechseln Chamäleons in der Natur eigentlich am häufigsten ihre Hautfarbe?",
-    "explanation": "Anders als oft gedacht dient der Farbwechsel bei Chamäleons gar nicht nur der Tarnung, sondern vor allem der Verständigung mit Artgenossen und dem Aufwärmen in der Sonne.",
+    "question": "Fast jeder glaubt, Chamäleons würden ihre Hautfarbe vor allem wechseln, um unsichtbar auf bunten Blättern oder Mustern zu verschwinden. Wozu nutzen Chamäleons ihren spektakulären Farbwechsel in Wahrheit am häufigsten?",
+    "explanation": "Chamäleons sind im Grünen ohnehin schon super getarnt – ihren blitzschnellen Farbwechsel nutzen sie vor allem wie eine lebendige Leuchtreklame für Stimmungen (Wut, Stress, Paarungsbereitschaft) und zum Temperaturregeln! Ist ihnen kalt, färben sie sich dunkel, um mehr Sonnenwärme aufzunehmen.",
     "difficulty": "medium",
     "source": "AI_GENERATED",
     "tags": [
-      "tarnung",
-      "tiere",
-      "natur",
-      "alltagswissen"
+      "Chamäleon",
+      "Tarnung",
+      "Biologie",
+      "Tiere"
     ],
+    "phoneJokerHint": "Kleiner Realitäts-Check aus dem Studio: Im Zeichentrickfilm wird ein Chamäleon auf einer karierten Tischdecke sofort kariert – in echt klappt das gar nicht! Stattdessen zeigt es damit Rivalen, wie sauer es ist, oder tankt mit dunkler Haut Sonnenwärme!",
+    "quickAnswer": "Kommunikation und Wärmeregulierung",
+    "quickHint": "Bei diesem Reptil verrät die Farbe den Artgenossen sofort die aktuelle Laune – und hilft morgens beim Aufwärmen in der Sonne!",
+    "trueFalseStatement": "Chamäleons wechseln ihre Hautfarbe in der Natur fast ausschließlich zur Tarnung vor Fressfeinden und können damit sogar künstliche Karomuster exakt nachbilden.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Vor allem zur Kommunikation, um Stimmungen zu zeigen und Wärme zu regulieren.",
-      "Ausschließlich, um sich exakt an bunte Blüten oder Blätter anzupassen.",
-      "Um reife Früchte anhand der passenden Farbe besser zu erkennen.",
-      "Nur nachts im Schlaf, damit sie von Eulen übersehen werden."
+      "Zur Kommunikation mit Artgenossen und um ihre Körpertemperatur zu regulieren",
+      "Ausschließlich, um sich millimetergenau an bunte Blüten oder Karomuster anzupassen",
+      "Um Beuteinsekten mit grellen Leuchtsignalen anzulocken und kurz zu blenden",
+      "Um im dichten Regenwald bei schlechtem Licht die Umgebung besser ausleuchten zu können"
     ],
     "correctIndex": 0
   },
   {
     "id": "quiz-001",
     "category": "WISSEN_QUIZ",
-    "question": "Welcher Planet in unserem Sonnensystem hat die meisten bekannten Monde?",
-    "explanation": "Saturn führt mit weit über 100 bestätigten Monden – darunter der riesige Mond Titan, der sogar größer als der Planet Merkur ist.",
+    "question": "Unsere Erde begnügt sich mit einem einzigen Mond – andere Planeten hingegen sind von einem riesigen Schwarm aus Trabanten umgeben! Welcher Planet in unserem Sonnensystem besitzt die meisten bekannten Monde?",
+    "explanation": "Der Ringplanet Saturn liegt klar an der Spitze mit weit über 140 bestätigten Monden – deutlich vor dem größeren Gasriesen Jupiter! Sein größter Mond Titan ist sogar größer als der ganze Planet Merkur und besitzt eine eigene dichte Atmosphäre.",
     "difficulty": "medium",
     "source": "BUNDLED_OFFLINE",
     "tags": [
-      "Weltraum",
-      "Planeten"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "Mars",
-      "Venus",
+      "Planeten",
       "Saturn",
-      "Merkur"
+      "Weltraum",
+      "Astronomie"
     ],
-    "correctIndex": 2
-  },
-  {
-    "id": "quiz-002",
-    "category": "WISSEN_QUIZ",
-    "question": "Wie heißt die Hauptstadt von Australien?",
-    "explanation": "Viele tippen auf Sydney oder Melbourne – weil sich beide Städte nicht einigen konnten, wurde Canberra gezielt dazwischen als Hauptstadt gebaut.",
-    "difficulty": "medium",
-    "source": "BUNDLED_OFFLINE",
-    "tags": [
-      "Erdkunde",
-      "Hauptstädte"
-    ],
+    "phoneJokerHint": "Kopf-an-Kopf-Rennen der beiden größten Gasriesen! Lange Zeit lag Jupiter vorn, aber dank moderner Teleskope hat inzwischen der weltberühmte Planet mit den großen Eisringen eindeutig die Führung übernommen!",
+    "quickAnswer": "Saturn",
+    "quickHint": "Dieser berühmte Gasriese trägt ein spektakuläres, strahlendes Ringsystem aus Eis- und Gesteinsbrocken.",
+    "trueFalseStatement": "Der Ringplanet Saturn besitzt mehr bestätigte Monde als jeder andere Planet in unserem Sonnensystem.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Sydney",
-      "Melbourne",
-      "Brisbane",
-      "Canberra"
+      "Jupiter",
+      "Uranus",
+      "Neptun",
+      "Saturn"
     ],
     "correctIndex": 3
   },
   {
-    "id": "quiz-003",
+    "id": "quiz-002",
     "category": "WISSEN_QUIZ",
-    "question": "Welches ist die längste Gebirgskette der Erde auf dem Festland?",
-    "explanation": "Die Anden ziehen sich über rund 7.500 Kilometer entlang der gesamten Westküste Südamerikas – länger als jedes andere Gebirge an Land.",
+    "question": "Opernhaus am Hafen, Kängurus im Outback – und eine der fiesesten Hauptstadt-Fallen im Erdkunde-Unterricht! Wie heißt die offizielle Hauptstadt von Australien?",
+    "explanation": "Als sich die Rivalen Sydney und Melbourne vor über 100 Jahren einfach nicht einigen konnten, wer Hauptstadt werden darf, schlossen sie einen genialen Kompromiss: Genau dazwischen wurde ab 1913 eine nagelneue Planstadt auf dem Reißbrett gebaut – Canberra!",
     "difficulty": "medium",
     "source": "BUNDLED_OFFLINE",
     "tags": [
+      "Australien",
+      "Hauptstädte",
+      "Erdkunde",
+      "Weltwissen"
+    ],
+    "phoneJokerHint": "Vorsicht, klassische Quiz-Falle! Sydney mit dem weltberühmten Opernhaus und Melbourne sind zwar viel größer, aber beide gönnten der anderen den Titel nicht – also wurde eine viel kleinere Kompromiss-Stadt mit C gewählt!",
+    "quickAnswer": "Canberra",
+    "quickHint": "Die beiden größten Metropolen Sydney und Melbourne stritten sich so lange um den Titel, bis man einfach eine neue Stadt dazwischen baute!",
+    "trueFalseStatement": "Sydney ist als größte und berühmteste Metropole des Landes auch die offizielle Hauptstadt Australiens.",
+    "trueFalseIsTrue": false,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Sydney",
+      "Canberra",
+      "Melbourne",
+      "Brisbane"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "quiz-003",
+    "category": "WISSEN_QUIZ",
+    "question": "Ein gigantisches Gebirge zieht sich wie ein steinernes Rückgrat über rund 7.500 Kilometer vom tropischen Norden bis fast zur eisigen Südspitze eines ganzen Kontinents. Welche ist die längste Gebirgskette der Erde auf dem Festland?",
+    "explanation": "Die Anden verlaufen an der gesamten Westküste Südamerikas entlang durch sieben Länder – vom karibischen Venezuela bis ins eisige Feuerland! Der Himalaya hat zwar die höchsten Gipfel der Welt, ist aber nur etwa ein Drittel so lang wie die Anden.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Gebirge",
+      "Südamerika",
       "Erdkunde",
       "Rekorde"
     ],
+    "phoneJokerHint": "Nicht ‚höchste‘ und ‚längste‘ verwechseln! Der Himalaya hat den Mount Everest, ist aber längst nicht am längsten – schau auf der Weltkarte mal die komplette linke Küste von Südamerika von ganz oben bis ganz unten hinunter!",
+    "quickAnswer": "Die Anden",
+    "quickHint": "Dieses riesige Gebirge in Südamerika ist auch die Heimat von Lamas, Alpakas und der legendären Inka-Stadt Machu Picchu.",
+    "trueFalseStatement": "Die Anden in Südamerika bilden mit rund 7.500 Kilometern Länge die längste Gebirgskette der Erde auf dem Festland.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
       "Die Anden",
-      "Die Alpen",
       "Der Himalaya",
-      "Die Rocky Mountains"
+      "Die Rocky Mountains",
+      "Die Alpen"
     ],
     "correctIndex": 0
   },
   {
     "id": "quiz-004",
     "category": "WISSEN_QUIZ",
-    "question": "Schätzfrage aus dem Schwarzwald: Wie hoch ist der Feldberg, der höchste Berg im Schwarzwald, über dem Meeresspiegel?",
-    "explanation": "Der Feldberg ist 1.493 Meter hoch und damit der höchste Gipfel aller deutschen Mittelgebirge außerhalb der Alpen.",
+    "question": "Schätzfrage aus den deutschen Mittelgebirgen: Im Südwesten Baden-Württembergs ragt der Feldberg als höchster Gipfel des Schwarzwalds empor – gleichzeitig der höchste Berg Deutschlands außerhalb der Alpen! Wie viele Meter über dem Meeresspiegel ist er hoch?",
+    "explanation": "Der Feldberg im Schwarzwald misst stolze 1.493 Meter und überragt damit alle anderen deutschen Mittelgebirge wie den Harz (Brocken, 1.141 m) oder den Bayerischen Wald! Er verpasst die glatte 1.500-Meter-Marke also nur um winzige sieben Meter.",
     "difficulty": "medium",
     "source": "BUNDLED_OFFLINE",
     "tags": [
       "Schwarzwald",
+      "Feldberg",
       "Erdkunde",
       "Schätzen"
     ],
+    "phoneJokerHint": "Perfekter Rechen-Anker aus dem Studio: Nimm einfach die knapp 3.000 Meter der Zugspitze und teile sie genau in der Mitte – der höchste Gipfel im Schwarzwald schrammt haarscharf unter dieser glatten Zahl vorbei!",
     "type": "ESTIMATION",
     "unit": "m",
-    "minRange": 600,
-    "maxRange": 3000,
+    "minRange": 800,
+    "maxRange": 3200,
     "correctValue": 1493,
-    "tolerancePercent": 15
+    "tolerancePercent": 15,
+    "anchorHint": "Zum Vergleich: Die Zugspitze in den Alpen ist 2.962 Meter hoch – der Feldberg ist ziemlich genau halb so hoch."
   },
   {
     "id": "quiz-005",
     "category": "WISSEN_QUIZ",
-    "question": "Welches ist das größte Organ des menschlichen Körpers?",
-    "explanation": "Die Haut ist mit bis zu zwei Quadratmetern Fläche unser größtes Organ – sie schützt vor Keimen, reguliert die Temperatur und fühlt Berührungen.",
+    "question": "Bei ‚Organen‘ denken fast alle sofort an Herz, Magen oder Lunge tief im Inneren unseres Körpers – doch unser allergrößtes und schwerstes Organ siehst du jeden Morgen im Spiegel! Welches Organ ist gemeint?",
+    "explanation": "Die Haut bedeckt bei Erwachsenen bis zu zwei Quadratmeter Fläche und wiegt inklusive Unterhaut oft über zehn Kilogramm! Sie ist ein echtes Hochleistungs-Organ: Sie schützt vor Bakterien und UV-Strahlung, regelt unsere Körpertemperatur und meldet dem Gehirn Kälte, Wärme und feinste Berührungen.",
     "difficulty": "easy",
     "source": "BUNDLED_OFFLINE",
     "tags": [
-      "Mensch",
-      "Biologie"
+      "Menschlicher Körper",
+      "Organe",
+      "Biologie",
+      "Gesundheit"
     ],
+    "phoneJokerHint": "Denk mal nicht nur nach innen, sondern nach außen! Die Leber ist zwar das größte INNERE Organ, aber es gibt noch eine riesige Schutzhülle, die rund zwei Quadratmeter deines ganzen Körpers umspannt!",
+    "quickAnswer": "Die Haut",
+    "quickHint": "Dieses Organ umschließt unseren gesamten Körper von den Haarwurzeln bis zu den Zehenspitzen wie ein maßgeschneiderter Schutzanzug.",
+    "trueFalseStatement": "Die Leber ist flächen- und gewichtsmäßig das mit Abstand größte Organ des menschlichen Körpers.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
       "Die Leber",
-      "Die Haut",
       "Die Lunge",
-      "Das Gehirn"
+      "Die Haut",
+      "Der Darm"
     ],
-    "correctIndex": 1
+    "correctIndex": 2
   },
   {
     "id": "quiz-006",
     "category": "WISSEN_QUIZ",
-    "question": "Welcher Fluss fließt durch die meisten verschiedenen Länder der Erde?",
-    "explanation": "Die Donau entspringt im Schwarzwald und durchquert oder berührt auf ihrem Weg ins Schwarze Meer zehn Länder – Rekord weltweit!",
+    "question": "Ein echter Europa-Globetrotter aus Wasser: Welcher berühmte Fluss durchquert oder berührt auf seinem Hauptlauf von der Quelle bis zur Mündung genau zehn verschiedene Staaten – und hält damit den weltweiten Länder-Rekord?",
+    "explanation": "Die Donau beginnt im Schwarzwald und fließt rund 2.850 Kilometer weit bis ins Schwarze Meer – vorbei an Deutschland, Österreich, der Slowakei, Ungarn, Kroatien, Serbien, Rumänien, Bulgarien, Moldau und der Ukraine! Kein anderer Fluss der Welt berührt auf seinem Lauf so viele Länder.",
     "difficulty": "medium",
     "source": "BUNDLED_OFFLINE",
     "tags": [
-      "Erdkunde",
+      "Donau",
+      "Flüsse",
       "Europa",
-      "Schwarzwald"
+      "Erdkunde"
     ],
+    "phoneJokerHint": "Ausschluss-Tipp aus dem Studio: Der Mississippi bleibt fast komplett in einem einzigen Land (USA), der Amazonas fließt vor allem durch Peru und Brasilien – gesucht ist der große europäische Strom, der an Wien, Bratislava, Budapest und Belgrad vorbeizieht!",
+    "quickAnswer": "Die Donau",
+    "quickHint": "Dieser Fluss startet im Südwesten Deutschlands und fließt unter anderem durch vier verschiedene Hauptstädte wie Wien und Budapest!",
+    "trueFalseStatement": "Die Donau durchquert oder berührt auf ihrem Weg vom Schwarzwald bis ins Schwarze Meer insgesamt zehn verschiedene Staaten.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Der Nil",
-      "Der Amazonas",
+      "Der Rhein",
       "Die Donau",
+      "Der Amazonas",
       "Der Mississippi"
     ],
-    "correctIndex": 2
+    "correctIndex": 1
   },
   {
     "id": "quiz-007",
     "category": "WISSEN_QUIZ",
-    "question": "Welches Tier ist das größte heute lebende Säugetier auf der Erde?",
-    "explanation": "Ein Blauwal wird über 30 Meter lang und mehr als 150 Tonnen schwer – allein sein Herz ist so groß wie ein kleines Auto.",
+    "question": "Selbst die größten Dinosaurier aller Zeiten wirken neben ihm fast schmächtig: Welches bis heute lebende Tier ist das größte und schwerste Säugetier, das je auf unserer Erde gelebt hat?",
+    "explanation": "Ein Blauwal erreicht über 30 Meter Länge und ein unglaubliches Gewicht von mehr als 150 Tonnen – so schwer wie rund 25 ausgewachsene Elefanten zusammen! Allein seine Zunge wiegt so viel wie ein Elefant, und sein Herz ist ungefähr so groß wie ein Kleinwagen.",
     "difficulty": "easy",
     "source": "BUNDLED_OFFLINE",
     "tags": [
-      "Tiere",
-      "Rekorde"
+      "Blauwal",
+      "Säugetiere",
+      "Tierrekorde",
+      "Biologie"
     ],
+    "phoneJokerHint": "Achtung, nicht nur an Land denken! Der Elefant ist zwar der schwerste Gigant an Land, und der Walhai ist ein Fisch – aber im Ozean trägt der Auftrieb ein noch viel riesigeres Säugetier mit einer Farbe direkt im Namen!",
+    "quickAnswer": "Der Blauwal",
+    "quickHint": "Obwohl dieser Meeresgigant wie ein gigantischer Fisch schwimmt, atmet er Luft durch ein Blasloch und ernährt sich von winzigem Krill!",
+    "trueFalseStatement": "Der Afrikanische Elefant ist das größte und schwerste heute lebende Säugetier auf unserem Planeten.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Der Blauwal",
       "Der Afrikanische Elefant",
-      "Die Giraffe",
-      "Der Pottwal"
+      "Der Pottwal",
+      "Der Walhai",
+      "Der Blauwal"
     ],
-    "correctIndex": 0
+    "correctIndex": 3
   },
   {
     "id": "quiz-008",
     "category": "WISSEN_QUIZ",
-    "question": "Wie viele Bundesländer hat die Bundesrepublik Deutschland?",
-    "explanation": "Deutschland besteht aus 16 Bundesländern – darunter drei Stadtstaaten: Berlin, Hamburg und Bremen.",
+    "question": "Von Schleswig-Holstein ganz im Norden bis Bayern ganz im Süden, dazu drei eigene Stadtstaaten: Aus wie vielen Bundesländern besteht die Bundesrepublik Deutschland insgesamt?",
+    "explanation": "Deutschland setzt sich aus genau 16 Bundesländern zusammen – 13 Flächenländern und den drei Stadtstaaten Berlin, Hamburg und Bremen! Vor der Wiedervereinigung 1990 hatte die alte Bundesrepublik elf Bundesländer, danach kamen die fünf neuen Länder im Osten hinzu.",
     "difficulty": "easy",
     "source": "BUNDLED_OFFLINE",
     "tags": [
       "Deutschland",
-      "Erdkunde"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "12",
-      "14",
-      "18",
-      "16"
-    ],
-    "correctIndex": 3
-  },
-  {
-    "id": "quiz-009",
-    "category": "WISSEN_QUIZ",
-    "question": "Welches chemische Element hat das Symbol 'Au' im Periodensystem?",
-    "explanation": "Das Symbol 'Au' stammt vom lateinischen Wort 'aurum' für Gold – Silber trägt dagegen das Symbol 'Ag' von 'argentum'.",
-    "difficulty": "hard",
-    "source": "BUNDLED_OFFLINE",
-    "tags": [
-      "Chemie",
-      "Sprache"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "Silber",
-      "Gold",
-      "Aluminium",
-      "Argon"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "quiz-010",
-    "category": "WISSEN_QUIZ",
-    "question": "Auf welchem Kontinent liegt die riesige Wüste Sahara?",
-    "explanation": "Die Sahara erstreckt sich quer durch Nordafrika vom Atlantik bis zum Roten Meer und ist die größte Trockenwüste der Erde.",
-    "difficulty": "easy",
-    "source": "BUNDLED_OFFLINE",
-    "tags": [
+      "Bundesländer",
       "Erdkunde",
-      "Kontinente"
+      "Politik"
     ],
+    "phoneJokerHint": "Leichte Rechenhilfe aus dem Studio: 13 Flächenländer wie Bayern, NRW oder Baden-Württemberg plus die drei berühmten Stadtstaaten Berlin, Hamburg und Bremen – zähl einfach kurz zusammen!",
+    "quickAnswer": "16 Bundesländer",
+    "quickHint": "Zähl im Kopf mal kurz nach: 13 große Flächenländer plus die drei Stadtstaaten Berlin, Hamburg und Bremen!",
+    "trueFalseStatement": "Die Bundesrepublik Deutschland besteht aus 16 Bundesländern, zu denen auch die drei Stadtstaaten Berlin, Hamburg und Bremen gehören.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Asien",
-      "Südamerika",
-      "Afrika",
-      "Australien"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "quiz-011",
-    "category": "WISSEN_QUIZ",
-    "question": "Weltkugel-Experiment: Du beleuchtest einen Globus mit einer Taschenlampe als Sonne und neigst die Erdachse wie in echt leicht schräg. Was passiert, wenn du den Globus einmal um die Sonne herumführst?",
-    "explanation": "Nicht der Abstand zur Sonne, sondern die um 23,5 Grad geneigte Erdachse sorgt für Sommer und Winter auf Nord- und Südhalbkugel.",
-    "difficulty": "medium",
-    "source": "BUNDLED_OFFLINE",
-    "tags": [
-      "Weltraum",
-      "Erdkunde",
-      "Experiment"
-    ],
-    "type": "EXPERIMENT_PREDICTION",
-    "options": [
-      "Nord- und Südhalbkugel bekommen abwechselnd mehr direktes Licht – so entstehen Jahreszeiten",
-      "Es ist das ganze Jahr über auf beiden Halbkugeln gleich warm",
-      "Die Sonne scheint nur noch auf den Nordpol",
-      "Der Tag dauert überall genau 24 Stunden ohne Nacht"
+      "16 Bundesländer",
+      "14 Bundesländer",
+      "18 Bundesländer",
+      "12 Bundesländer"
     ],
     "correctIndex": 0
   },
   {
-    "id": "quiz-012",
+    "id": "quiz-009",
     "category": "WISSEN_QUIZ",
-    "question": "Schätzfrage: Wie viele Tage braucht die Erde ungefähr für eine volle Umrundung der Sonne?",
-    "explanation": "Die Erde braucht genau 365 Tage und fast 6 Stunden für eine Umrundung – deshalb gibt es alle vier Jahre einen Schalttag am 29. Februar.",
+    "question": "Im Periodensystem der Chemie tragen Elemente oft geheimnisvolle Zwei-Buchstaben-Kürzel aus dem Lateinischen – hinter „Au“ verbirgt sich eines der begehrtesten Edelmetalle der Menschheitsgeschichte! Welches Element ist gemeint?",
+    "explanation": "Das chemische Symbol ‚Au‘ stammt vom lateinischen Wort ‚aurum‘ für Gold! Genauso rätselhaft klingt übrigens das Symbol ‚Ag‘ für Silber (lateinisch ‚argentum‘) oder ‚Fe‘ für Eisen (‚ferrum‘).",
+    "difficulty": "hard",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Chemie",
+      "Periodensystem",
+      "Elemente",
+      "Latein"
+    ],
+    "phoneJokerHint": "Achtung, nicht auf Aluminium (Al) oder Argon (Ar) reinfallen! Hier hilft Latein weiter: ‚Aurum‘ bedeutet schimmernd glänzend – aus diesem kostbaren gelben Metall bestehen die Sieger-Medaillen bei Olympia!",
+    "quickAnswer": "Gold",
+    "quickHint": "Das Kürzel leitet sich vom lateinischen Wort ‚aurum‘ ab – genau daraus entstand auch der Name der wertvollsten Olympiamedaille!",
+    "trueFalseStatement": "Im Periodensystem der chemischen Elemente steht das Symbol ‚Au‘ für das leichte Metall Aluminium.",
+    "trueFalseIsTrue": false,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Aluminium",
+      "Argon",
+      "Gold",
+      "Silber"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "quiz-010",
+    "category": "WISSEN_QUIZ",
+    "question": "Fast so riesig wie die gesamten USA, mit meterhohen Sanddünen, kargen Felsplateaus und Oasen vom Atlantik bis zum Roten Meer: Auf welchem Kontinent erstreckt sich die größte Trockenwüste der Erde – die Sahara?",
+    "explanation": "Die Sahara zieht sich über rund neun Millionen Quadratkilometer quer durch den gesamten Norden Afrikas und berührt elf verschiedene Staaten! Überraschend: Nur etwa ein Fünftel der Sahara besteht wirklich aus Sanddünen – der riesige Rest ist Stein- und Kieswüste.",
     "difficulty": "easy",
     "source": "BUNDLED_OFFLINE",
     "tags": [
-      "Weltraum",
-      "Kalender",
-      "Schätzen"
+      "Sahara",
+      "Wüsten",
+      "Kontinente",
+      "Erdkunde"
     ],
-    "type": "ESTIMATION",
-    "unit": "Tage",
-    "minRange": 100,
-    "maxRange": 600,
-    "correctValue": 365,
-    "tolerancePercent": 10
-  },
-  {
-    "id": "quiz-013",
-    "category": "WISSEN_QUIZ",
-    "question": "Welches ist der flächenmäßig kleinste anerkannte Staat der Erde?",
-    "explanation": "Die Vatikanstadt mitten in Rom ist nur 0,44 Quadratkilometer groß – kleiner als viele Stadtparks – und trotzdem ein eigener Staat mit eigener Post und Polizei.",
-    "difficulty": "easy",
-    "source": "JSON_IMPORT",
-    "tags": [
-      "Erdkunde",
-      "Rekorde",
-      "Europa"
-    ],
+    "phoneJokerHint": "Denk mal an Ägypten, Marokko oder Tunesien – wenn du über das Mittelmeer Richtung Süden fliegst, siehst du unter dir sofort dieses gigantische gelb-braune Meer aus Sand und Stein!",
+    "quickAnswer": "Afrika",
+    "quickHint": "Diese gewaltige Wüste liegt direkt südlich des Mittelmeers – Länder wie Ägypten, Marokko und Tunesien grenzen an sie an.",
+    "trueFalseStatement": "Die Sahara erstreckt sich quer durch Nordafrika vom Atlantischen Ozean bis zum Roten Meer und ist die größte Trockenwüste der Erde.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "San Marino",
-      "Vatikanstadt",
-      "Liechtenstein",
-      "Monaco"
+      "Asien",
+      "Afrika",
+      "Australien",
+      "Südamerika"
     ],
     "correctIndex": 1
   },
   {
-    "id": "quiz-014",
+    "id": "quiz-011",
     "category": "WISSEN_QUIZ",
-    "question": "Wie heißt der kleinste Planet in unserem Sonnensystem, der gleichzeitig der Sonne am nächsten kreist?",
-    "explanation": "Merkur ist der kleinste der acht Planeten und braucht nur 88 Erdtage für eine Runde um die Sonne. Pluto zählt seit 2006 offiziell zu den Zwergplaneten.",
-    "difficulty": "easy",
-    "source": "JSON_IMPORT",
+    "question": "Studio-Experiment im dunklen Planetarium: Eine helle Lampe in der Mitte spielt die Sonne, und du trägst einen Globus mit schräg geneigter Erdachse (23,5 Grad) einmal im Kreis um die Lampe herum, ohne die Neigungsrichtung der Achse zu verändern. Was beobachtest du an der Beleuchtung des Globus?",
+    "explanation": "Genau diese schräge Neigung der Erdachse schenkt uns Frühling, Sommer, Herbst und Winter! Mal neigt sich die Nordhalbkugel der Sonne entgegen (langer, heißer Sommer bei uns, Winter in Australien), ein halbes Jahr später ist die Südhalbkugel dran – mit dem Abstand zur Sonne hat das dagegen fast nichts zu tun!",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
     "tags": [
-      "Weltraum",
-      "Planeten"
+      "Jahreszeiten",
+      "Erde",
+      "Astronomie",
+      "Experiment"
     ],
-    "type": "MULTIPLE_CHOICE",
+    "phoneJokerHint": "Achtung, riesiger Alltags-Irrtum! Viele glauben, im Sommer sei die Erde näher an der Sonne – tatsächlich ist sie im Januar am nächsten dran! Schau dir im Kopf an, welche Halbkugel der Lampe durch die schräge Achse mal zugeneigt und mal weggeneigt ist!",
+    "quickAnswer": "Abwechselnd mehr Licht (Jahreszeiten)",
+    "quickHint": "Während wir im Juli in Badehose schwitzen, fahren die Menschen in Australien Ski – genau diesen Wechsel siehst du auf dem Globus!",
+    "trueFalseStatement": "Unsere Jahreszeiten entstehen hauptsächlich dadurch, dass die Erde der Sonne im Sommer viel näher steht als im Winter, und nicht durch die Neigung der Erdachse.",
+    "trueFalseIsTrue": false,
+    "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Pluto",
-      "Venus",
-      "Mars",
-      "Merkur"
+      "Beide Halbkugeln erhalten auf der gesamten Umlaufbahn das ganze Jahr gleich viel Licht",
+      "Der Äquator liegt ein halbes Jahr lang komplett im Schatten der schiefen Erdachse",
+      "Nord- und Südpol bleiben während der gesamten Umrundung ununterbrochen im Dunkeln",
+      "Nord- und Südhalbkugel bekommen abwechselnd direkteres Licht – so entstehen Jahreszeiten"
     ],
     "correctIndex": 3
   },
   {
-    "id": "quiz-015",
+    "id": "quiz-012",
     "category": "WISSEN_QUIZ",
-    "question": "Welches Meer liegt zwischen Europa und Afrika und ist über die Straße von Gibraltar mit dem Atlantik verbunden?",
-    "explanation": "Das Mittelmeer grenzt gleich an drei Kontinente: Europa im Norden, Afrika im Süden und Asien im Osten.",
+    "question": "Schätzfrage auf unserer Reise durchs All: Mit über 100.000 km/h saust unsere Erde rund um die Sonne. Wie viele ganze Tage dauert eine komplette Umrundung der Sonne ungefähr?",
+    "explanation": "Die Erde braucht ziemlich genau 365 Tage und knapp 6 Stunden für eine volle Runde um die Sonne – also ein ganzes Jahr! Weil sich diese zusätzlichen 6 Stunden alle vier Jahre zu einem ganzen zusätzlichen Tag aufsummieren, legen wir im Schaltjahr den 29. Februar ein.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Erde",
+      "Kalender",
+      "Astronomie",
+      "Schätzen"
+    ],
+    "phoneJokerHint": "Denk gar nicht zu kompliziert astronomisch – eine komplette Runde um die Sonne ist schlicht und einfach die genaue Länge eines normalen Kalenderjahres!",
+    "type": "ESTIMATION",
+    "unit": "Tage",
+    "minRange": 120,
+    "maxRange": 500,
+    "correctValue": 365,
+    "tolerancePercent": 10,
+    "anchorHint": "Zum Vergleich: Ein normaler Monat hat rund 30 Tage, und ein volles Kalenderjahr hat genau 12 Monate."
+  },
+  {
+    "id": "quiz-013",
+    "category": "WISSEN_QUIZ",
+    "question": "Er ist kleiner als der Central Park in New York, hat nicht einmal tausend Einwohner, aber eigene Briefmarken, eigene Euromünzen, eine eigene Garde und sogar einen eigenen Radiosender! Welches ist der flächenmäßig kleinste anerkannte Staat der Erde?",
+    "explanation": "Die Vatikanstadt liegt mitten in der italienischen Hauptstadt Rom und misst winzige 0,44 Quadratkilometer – etwa so groß wie 60 Fußballfelder! Damit ist sie sogar noch deutlich kleiner als das Fürstentum Monaco an der Côte d’Azur.",
     "difficulty": "easy",
     "source": "JSON_IMPORT",
     "tags": [
-      "Erdkunde",
-      "Meere"
+      "Vatikanstadt",
+      "Rekorde",
+      "Europa",
+      "Erdkunde"
     ],
+    "phoneJokerHint": "Alle vier sind winzige europäische Zwergstaaten – aber Monaco ist immerhin rund zwei Quadratkilometer groß! Gesucht ist der winzige Staat rund um den Petersplatz mitten in Rom!",
+    "quickAnswer": "Vatikanstadt",
+    "quickHint": "Dieser winzige Zwergstaat liegt mitten in Rom und ist der Sitz des Papstes.",
+    "trueFalseStatement": "Die Vatikanstadt mitten in Rom ist mit einer Fläche von weniger als einem halben Quadratkilometer der kleinste anerkannte Staat der Welt.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Das Schwarze Meer",
-      "Das Mittelmeer",
+      "Vatikanstadt",
+      "Monaco",
+      "San Marino",
+      "Liechtenstein"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "quiz-014",
+    "category": "WISSEN_QUIZ",
+    "question": "Extrem nah an der glühenden Sonne, tagsüber über 400 Grad heiß, nachts eisige minus 170 Grad kalt – und ein ganzes Jahr dauert dort nur 88 Erdtage! Wie heißt der kleinste und zugleich sonnennächste Planet unseres Sonnensystems?",
+    "explanation": "Merkur ist der innerste und kleinste der acht offiziellen Planeten unseres Sonnensystems – kaum größer als unser eigener Erdmond! Pluto war früher einmal der neunte Planet, zählt aber seit 2006 offiziell zur Klasse der Zwergplaneten.",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Merkur",
+      "Planeten",
+      "Sonnensystem",
+      "Weltraum"
+    ],
+    "phoneJokerHint": "Sag dir blitzschnell den Planeten-Spruch auf: ‚Mein Vater erklärt mir jeden Sonntag unseren Nachthimmel‘! Welcher Planet startet ganz vorn direkt an der Sonne mit dem Buchstaben M – und Achtung: Pluto zählt seit 2006 nur noch als Zwergplanet!",
+    "quickAnswer": "Merkur",
+    "quickHint": "Erinnere dich an den berühmten Planeten-Merksatz ‚Mein Vater erklärt mir jeden Sonntag unseren Nachthimmel‘ – das allererste Wort verrät ihn!",
+    "trueFalseStatement": "Pluto ist der kleinste der acht offiziellen Planeten unseres Sonnensystems und kreist der Sonne am nächsten.",
+    "trueFalseIsTrue": false,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Venus",
+      "Mars",
+      "Merkur",
+      "Pluto"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "quiz-015",
+    "category": "WISSEN_QUIZ",
+    "question": "Im Norden liegen Spanien, Italien und Griechenland, im Süden Marokko, Tunesien und Ägypten, und ganz im Westen verbindet es die schmale Straße von Gibraltar mit dem Atlantik. Welches bekannte Meer ist gemeint?",
+    "explanation": "Das Mittelmeer trägt seinen Namen völlig zu Recht, denn es liegt buchstäblich ‚in der Mitte‘ zwischen drei Kontinenten: Europa im Norden, Afrika im Süden und Asien im Osten! Die alten Römer nannten es stolz ‚Mare Nostrum‘ – unser Meer.",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Mittelmeer",
+      "Meere",
+      "Erdkunde",
+      "Europa"
+    ],
+    "phoneJokerHint": "Denk an typische Sommerurlaubs-Inseln wie Mallorca, Sizilien oder Kreta! Das Meer liegt buchstäblich ‚in der Mitte‘ zwischen Europa und Afrika – das verrät seinen Namen eigentlich schon selbst!",
+    "quickAnswer": "Das Mittelmeer",
+    "quickHint": "Es liegt genau zwischen Europa und Afrika – und beliebte Urlaubsinseln wie Mallorca, Korsika und Kreta liegen mitten darin.",
+    "trueFalseStatement": "Das Mittelmeer grenzt direkt an drei Kontinente – Europa, Afrika und Asien – und ist über die Straße von Gibraltar mit dem Atlantik verbunden.",
+    "trueFalseIsTrue": true,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
       "Das Rote Meer",
-      "Die Nordsee"
+      "Das Mittelmeer",
+      "Das Schwarze Meer",
+      "Die Ostsee"
     ],
     "correctIndex": 1
   },
   {
     "id": "quiz-016",
     "category": "WISSEN_QUIZ",
-    "question": "Woher stammt die deutsche Redewendung „jemandem einen Bären aufbinden“?",
-    "explanation": "Sprachforscher vermuten, dass ‚Bär‘ hier gar nichts mit dem Tier zu tun hat, sondern vom alten Wort ‚Bar‘ für eine schwere Last stammt – wer jemandem einen Bären aufbindet, tischt ihm also eine dicke Lüge auf.",
+    "question": "Wenn jemand eine völlig erfundene Geschichte auftischt, sagt man oft: „Da hat dir jemand einen Bären aufgebunden!“ Doch mit einem echten Braunbären hatte der Spruch ursprünglich gar nichts zu tun – woher stammt das Wort „Bär“ hier wahrscheinlich?",
+    "explanation": "Sprachforscher führen den Ausdruck auf das alte deutsche Wort ‚Bar‘ (verwandt mit ‚Bahre‘ und ‚Bürde‘) für eine schwere Last zurück! Wer jemandem eine dicke ‚Bar‘ aufband, lud ihm eine schwere Bürde auf – im übertragenen Sinne also eine dicke Lüge, die schwer zu schlucken ist.",
     "difficulty": "hard",
     "source": "JSON_IMPORT",
     "tags": [
+      "Redewendungen",
       "Sprache",
-      "Redewendungen"
+      "Geschichte",
+      "Wissen"
     ],
+    "phoneJokerHint": "Mal ehrlich: Wer würde sich schon stillstehend einen echten wilden Bären auf den Rücken schnallen lassen? Sprachforscher haben ein altes Wort entdeckt, das heute noch in ‚Tragbahre‘ steckt – eine schwere Last!",
+    "quickAnswer": "Altes Wort für schwere Last",
+    "quickHint": "Das alte Wort klingt fast wie das heutige Wort ‚Tragbahre‘ – es ging ums Schleppen einer schweren Bürde!",
+    "trueFalseStatement": "Die Redewendung ‚jemandem einen Bären aufbinden‘ stammt historisch von mittelalterlichen Gauklern, die echten Braunbären schwere Sättel aufbanden.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Vom Bärenfell auf mittelalterlichen Burgen",
-      "Von der Sternenkarte des Großen Bären",
-      "Von einem alten Wort für ‚Last‘ (‚Bar‘), die jemandem aufgepackt wird",
-      "Von Zirkusbären im 19. Jahrhundert"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "quiz-017",
-    "category": "WISSEN_QUIZ",
-    "question": "Wie heißt die Hauptstadt unseres Nachbarlandes Schweiz? (Achtung, knifflig!)",
-    "explanation": "Bern ist die Bundesstadt und der Regierungssitz der Schweiz – obwohl Zürich deutlich mehr Einwohnerinnen und Einwohner hat.",
-    "difficulty": "medium",
-    "source": "JSON_IMPORT",
-    "tags": [
-      "Erdkunde",
-      "Hauptstädte",
-      "Europa"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "Genf",
-      "Basel",
-      "Zürich",
-      "Bern"
+      "Von tanzenden Zirkusbären, die früher auf Jahrmärkten erfundene Kunststücke zeigten",
+      "Von schweren Bärenfellen, die mittelalterliche Ritter zur Strafe schleppen mussten",
+      "Von dem Sternbild des Großen Bären, das Seefahrern oft falsche Wege vorgaukelte",
+      "Von einem alten Wort ‚Bar‘ für eine schwere Last oder Bürde, die man jemandem auflädt"
     ],
     "correctIndex": 3
   },
   {
+    "id": "quiz-017",
+    "category": "WISSEN_QUIZ",
+    "question": "Direkt neben Deutschland gelegen, weltbekannt für Schokolade, Uhren und hohe Alpen – und trotzdem tappen überraschend viele bei dieser Frage daneben! Wie heißt die Schweizer Bundesstadt, die als Hauptstadt und Regierungssitz der Schweiz dient?",
+    "explanation": "Bern ist seit 1848 offiziell die Schweizer Bundesstadt und Sitz von Regierung und Parlament – offiziell kennt die Schweizer Verfassung das Wort ‚Hauptstadt‘ gar nicht! Viele tippen irrtümlich auf Zürich oder Genf, weil diese Städte deutlich größer und international bekannter sind.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Schweiz",
+      "Hauptstädte",
+      "Europa",
+      "Erdkunde"
+    ],
+    "phoneJokerHint": "Genau wie bei Australien ist auch in der Schweiz NICHT die größte Stadt der Regierungssitz! Zürich und Genf fallen also raus – gesucht ist die gemütliche Stadt mit dem Bären im Wappen!",
+    "quickAnswer": "Bern",
+    "quickHint": "Der Name dieser Stadt hat nur vier Buchstaben und erinnert an ihr Wappentier – einen großen, braunen Waldbewohner!",
+    "trueFalseStatement": "Obwohl Zürich deutlich mehr Einwohner hat, ist Bern die Schweizer Bundesstadt und damit der Regierungssitz der Schweiz.",
+    "trueFalseIsTrue": true,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Bern",
+      "Zürich",
+      "Genf",
+      "Basel"
+    ],
+    "correctIndex": 0
+  },
+  {
     "id": "quiz-018",
     "category": "WISSEN_QUIZ",
-    "question": "Fake oder No Fake? „Bananen wachsen in Wirklichkeit an großen Stauden (Kräutern) und botanisch gesehen sind sie Beeren.“",
-    "explanation": "No Fake! Der sogenannte Stamm der Banane besteht nur aus fest gerollten Blattscheiden, nicht aus Holz. Botanisch zählt die Banane tatsächlich zu den Beeren – die Erdbeere dagegen ist eine Sammelnussfrucht!",
+    "question": "Die Botanik stellt unser Obstkorb-Wissen komplett auf den Kopf! Was stimmt wissenschaftlich wirklich über die gelbe Banane – im Vergleich zu Äpfeln, Kirschen oder Erdbeeren?",
+    "explanation": "Kaum zu glauben, aber botanisch 100 Prozent richtig: Bananen wachsen gar nicht auf echten Bäumen, sondern an riesigen krautigen Stauden ohne Holzstamm – und ihre Früchte sind echte Beeren! Die Erdbeere dagegen ist botanisch gar keine Beere, sondern eine Sammelnussfrucht.",
     "difficulty": "hard",
     "source": "JSON_IMPORT",
     "tags": [
-      "Fake oder No Fake",
-      "Natur",
-      "Wissen"
+      "Botanik",
+      "Pflanzen",
+      "Biologie",
+      "Natur"
     ],
+    "phoneJokerHint": "Verrückte Botanik-Welt! Merk dir diese genialen Fun-Facts: Eine Bananenpflanze hat kein einziges Stück echtes Holz im Stamm – und genau wie Tomaten, Kiwis und Gurken gehört die Banane zu einer Fruchtgruppe, nach der die Erdbeere nur fälschlicherweise benannt ist!",
+    "quickAnswer": "Staudenpflanze, botanisch eine Beere",
+    "quickHint": "Der vermeintliche ‚Stamm‘ besteht nur aus dicht gerollten Blättern statt Holz – und die Frucht teilt ihre botanische Gruppe mit der Tomate und der Gurke!",
+    "trueFalseStatement": "Botanisch gesehen ist die Erdbeere eine echte Beere, während die Banane als Steinfrucht auf einer tropischen Palme wächst.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Fake – Bananen sind Steinfrüchte von Palmen",
-      "Fake – Bananen sind Nüsse von Laubbäumen",
-      "No Fake – Bananenstauden haben keinen Holzstamm und die Frucht ist botanisch eine Beere",
-      "Fake – nur Erdbeeren sind echte Beeren"
+      "Bananen wachsen auf tropischen Palmen und gehören botanisch zu den Steinfrüchten",
+      "Bananen sind eine besondere Unterart der Hülsenfrüchte wie Erbsen und Bohnen",
+      "Bananen wachsen an riesigen krautigen Stauden und sind botanisch gesehen Beeren",
+      "Bananen stammen von echten Laubbäumen und zählen botanisch zu den Sammelnüssen"
     ],
     "correctIndex": 2
   },
   {
     "id": "quiz-019",
     "category": "WISSEN_QUIZ",
-    "question": "Welches deutsche Bundesland ist flächenmäßig das größte?",
-    "explanation": "Bayern ist mit rund 70.550 Quadratkilometern das größte Bundesland Deutschlands – gefolgt von Niedersachsen und Baden-Württemberg auf Platz 3.",
+    "question": "Nordrhein-Westfalen hat zwar die meisten Einwohner aller deutschen Bundesländer – aber wenn man mit dem Maßband die reine Landfläche misst, liegt ein anderes Bundesland weit vorn! Welches ist flächenmäßig das größte Bundesland Deutschlands?",
+    "explanation": "Bayern ist mit rund 70.550 Quadratkilometern unangefochten das flächenmäßig größte Bundesland – allein Bayern macht fast ein Fünftel der gesamten Fläche Deutschlands aus! Auf Platz 2 folgt Niedersachsen und auf Platz 3 Baden-Württemberg.",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
       "Deutschland",
+      "Bundesländer",
+      "Bayern",
       "Erdkunde"
     ],
+    "phoneJokerHint": "Nicht Einwohnerzahl mit Fläche verwechseln! NRW hat zwar die meisten Menschen, ist aber auf der Deutschlandkarte gar nicht so riesig – schau ganz nach unten rechts auf die Karte, welches Land fast ein Fünftel von Deutschland einnimmt!",
+    "quickAnswer": "Bayern",
+    "quickHint": "Dieses riesige Flächenland liegt im Südosten Deutschlands, hat München als Hauptstadt und umfasst auch die Zugspitze.",
+    "trueFalseStatement": "Bayern ist mit über 70.000 Quadratkilometern flächenmäßig das größte aller 16 deutschen Bundesländer.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
       "Niedersachsen",
-      "Nordrhein-Westfalen",
       "Bayern",
-      "Baden-Württemberg"
+      "Baden-Württemberg",
+      "Nordrhein-Westfalen"
     ],
-    "correctIndex": 2
+    "correctIndex": 1
   },
   {
     "id": "quiz-020",
     "category": "WISSEN_QUIZ",
-    "question": "Welcher Ozean bedeckt fast ein Drittel der gesamten Erdoberfläche und ist damit der größte und tiefste Ozean?",
-    "explanation": "Der Pazifik (Stiller Ozean) ist größer als alle Kontinente der Erde zusammen! Sein Name bedeutet ‚friedlich‘, weil der Seefahrer Magellan dort zufällig sehr ruhiges Wetter antraf.",
+    "question": "Ein einziger Ozean bedeckt fast ein Drittel unserer gesamten Erdoberfläche – er ist so gigantisch, dass sämtliche Kontinente der Erde zusammen locker hineinpassen würden! Welcher ist der größte und zugleich tiefste Ozean der Erde?",
+    "explanation": "Der Pazifische Ozean (Stiller Ozean) liegt zwischen Asien, Australien und Amerika und beherbergt im Marianengraben mit rund 11.000 Metern Tiefe auch den tiefsten Punkt der Weltmeere! Seinen Namen ‚der Friedliche‘ gab ihm 1520 der Seefahrer Magellan, weil er dort zufällig wochenlang spiegelglatte See erlebte.",
     "difficulty": "easy",
     "source": "JSON_IMPORT",
     "tags": [
+      "Pazifik",
+      "Ozeane",
       "Erdkunde",
-      "Meere",
       "Rekorde"
     ],
+    "phoneJokerHint": "Dreh im Kopf mal einen Globus auf die Rückseite von Europa, direkt zwischen Asien und Amerika: Da siehst du fast nur noch Blau – und auf Deutsch heißt dieses gewaltige Weltmeer auch ‚Stiller Ozean‘!",
+    "quickAnswer": "Der Pazifische Ozean",
+    "quickHint": "Auf Deutsch trägt dieses gigantische Weltmeer zwischen Asien und Amerika auch den friedlichen Namen ‚Stiller Ozean‘.",
+    "trueFalseStatement": "Der Atlantische Ozean ist das größte und tiefste Weltmeer der Erde und bedeckt fast ein Drittel der gesamten Erdoberfläche.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Der Pazifische Ozean",
-      "Der Indische Ozean",
       "Der Atlantische Ozean",
-      "Der Arktische Ozean"
+      "Der Indische Ozean",
+      "Der Arktische Ozean",
+      "Der Pazifische Ozean"
     ],
-    "correctIndex": 0
+    "correctIndex": 3
   },
   {
     "id": "quiz-021",
     "category": "WISSEN_QUIZ",
-    "question": "Welche Sprache sprechen weltweit die meisten Menschen als Muttersprache?",
-    "explanation": "Über 900 Millionen Menschen sprechen Mandarin-Chinesisch als Muttersprache. Englisch liegt dagegen bei den Gesamtzahlen (inklusive Zweitsprache) ganz vorn.",
+    "question": "Auf der ganzen Erde werden rund 7.000 verschiedene Sprachen gesprochen. Welche Sprache steht weltweit unangefochten auf Platz 1, wenn man ausschließlich die Anzahl der Muttersprachler zählt?",
+    "explanation": "Über 900 Millionen Menschen weltweit wachsen mit Mandarin-Chinesisch als Muttersprache auf – weit vor Spanisch auf Platz 2 und Englisch auf Platz 3! Zählt man allerdings alle Menschen mit, die eine Sprache zusätzlich als Fremd- oder Zweitsprache sprechen, liegt Englisch weltweit vorn.",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
-      "Sprache",
-      "Weltwissen"
+      "Sprachen",
+      "Weltwissen",
+      "Kultur",
+      "Rekorde"
     ],
+    "phoneJokerHint": "Achtung, genau lesen: Es geht um MUTTERSPRACHLER, nicht um Fremdsprachen! Englisch lernen zwar die meisten Menschen in der Schule dazu – aber mit welcher Sprache wachsen im riesigen Ostasien fast eine Milliarde Kinder von Geburt an auf?",
+    "quickAnswer": "Mandarin-Chinesisch",
+    "quickHint": "Diese Sprache wird in einem der bevölkerungsreichsten Länder Asiens mit tausenden kunstvollen Schriftzeichen geschrieben.",
+    "trueFalseStatement": "Zählt man ausschließlich die Muttersprachler weltweit, liegt Mandarin-Chinesisch mit über 900 Millionen Menschen klar vor Spanisch und Englisch auf Platz 1.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Spanisch",
+      "Mandarin-Chinesisch",
       "Englisch",
-      "Hindi",
-      "Mandarin-Chinesisch"
+      "Spanisch",
+      "Hindi"
     ],
-    "correctIndex": 3
+    "correctIndex": 0
   },
   {
     "id": "quiz-022",
