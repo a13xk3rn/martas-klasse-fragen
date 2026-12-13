@@ -1030,77 +1030,102 @@
   {
     "id": "gesch-013",
     "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Wie hieß der besonders dicke, hohe Hauptturm einer mittelalterlichen Burg, in den sich die Bewohner bei einem Angriff als letzten Zufluchtsort zurückziehen konnten?",
-    "explanation": "Der Bergfried hatte oft mehrere Meter dicke Mauern und seinen Eingang hoch über dem Boden – nur über eine Leiter erreichbar, die im Notfall einfach hochgezogen wurde.",
+    "question": "Wenn eine mittelalterliche Burg belagert wurde, blieb den Verteidigern ein letzter, extrem sicherer Zufluchtsort: ein hoher Turm mit meterlangen Mauern und einem Eingang hoch über dem Boden. Wie hieß dieser Hauptturm?",
+    "explanation": "Der Bergfried war das Herzstück der Verteidigung – weil seine Eingangstür oft erst in sechs bis zehn Metern Höhe lag, konnten die Burgbewohner im Notfall einfach die Holzleiter nach oben einziehen! Dauerhaft gewohnt hat man in dem dunklen, kalten Turm allerdings nicht.",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
       "Mittelalter",
-      "Burgen"
+      "Burgen",
+      "Architektur",
+      "Geschichte"
     ],
+    "phoneJokerHint": "Kleiner Ausschluss-Tipp aus dem Studio: Der Palas war das bequeme Wohnhaus mit großem Festsaal, der Wehrgang der überdachte Laufweg auf der Mauer – gesucht ist der massive Turm, in dem man im Notfall ‚geborgen‘ war!",
+    "quickAnswer": "Bergfried",
+    "quickHint": "In diesem Namen stecken das Wort für eine Erhebung und ein altes Wort für ‚Schutz‘ oder ‚Sicherheit‘.",
+    "trueFalseStatement": "Der Eingang eines mittelalterlichen Bergfrieds lag oft mehrere Meter hoch über dem Boden, damit Angreifer ihn nach dem Einziehen der Leiter kaum erreichen konnten.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
       "Palas",
-      "Zugbrücke",
+      "Wehrgang",
       "Bergfried",
-      "Wehrgang"
+      "Zwinger"
     ],
     "correctIndex": 2
   },
   {
     "id": "gesch-014",
     "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Was waren die sogenannten „Zünfte“ in den Städten des Mittelalters?",
-    "explanation": "Zünfte regelten im Mittelalter Preise, Qualität, Arbeitszeiten und die Ausbildung von Lehrlingen und Gesellen – außerdem unterstützten sie Mitglieder in Notlagen.",
+    "question": "Wer im Mittelalter in einer Stadt als Bäcker, Schmied oder Schuhmacher arbeiten wollte, kam an den mächtigen „Zünften“ nicht vorbei. Was genau waren diese Zünfte?",
+    "explanation": "Zünfte waren strenge Berufsverbände von Handwerksmeistern desselben Handwerks! Sie legten Preise, Qualität und Arbeitszeiten fest, überwachten die Ausbildung von Lehrlingen und halfen sogar Familien von erkrankten Mitgliedern.",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
       "Mittelalter",
       "Zünfte",
+      "Handwerk",
       "Stadt"
     ],
+    "phoneJokerHint": "Denk mal an das Wort ‚zünftig‘ oder an die alten Handwerkerschilder in historischen Altstädten: Bäcker hatten ihre eigene Gruppe, Metzger und Schmiede auch – da passten alle genau auf Qualität und Preise auf!",
+    "quickAnswer": "Zusammenschlüsse von Handwerkern",
+    "quickHint": "Bis heute tragen manche Zimmerleute stolz eine traditionelle ‚Kluft‘ und benutzen das Wort ‚zünftig‘.",
+    "trueFalseStatement": "Im Mittelalter durfte jeder Handwerker frei in einer Stadt arbeiten und eigene Preise festlegen, ohne Mitglied der zuständigen Zunft zu sein.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Zusammenschlüsse von Handwerkern desselben Berufs (z. B. Bäcker, Schmiede oder Schneider)",
-      "Steuern, die an Brücken bezahlt wurden",
-      "Geheime Schatzkammern der Könige",
-      "Ritterturniere auf dem Marktplatz"
+      "Zusammenschlüsse von Handwerkern desselben Berufs mit festen Regeln",
+      "Bewaffnete Bürgertruppen, die nachts die Stadtmauern bewachten",
+      "Richtergremien des Königs, die auf dem Marktplatz Strafen verhängten",
+      "Händlervereinigungen, die ausschließlich Waren aus Übersee verkauften"
     ],
     "correctIndex": 0
   },
   {
     "id": "gesch-015",
     "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Wie hieß im antiken Griechenland der höchste Gott, der laut Mythologie auf dem Berg Olymp über Himmel, Blitz und Donner herrschte?",
-    "explanation": "Zeus war der Göttervater der griechischen Sagenwelt. Seine Brüder Poseidon und Hades herrschten über die Meere beziehungsweise die Unterwelt.",
+    "question": "Hoch oben auf dem wolkenverhangenen Berg Olymp thronte laut griechischer Mythologie der mächtigste aller Götter – mit einem funkelnden Blitzbündel in der Hand. Wie hieß dieser Göttervater?",
+    "explanation": "Zeus herrschte über den Himmel, den Donner und das Schicksal der Götter und Menschen. Die Welt hatte er sich der Sage nach per Los mit seinen beiden Brüdern geteilt: Poseidon bekam das Meer und Hades die Unterwelt!",
     "difficulty": "easy",
     "source": "JSON_IMPORT",
     "tags": [
       "Antikes Griechenland",
+      "Mythologie",
       "Götter",
       "Antike"
     ],
+    "phoneJokerHint": "Kurzer Götter-Check aus dem Studio: Poseidon trägt den Dreizack im Meer, Hades bewacht die Unterwelt und Apollo steht für Licht und Musik – bleibt nur noch der Chef mit dem Blitz!",
+    "quickAnswer": "Zeus",
+    "quickHint": "Sein Name hat nur vier Buchstaben und beginnt mit dem letzten Buchstaben des Alphabets.",
+    "trueFalseStatement": "In der griechischen Mythologie teilte sich der Himmelsgott Zeus die Herrschaft über die Welt mit seinen Brüdern Poseidon und Hades.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
+      "Poseidon",
       "Apollo",
-      "Zeus",
       "Hades",
-      "Poseidon"
+      "Zeus"
     ],
-    "correctIndex": 1
+    "correctIndex": 3
   },
   {
     "id": "gesch-016",
     "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Welche griechische Göttin der Weisheit und des klugen Kampfes gab der Hauptstadt Athen ihren Namen?",
-    "explanation": "Der Sage nach schenkte Athene den Menschen den wertvollen Olivenbaum und gewann damit den Wettstreit gegen Poseidon um die Schutzpatronin der Stadt Athen.",
+    "question": "Der Sage nach lieferte sie sich mit dem Meeresgott Poseidon einen Wettstreit um die Schutzpatronin einer berühmten Stadt – und siegte, indem sie den Menschen den ersten Olivenbaum schenkte. Welche Göttin der Weisheit ist gemeint?",
+    "explanation": "Athene (oder Pallas Athene) gilt in der griechischen Mythologie als Göttin der Weisheit, des Handwerks und der klugen Strategie – ihr Wahrzeichen ist die Eule! Aus Dankbarkeit benannten die Menschen ihre Stadt nach ihr: Athen.",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
       "Antikes Griechenland",
-      "Götter",
+      "Mythologie",
+      "Athen",
       "Antike"
     ],
+    "phoneJokerHint": "Hör genau auf den Namen der griechischen Hauptstadt! Hera ist die Frau von Zeus, Aphrodite die Göttin der Liebe und Artemis die Jägerin – der gesuchte Name steckt fast buchstabengenau in ‚Athen‘!",
+    "quickAnswer": "Athene",
+    "quickHint": "Die heutige Hauptstadt Griechenlands trägt fast exakt denselben Namen wie diese Göttin.",
+    "trueFalseStatement": "Die griechische Göttin Aphrodite schenkte den Menschen der Sage nach den Olivenbaum und wurde deshalb Schutzpatronin der Stadt Athen.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
       "Artemis",
@@ -1113,434 +1138,549 @@
   {
     "id": "gesch-017",
     "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Was erhielten die Sieger bei den Olympischen Spielen im antiken Griechenland als wichtigsten Preis?",
-    "explanation": "Medaillen aus Gold, Silber und Bronze gibt es erst seit den modernen Spielen. In der Antike reichte ein schlichter Ölzweigkranz – dazu gab es jedoch gewaltigen Ruhm in der Heimatstadt!",
+    "question": "Bei modernen Olympischen Spielen träumen alle von Gold, Silber oder Bronze. Welchen berühmten Preis bekam dagegen ein Olympiasieger im antiken Griechenland direkt nach seinem Sieg überreicht?",
+    "explanation": "Im antiken Olympia gab es tatsächlich nur einen einzigen Siegerpreis: den ‚Kotinos‘, einen Kranz aus Zweigen des heiligen wilden Ölbaums! Doch der Ruhm war unbezahlbar – in ihrer Heimatstadt bekamen die Sieger oft Statuen, Geldgeschenke und lebenslang kostenloses Essen.",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
-      "Antikes Griechenland",
       "Olympia",
+      "Antikes Griechenland",
+      "Sportgeschichte",
       "Antike"
     ],
+    "phoneJokerHint": "Stell dir mal antike Statuen oder alte Zeichnungen von griechischen Siegern vor: Was tragen die immer auf dem Kopf? Es war ein Symbol für Ehre und Frieden – nichts aus Gold oder Silber!",
+    "quickAnswer": "Kranz aus Olivenzweigen",
+    "quickHint": "Es war kein wertvolles Metall, sondern ein geflochtener Schmuck für den Kopf aus einem heiligen Baum.",
+    "trueFalseStatement": "Bei den Olympischen Spielen der Antike erhielten die Sieger in Olympia statt einer Goldmedaille einen geflochtenen Kranz aus Olivenzweigen.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Eine Goldmedaille am blauen Band",
-      "Einen Kranz aus Zweigen des heiligen Olivenbaums",
-      "Ein eigenes Kriegsschiff",
-      "Einen Pokal aus reinem Silber"
+      "Eine schwere Goldmünze mit dem Bild des Gottes Zeus",
+      "Einen kunstvoll bemalten Siegerpokal aus purem Silber",
+      "Einen schlichten Kranz aus Zweigen des heiligen Olivenbaums",
+      "Ein weißes Rennpferd aus dem heiligen Gestüt von Olympia"
     ],
-    "correctIndex": 1
+    "correctIndex": 2
   },
   {
     "id": "gesch-018",
     "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Welche drei Ausbildungsstufen durchlief ein junger Adeliger im Mittelalter typischerweise, bis er zum Ritter geschlagen wurde?",
-    "explanation": "Mit etwa sieben Jahren begann die Ausbildung als Page am Hof, mit rund 14 Jahren begleitete er als Knappe einen Ritter – und erst mit etwa 21 Jahren folgte der feierliche Ritterschlag.",
+    "question": "Niemand wurde im Mittelalter einfach über Nacht zum Ritter in glänzender Rüstung – dahinter steckte eine rund 14-jährige Ausbildung ab dem Kindesalter! Welche drei Stufen durchlief ein junger Adeliger dabei?",
+    "explanation": "Mit etwa sieben Jahren kam der Junge als Page an eine fremde Burg, um gute Manieren, Reiten und Musik zu lernen. Ab 14 diente er als Knappe einem erfahrenen Ritter und pflegte dessen Waffen und Pferd, bevor mit rund 21 Jahren der feierliche Ritterschlag folgte!",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
+      "Ritter",
       "Mittelalter",
       "Burgen",
-      "Ritter"
+      "Geschichte"
     ],
+    "phoneJokerHint": "Aufpassen bei den Berufswelten! Lehrling, Geselle und Meister gehören ins Handwerk, Novize und Abt ins Kloster – gesucht ist der Weg vom siebenjährigen Jungen an der Burg bis zum Ritterschlag!",
+    "quickAnswer": "Page, Knappe, Ritter",
+    "quickHint": "Die erste Stufe klingt fast wie das englische Wort für ‚Buchseite‘, und die mittlere Stufe begleitete den Herrn auf Turnieren.",
+    "trueFalseStatement": "Die klassische dreistufige Ausbildung zum mittelalterlichen Ritter hieß Lehrling, Geselle und Meister.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Schreiber → Mönch → Abt",
-      "Bauer → Vogt → Herzog",
+      "Page → Knappe → Ritter",
       "Lehrling → Geselle → Meister",
-      "Page → Knappe → Ritter"
-    ],
-    "correctIndex": 3
-  },
-  {
-    "id": "gesch-019",
-    "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Was bedeutete der berühmte mittelalterliche Rechtssatz „Stadtluft macht frei“?",
-    "explanation": "Floh ein leibeigener Bauer vor seinem Grundherrn in eine Stadt und blieb dort ‚Jahr und Tag‘ unentdeckt, konnte der Herr ihn nicht mehr zurückfordern – so wuchsen die mittelalterlichen Städte rasch!",
-    "difficulty": "hard",
-    "source": "JSON_IMPORT",
-    "tags": [
-      "Mittelalter",
-      "Stadt",
-      "Gesellschaft"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "Dass unfreie Bauern nach einem Jahr und einem Tag in einer Stadt zu freien Bürgern wurden",
-      "Dass jeder in der Stadt kostenlos wohnen durfte",
-      "Dass in Städten keine Steuern gezahlt wurden",
-      "Dass das Wetter in Städten gesünder war als auf dem Land"
+      "Novize → Mönch → Abt",
+      "Schildträger → Vogt → Baron"
     ],
     "correctIndex": 0
   },
   {
-    "id": "gesch-020",
+    "id": "gesch-019",
     "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Welche berühmte griechische Stadtstaat-Kultur galt in der Antike als besonders streng und militärisch geprägt – ganz anders als das demokratische Athen?",
-    "explanation": "Sparta legte extremen Wert auf Disziplin, Ausdauer und militärische Ausbildung. Unser heutiges Wort ‚spartanisch‘ für ‚sehr einfach und schlicht‘ erinnert noch daran!",
-    "difficulty": "medium",
+    "question": "„Stadtluft macht frei“ – dieser berühmte Spruch sorgte im Mittelalter dafür, dass immer mehr Menschen vom Land in die Städte strömten. Was genau bedeutete diese Rechtsregel?",
+    "explanation": "Viele Bauern waren auf dem Land als Leibeigene streng von ihrem Grundherrn abhängig. Gelang ihnen die Flucht in eine Stadt und blieben sie dort genau ein Jahr und einen Tag unentdeckt, konnte ihr früherer Herr sie nicht mehr zurückfordern – sie wurden freie Bürger!",
+    "difficulty": "hard",
     "source": "JSON_IMPORT",
     "tags": [
-      "Antikes Griechenland",
-      "Antike"
+      "Mittelalter",
+      "Stadtgeschichte",
+      "Recht",
+      "Gesellschaft"
     ],
+    "phoneJokerHint": "Denk an die vielen unfreien Bauern auf dem Land: Eine Stadt brauchte dringend Handwerker und Arbeiter – also bot sie geflohenen Bauern nach einer Frist von genau ‚Jahr und Tag‘ ein völlig neues Leben!",
+    "quickAnswer": "Unfreie Bauern wurden frei",
+    "quickHint": "Es ging um Bauern, die von ihrem Grundherrn wegliefen und ‚Jahr und Tag‘ unentdeckt hinter Stadtmauern lebten.",
+    "trueFalseStatement": "Nach der mittelalterlichen Regel ‚Stadtluft macht frei‘ konnten entflohene unfreie Bauern nach einem Jahr und einem Tag in der Stadt nicht mehr von ihrem alten Grundherrn zurückgefordert werden.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Troja",
-      "Delphi",
-      "Korinth",
-      "Sparta"
+      "Bürger einer Stadt mussten dem König keinerlei Steuern oder Abgaben mehr zahlen",
+      "Jeder Reisende durfte in einer mittelalterlichen Stadt ein Jahr lang mietfrei wohnen",
+      "In befestigten Städten waren alle Bewohner vom Kriegsdienst für den Kaiser befreit",
+      "Geflohene unfreie Bauern wurden nach einem Jahr und einem Tag in der Stadt zu freien Menschen"
     ],
     "correctIndex": 3
   },
   {
-    "id": "gesch-021",
+    "id": "gesch-020",
     "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Wer war der berühmte Herrscher der Franken, der im Jahr 800 in Rom zum Kaiser gekrönt wurde und ein riesiges Reich in Europa regierte?",
-    "explanation": "Karl der Große förderte Schulen, eine einheitliche Schrift (die karolingische Minuskel) und reiste mit seinem Hof von Königspfalz zu Königspfalz, weil es noch keine feste Hauptstadt gab.",
+    "question": "Während im antiken Athen Theater, Kunst und Demokratie blühten, drehte sich in einem anderen griechischen Stadtstaat fast das ganze Leben um Härte, Disziplin und militärisches Training. Wie hieß dieser berühmte Gegenspieler Athens?",
+    "explanation": "In Sparta begann die harte staatliche Ausbildung für Jungen schon mit sieben Jahren, und Luxus war streng verpönt. Noch heute nennen wir ein Zimmer ohne jeden Schnickschnack ‚spartanisch eingerichtet‘!",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
+      "Sparta",
+      "Antikes Griechenland",
+      "Antike",
+      "Geschichte"
+    ],
+    "phoneJokerHint": "Super Eselsbrücke aus dem Studio: Wenn ein Zimmer nur ein hartes Bett und sonst gar nichts hat, sagt man ‚spartanisch‘ – und genau so streng lebten die Krieger in dieser griechischen Stadt!",
+    "quickAnswer": "Sparta",
+    "quickHint": "Von dem Namen dieser Stadt stammt unser heutiges Adjektiv für ‚extrem einfach und ohne jeden Luxus‘.",
+    "trueFalseStatement": "Unser heutiges Wort ‚spartanisch‘ für eine besonders schlichte Lebensweise stammt von der griechischen Hafenstadt Korinth.",
+    "trueFalseIsTrue": false,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Korinth",
+      "Sparta",
+      "Delphi",
+      "Theben"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "gesch-021",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Am Weihnachtstag des Jahres 800 setzte der Papst in Rom einem mächtigen Frankenkönig die Kaiserkrone auf – er regierte ein riesiges Reich von Frankreich bis tief nach Deutschland und Italien. Wer war dieser Herrscher?",
+    "explanation": "Karl der Große wird oft als ‚Vater Europas‘ bezeichnet! Weil es keine feste Hauptstadt gab, reiste er mit seinem Hofstaat von Königspfalz zu Königspfalz, baute Aachen aus und führte eine gut lesbare einheitliche Schrift ein, aus der unsere Kleinbuchstaben entstanden.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Karl der Große",
       "Mittelalter",
       "Europa",
       "Persönlichkeiten"
     ],
+    "phoneJokerHint": "Achtung bei den großen Namen! Barbarossa lebte erst im 12. Jahrhundert, Otto der Große im 10. Jahrhundert – im Jahr 800 regierte der berühmte Frankenkönig, nach dem sogar der Aachener ‚Karlspreis‘ benannt ist!",
+    "quickAnswer": "Karl der Große",
+    "quickHint": "Seine Lieblingspfalz lag in Aachen, und seine Krönung fand an Weihnachten im runden Jahr 800 statt.",
+    "trueFalseStatement": "Karl der Große hatte keine feste Hauptstadt im heutigen Sinne, sondern regierte sein riesiges Frankenreich auf ständigen Reisen von Königspfalz zu Königspfalz.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Julius Cäsar",
-      "Otto von Bismarck",
+      "Otto der Große",
+      "Friedrich Barbarossa",
       "Karl der Große",
-      "Friedrich Barbarossa"
+      "Kaiser Konstantin"
     ],
     "correctIndex": 2
   },
   {
     "id": "gesch-022",
     "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Wie heißt die berühmte Verfassung der Bundesrepublik Deutschland, in der ganz am Anfang die unantastbare Menschenwürde steht?",
-    "explanation": "Artikel 1 Absatz 1 des Grundgesetzes lautet: ‚Die Würde des Menschen ist unantastbar.‘ Das Grundgesetz schützt seit 1949 Grundrechte wie Meinungsfreiheit und Gleichberechtigung.",
+    "question": "„Die Würde des Menschen ist unantastbar.“ Mit genau diesem berühmten Satz beginnt die Verfassung der Bundesrepublik Deutschland. Wie heißt dieses zentrale Regelwerk unseres Staates?",
+    "explanation": "Das Grundgesetz trat am 23. Mai 1949 in Kraft und garantiert jedem Menschen in Deutschland starke Grundrechte wie Meinungsfreiheit, Glaubensfreiheit und Gleichberechtigung. Alle anderen Gesetze in Deutschland müssen sich daran halten!",
     "difficulty": "easy",
     "source": "JSON_IMPORT",
     "tags": [
+      "Grundgesetz",
       "Demokratie",
       "Deutschland",
-      "Gesellschaft"
+      "Politik"
     ],
+    "phoneJokerHint": "Denk an ein Haus: Ganz unten liegt das Fundament – der ‚Grund‘ –, auf dem alle anderen Gesetze aufbauen. Im Bürgerlichen Gesetzbuch geht es eher um Verträge und Alltag, nicht um unsere Verfassung!",
+    "quickAnswer": "Das Grundgesetz",
+    "quickHint": "Im Namen steckt das Wort für ‚Fundament‘ – weil es das rechtliche Fundament unserer Demokratie bildet.",
+    "trueFalseStatement": "Der berühmte Satz ‚Die Würde des Menschen ist unantastbar‘ steht als erster Satz im Bürgerlichen Gesetzbuch.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Das Handelsgesetzbuch",
-      "Das Schulgesetz",
       "Das Grundgesetz",
-      "Der Friedensvertrag"
+      "Das Bürgerliche Gesetzbuch",
+      "Das Strafgesetzbuch",
+      "Die Bundesordnung"
     ],
-    "correctIndex": 2
+    "correctIndex": 0
   },
   {
     "id": "gesch-023",
     "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Fake oder No Fake? „Im antiken Griechenland durften bei den Olympischen Spielen in Olympia ursprünglich nur Männer als Sportler teilnehmen.“",
-    "explanation": "No Fake! Zu den eigentlichen Olympischen Spielen waren nur freie griechische Männer zugelassen. Für unverheiratete Frauen fanden jedoch alle vier Jahre die eigenen Heräen mit Wettläufen statt.",
+    "question": "Bei den Olympischen Spielen im antiken Griechenland waren ausschließlich freie Männer als Sportler zugelassen – verheiratete Frauen durften nicht einmal zuschauen! Wie sah es im antiken Olympia stattdessen für Sportlerinnen aus?",
+    "explanation": "Alle vier Jahre fanden in Olympia die ‚Heräen‘ zu Ehren der Göttin Hera statt – eigene Wettläufe für unverheiratete junge Frauen! Auch die Siegerinnen dieser Läufe wurden gefeiert und erhielten genau wie die Männer einen Olivenkranz.",
     "difficulty": "hard",
     "source": "JSON_IMPORT",
     "tags": [
-      "Fake oder No Fake",
+      "Olympia",
       "Antikes Griechenland",
-      "Olympia"
+      "Sportgeschichte",
+      "Antike"
     ],
+    "phoneJokerHint": "Die Olympischen Spiele waren streng religiöse Feste zu Ehren von Zeus – und ganz ähnlich gab es dort eben auch ein eigenes Sportfest zu Ehren seiner mächtigen Ehefrau, der Göttin Hera!",
+    "quickAnswer": "Eigene Wettkämpfe (Heräen)",
+    "quickHint": "Die Frauen-Wettkämpfe waren nach der Ehefrau des Göttervaters Zeus benannt.",
+    "trueFalseStatement": "Obwohl Frauen bei den antiken Olympischen Spielen der Männer nicht antreten durften, gab es in Olympia mit den Heräen alle vier Jahre eigene Laufwettkämpfe für unverheiratete Frauen.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Fake – im antiken Olympia gab es überhaupt keine Laufwettbewerbe",
-      "Fake – Frauen stellten die Hälfte aller olympischen Läufer",
-      "No Fake – allerdings gab es für Frauen eigene Wettkämpfe zu Ehren der Göttin Hera (die Heräen)",
-      "Fake – Männer und Frauen traten immer in gemischten Teams an"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "gesch-024",
-    "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Welches Bauwerk schützte das Römische Reich über Hunderte Kilometer auch quer durch Süddeutschland als befestigte Grenze?",
-    "explanation": "Der Limes bestand aus Palisaden, Wällen, Gräben, hunderten Wachtürmen und Kastellen – er war aber nicht nur eine Militärgrenze, sondern auch ein kontrollierter Handelsweg mit den Germanen.",
-    "difficulty": "hard",
-    "source": "JSON_IMPORT",
-    "tags": [
-      "Antike",
-      "Römer",
-      "Deutschland"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "Der Obergermanisch-Raetische Limes",
-      "Die Chinesische Mauer",
-      "Die Akropolis",
-      "Der Hadrianswall in Schottland"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "gesch-025",
-    "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Welcher amerikanische Bürgerrechtler hielt 1963 in Washington seine weltberühmte Rede „I Have a Dream“ für Gleichberechtigung ohne Rassismus?",
-    "explanation": "Martin Luther King Jr. kämpfte strikt gewaltfrei gegen die Rassentrennung in den USA und erhielt dafür 1964 den Friedensnobelpreis.",
-    "difficulty": "easy",
-    "source": "JSON_IMPORT",
-    "tags": [
-      "Persönlichkeiten",
-      "Zeitgeschichte",
-      "Gesellschaft"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "Martin Luther King Jr.",
-      "Nelson Mandela",
-      "Mahatma Gandhi",
-      "Abraham Lincoln"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "gesch-026",
-    "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Warum trugen Handwerker auf ihrer mehrjährigen Wanderschaft („Walz“) nach der Lehrzeit im Mittelalter oft ein Wanderbuch mit Stempeln bei sich?",
-    "explanation": "Gesellen auf der Walz sammelten Erfahrungen in ganz Europa und brachten neues Fachwissen zurück. Bis heute kann man Zimmerleute in traditioneller Kluft auf der Walz begegnen!",
-    "difficulty": "hard",
-    "source": "JSON_IMPORT",
-    "tags": [
-      "Mittelalter",
-      "Zünfte",
-      "Alltag"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "Weil normale Briefe im Mittelalter verboten waren",
-      "Um damit Eintritt in Theater zu bekommen",
-      "Um die Größe ihrer Zunft-Steuer zu berechnen",
-      "Als Nachweis dafür, bei welchen Meistern und in welchen Städten sie neue Techniken gelernt hatten"
+      "Sie durften nur bei den leichteren Laufdisziplinen gemeinsam mit Männern starten",
+      "Sie waren im Stadion verboten, lenkten aber bei den Pferderennen selbst die Streitwagen",
+      "Sie traten verkleidet an, was von den Kampfrichtern stillschweigend geduldet wurde",
+      "Sie hatten alle vier Jahre eigene Wettläufe zu Ehren der Göttin Hera – die Heräen"
     ],
     "correctIndex": 3
   },
   {
-    "id": "gesch-027",
+    "id": "gesch-024",
     "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Schätzfrage: In welchem Jahr vor Christus fanden laut Überlieferung die allerersten Olympischen Spiele der Antike im griechischen Olympia statt?",
-    "explanation": "Die ersten überlieferten Olympischen Spiele der Antike fanden 776 v. Chr. statt – damals gab es nur eine einzige Disziplin: den Stadionlauf über etwa 192 Meter!",
+    "question": "Mitten durch Deutschland zogen die alten Römer vor fast 2000 Jahren eine gewaltige, rund 550 Kilometer lange Grenzanlage mit hunderten Wachtürmen, Holzpalisaden, Mauern und Kastellen. Wie heißt dieses berühmte UNESCO-Welterbe?",
+    "explanation": "Der Obergermanisch-Raetische Limes verlief vom Rhein bei Rheinbrohl bis an die Donau bei Regensburg. Er war nicht nur ein Schutzwall gegen Angriffe, sondern auch eine streng bewachte Zoll- und Handelsgrenze zwischen Römern und Germanen!",
     "difficulty": "hard",
     "source": "JSON_IMPORT",
     "tags": [
-      "Antikes Griechenland",
-      "Olympia",
-      "Schätzen"
-    ],
-    "type": "ESTIMATION",
-    "unit": "v. Chr.",
-    "minRange": 200,
-    "maxRange": 1500,
-    "correctValue": 776,
-    "tolerancePercent": 15
-  },
-  {
-    "id": "gesch-028",
-    "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Schätzfrage: In welchem Jahr trat das deutsche Grundgesetz in Kraft und wurde damit die Bundesrepublik Deutschland gegründet?",
-    "explanation": "Am 23. Mai 1949 wurde das Grundgesetz in Bonn feierlich verkündet – vier Jahre nach dem Ende des Zweiten Weltkriegs.",
-    "difficulty": "medium",
-    "source": "JSON_IMPORT",
-    "tags": [
+      "Limes",
+      "Römer",
       "Deutschland",
-      "Demokratie",
-      "Zeitgeschichte",
-      "Schätzen"
+      "Antike"
     ],
-    "type": "ESTIMATION",
-    "unit": "Jahr",
-    "minRange": 1900,
-    "maxRange": 2000,
-    "correctValue": 1949,
-    "tolerancePercent": 1
-  },
-  {
-    "id": "gesch-029",
-    "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Schätzfrage: Wie viele Meter hoch war die gewaltige Cheops-Pyramide im Alten Ägypten ursprünglich (direkt nach ihrer Fertigstellung)?",
-    "explanation": "Die Cheops-Pyramide war ursprünglich fast 147 Meter hoch (heute rund 139 Meter, weil die Spitze fehlt) und blieb fast 4.000 Jahre lang das höchste Bauwerk der gesamten Menschheit!",
-    "difficulty": "medium",
-    "source": "JSON_IMPORT",
-    "tags": [
-      "Antike",
-      "Ägypten",
-      "Bauwerke",
-      "Schätzen"
-    ],
-    "type": "ESTIMATION",
-    "unit": "m",
-    "minRange": 50,
-    "maxRange": 300,
-    "correctValue": 147,
-    "tolerancePercent": 15
-  },
-  {
-    "id": "ai-kultur-film-105",
-    "category": "KULTUR_MEDIEN",
-    "question": "Warum nutzen Filmstudios für Spezialeffekte heute meistens ausgerechnet eine knallgrüne Wand – den sogenannten Greenscreen – statt einer roten oder gelben Wand?",
-    "explanation": "In menschlicher Haut und Haaren kommen kaum knallgrüne Farbtöne vor, sodass der Computer den Hintergrund sauber von den Schauspielern trennen kann. Außerdem reagieren die Sensoren moderner Digitalkameras besonders empfindlich auf grünes Licht.",
-    "difficulty": "medium",
-    "source": "AI_GENERATED",
-    "tags": [
-      "Film",
-      "Medien",
-      "Spezialeffekte",
-      "Kameratechnik"
-    ],
+    "phoneJokerHint": "Ausschluss-Check aus dem Studio: Der Hadrianswall und der Antoninuswall stehen ganz weit oben in Großbritannien, und das Danewerk liegt im hohen Norden bei Schleswig – gesucht ist das lateinische Wort für ‚Grenze‘!",
+    "quickAnswer": "Der Limes",
+    "quickHint": "Das gesuchte lateinische Wort bedeutete ursprünglich ‚Grenzweg‘ oder ‚Schneise‘.",
+    "trueFalseStatement": "Der Hadrianswall war die über 500 Kilometer lange römische Grenzbefestigung quer durch Süddeutschland zwischen Rhein und Donau.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Weil menschliche Haut kaum reine Grüntöne enthält und Digitalkameras Grün besonders scharf erfassen.",
-      "Weil grünes Licht im Filmstudio keine Schatten auf den Boden wirft.",
-      "Weil Schauspieler vor grünen Wänden ihren Text nachweislich schneller auswendig lernen.",
-      "Weil Computerprogramme aus technischen Gründen nur grüne Pixel entfernen können."
+      "Der Hadrianswall",
+      "Der Obergermanisch-Raetische Limes",
+      "Der Antoninuswall",
+      "Das Danewerk"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "gesch-025",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Vor über 250.000 Menschen rief er im August 1963 in Washington die weltberühmten Worte „I Have a Dream“ – ein Traum von einer Welt ohne Rassismus und Ausgrenzung. Welcher US-Bürgerrechtler hielt diese legendäre Rede?",
+    "explanation": "Martin Luther King Jr. kämpfte strikt gewaltfrei gegen die Rassentrennung in den USA, bei der Schwarze Menschen etwa im Bus hinten sitzen und getrennte Schulen besuchen mussten. Für seinen mutigen Einsatz erhielt er 1964 als damals jüngster Preisträger den Friedensnobelpreis!",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Bürgerrechte",
+      "Persönlichkeiten",
+      "Zeitgeschichte",
+      "Gesellschaft"
+    ],
+    "phoneJokerHint": "Alle vier haben Weltgeschichte für Freiheit geschrieben, aber schau auf Ort und Zeit: Gandhi kämpfte in Indien, Mandela in Südafrika und Lincoln lebte schon 100 Jahre früher – bleibt der große US-Bürgerrechtler der 1960er-Jahre!",
+    "quickAnswer": "Martin Luther King Jr.",
+    "quickHint": "Sein Vor- und Mittelname erinnert an den deutschen Reformator, und sein Nachname bedeutet auf Englisch ‚König‘.",
+    "trueFalseStatement": "Martin Luther King Jr. hielt seine weltberühmte Rede ‚I Have a Dream‘ 1963 in Washington und erhielt ein Jahr später den Friedensnobelpreis.",
+    "trueFalseIsTrue": true,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Nelson Mandela",
+      "Mahatma Gandhi",
+      "Martin Luther King Jr.",
+      "Abraham Lincoln"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "gesch-026",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Bis heute begegnet man manchmal Zimmerleuten in schwarzer Kluft und mit breitem Hut auf der sogenannten „Walz“ – ihrer traditionellen dreijährigen Wanderschaft nach der Ausbildung. Wofür führen sie dabei ein gestempeltes Wanderbuch mit sich?",
+    "explanation": "Das Wanderbuch ist gewissermaßen der Lebenslauf und Reisepass der Handwerksgesellen: Darin bestätigen Bürgermeister und Meister mit Stempeln, in welchen Städten und Betrieben die Gesellen gearbeitet und neue Techniken gelernt haben. Außerdem belegt es, dass sie ehrlich und zuverlässig unterwegs sind!",
+    "difficulty": "hard",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Walz",
+      "Handwerk",
+      "Tradition",
+      "Geschichte"
+    ],
+    "phoneJokerHint": "Stell dir vor, du kommst nach Monaten auf Reisen in einer fremden Stadt bei einem neuen Meister an und bittest um Arbeit – womit beweist du, wo du vorher warst und was du wirklich draufhast?",
+    "quickAnswer": "Nachweis über besuchte Meister",
+    "quickHint": "Man könnte dieses Heft mit Stempeln aus jeder Stadt fast als den historischen Vorläufer eines Lebenslaufs und Reisepasses bezeichnen.",
+    "trueFalseStatement": "Handwerksgesellen auf der Walz nutzen ihr Wanderbuch ausschließlich als geheime Bauanleitung für Dachstühle.",
+    "trueFalseIsTrue": false,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Als Nachweis über ihre besuchten Städte, Meister und erlernten Handwerkstechniken",
+      "Als offizielles Sammelheft für Rabatte auf Fähren, Züge und mittelalterliche Brücken",
+      "Als geheime Bauanleitung für Dachstühle, die niemals fremden Zünften gezeigt werden darf",
+      "Als Nachweis darüber, wie viele Jahre sie bereits in ihrer eigenen Heimatstadt gearbeitet haben"
     ],
     "correctIndex": 0
   },
   {
-    "id": "ai-kultur-klavier-107",
+    "id": "gesch-027",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Schätzfrage aus der Antike: In welchem Jahr vor Christus fanden laut Überlieferung die allerersten Olympischen Spiele im griechischen Olympia statt?",
+    "explanation": "Laut antiker Zeitrechnung starteten die allerersten Olympischen Spiele genau 776 v. Chr. – damals mit einer einzigen Disziplin: dem kurzen Stadionlauf über rund 192 Meter! Die Griechen fanden das Ereignis so wichtig, dass sie sogar ihre gesamte Zeitrechnung in vierjährigen ‚Olympiaden‘ danach ausrichteten.",
+    "difficulty": "hard",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Olympia",
+      "Antikes Griechenland",
+      "Antike",
+      "Schätzen"
+    ],
+    "phoneJokerHint": "Hier im Studio haben wir eine klassische Merkhilfe aus dem Geschichtsunterricht: ‚Sieben, sieben, sechs – da lief der erste Grieche weg!‘ Such also eine Zahl ziemlich genau zwischen 700 und 800 vor Christus.",
+    "type": "ESTIMATION",
+    "unit": "v. Chr.",
+    "minRange": 200,
+    "maxRange": 1600,
+    "correctValue": 776,
+    "tolerancePercent": 15,
+    "anchorHint": "Zum Vergleich: Die Stadt Rom wurde der Sage nach rund zwanzig Jahre später gegründet, etwa um 753 v. Chr."
+  },
+  {
+    "id": "gesch-028",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Schätzfrage zum deutschen Grundgesetz: Als am 23. Mai 1949 unsere Verfassung feierlich verkündet wurde, regelte sie Grundrechte, Bundestag, Bundesländer und Gerichte. Aus wie vielen Artikeln bestand das Grundgesetz ursprünglich?",
+    "explanation": "Das Grundgesetz umfasste bei seiner Verkündung am 23. Mai 1949 genau 146 Artikel – von Artikel 1 zur Menschenwürde bis Artikel 146 über seine Geltungsdauer. Später kamen durch Ergänzungen noch mehrere Artikel mit angehängten Buchstaben wie 16a oder 20a hinzu!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Grundgesetz",
+      "Deutschland",
+      "Demokratie",
+      "Schätzen"
+    ],
+    "phoneJokerHint": "Schätz das Grundgesetz nicht zu dünn, aber auch nicht wie ein dickes Lexikon ein: Es passt locker in ein kleines Taschenheft und liegt ziemlich genau in der Mitte zwischen 100 und 200 Artikeln!",
+    "type": "ESTIMATION",
+    "unit": "Artikel",
+    "minRange": 40,
+    "maxRange": 220,
+    "correctValue": 146,
+    "tolerancePercent": 15,
+    "anchorHint": "Zum Vergleich: Allein die Grundrechte am Anfang des Grundgesetzes machen die ersten 19 Artikel aus."
+  },
+  {
+    "id": "gesch-029",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Schätzfrage aus der Baugeschichte: Über zwei Millionen schwere Steinblöcke stapelten die alten Ägypter für die Große Pyramide von Gizeh aufeinander. Wie viele Meter hoch war die Cheops-Pyramide direkt nach ihrer Fertigstellung?",
+    "explanation": "Mit stolzen 147 Metern Höhe war die Cheops-Pyramide fast 4.000 Jahre lang das höchste von Menschen errichtete Bauwerk der Erde! Heute misst sie durch Erosion und die fehlende Spitze noch rund 139 Meter – fast halb so hoch wie der Pariser Eiffelturm.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Ägypten",
+      "Antike",
+      "Bauwerke",
+      "Schätzen"
+    ],
+    "phoneJokerHint": "Kleiner Größen-Check aus dem Studio: Stell dir den 161 Meter hohen Turm des Ulmer Münsters oder den 157 Meter hohen Kölner Dom vor – die fertige Cheops-Pyramide reichte damals ganz knapp darunter!",
+    "type": "ESTIMATION",
+    "unit": "m",
+    "minRange": 50,
+    "maxRange": 320,
+    "correctValue": 147,
+    "tolerancePercent": 15,
+    "anchorHint": "Zum Vergleich: Der Pariser Eiffelturm ist bis zur Antennenspitze rund 330 Meter hoch – mehr als doppelt so hoch wie die Pyramide."
+  },
+  {
+    "id": "ai-kultur-film-105",
     "category": "KULTUR_MEDIEN",
-    "question": "Schätzfrage aus der Musikwelt: Wie viele Tasten (weiße und schwarze zusammen) hat ein klassisches, vollwertiges Klavier oder ein Konzertflügel?",
-    "explanation": "Ein Standardklavier hat genau 88 Tasten: 52 weiße und 36 schwarze. Dieser riesige Tonumfang reicht über mehr als sieben Oktaven und deckt fast alle Töne ab, die im Orchester vorkommen.",
+    "question": "Ob Superheldenflug durchs Weltall oder Wetterkarte im Fernsehen: Filmstudios stellen Schauspielerinnen und Schauspieler fast immer vor eine knallgrüne Wand – den Greenscreen. Warum wählen Profis ausgerechnet Grün statt Rot oder Gelb?",
+    "explanation": "In menschlicher Haut und Haaren kommen praktisch keine leuchtenden Grüntöne vor, weshalb der Computer Personen sauber vom Hintergrund trennen kann. Obendrein erfassen die Bildsensoren moderner Digitalkameras grünes Licht besonders lichtempfindlich und rauscharm!",
     "difficulty": "medium",
     "source": "AI_GENERATED",
     "tags": [
-      "Musik",
-      "Klavier",
-      "Schätzen",
-      "Instrumente"
+      "Film",
+      "Greenscreen",
+      "Medien",
+      "Kameratechnik"
     ],
+    "phoneJokerHint": "Überleg mal, was passieren würde, wenn die Wand hautfarben, gelb oder rötlich wäre: Sobald der Computer den Hintergrund löscht, würden plötzlich das Gesicht oder die Lippen der Schauspieler mit verschwinden!",
+    "quickAnswer": "Fehlt in Haut, kamerafreundlich",
+    "quickHint": "Schau dir mal deine eigene Hautfarbe genau an – welche Farbe kommt darin garantiert nicht vor?",
+    "trueFalseStatement": "Filmstudios nutzen häufig einen Greenscreen, weil menschliche Haut kaum reine Grüntöne enthält und Digitalkameras grünes Licht besonders sauber erfassen.",
+    "trueFalseIsTrue": true,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Weil grüne Wände im grellen Scheinwerferlicht überhaupt keine Schatten werfen",
+      "Weil Computerprogramme aus technischen Gründen nur grüne Pixel ersetzen können",
+      "Weil grünes Licht die Augen der Schauspieler vor starken Studio-Lampen schützt",
+      "Weil menschliche Haut kaum Grüntöne enthält und Kameras Grün sehr scharf erfassen"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "ai-kultur-klavier-107",
+    "category": "KULTUR_MEDIEN",
+    "question": "Schätzfrage aus der Musikwelt: Von tiefsten Bass-Tönen bis zu glockenhellen Höhen – wie viele Tasten (weiße und schwarze zusammengerechnet) hat ein klassisches Klavier oder ein großer Konzertflügel?",
+    "explanation": "Ein vollwertiges Klavier hat genau 88 Tasten: 52 weiße und 36 schwarze! Damit umfasst es mehr als sieben Oktaven – fast den kompletten Tonbereich eines ganzen Sinfonieorchesters.",
+    "difficulty": "medium",
+    "source": "AI_GENERATED",
+    "tags": [
+      "Klavier",
+      "Musik",
+      "Instrumente",
+      "Schätzen"
+    ],
+    "phoneJokerHint": "Rechne mal mit den Fingern im Kopf: Sieben ganze Oktaven à 12 Tasten sind schon 84 Tasten – plus noch ein paar einzelne Extratasten ganz links und rechts ergibt das eine super markante Schnapszahl!",
     "type": "ESTIMATION",
     "unit": "Tasten",
-    "minRange": 40,
-    "maxRange": 110,
+    "minRange": 36,
+    "maxRange": 112,
     "correctValue": 88,
-    "tolerancePercent": 12
+    "tolerancePercent": 12,
+    "anchorHint": "Zum Vergleich: Eine einzelne Oktave auf dem Klavier besteht aus 12 Tasten (7 weißen und 5 schwarzen), und ein Klavier hat gut sieben solcher Oktaven."
   },
   {
     "id": "ai-kultur-musik-106",
     "category": "KULTUR_MEDIEN",
-    "question": "Wenn ein großes Orchester vor einem Konzert alle Instrumente aufeinander einstimmt, gibt meistens ein ganz bestimmtes Holzblasinstrument den Ton an. Welches ist es?",
-    "explanation": "Die Oboe hat einen sehr klaren, durchdringenden Klang und lässt sich selbst kaum umstimmen. Deshalb spielt sie das berühmte Kammerton-A, nach dem sich alle anderen Musikerinnen und Musiker im Orchester richten.",
+    "question": "Kurz bevor ein großes Sinfonieorchester sein Konzert beginnt, wird es im Saal mucksmäuschenstill – und ein einziges Holzblasinstrument spielt das berühmte Kammerton-A, nach dem sich alle anderen stimmen. Welches Instrument hat diese Chefrolle?",
+    "explanation": "Die Oboe besitzt einen besonders klaren, obertonreichen Klang, der in einem vollen Saal überall gut hörbar ist – und sie lässt sich selbst kaum umstimmen. Deshalb richten sich Violinen, Celli und alle anderen Instrumente genau nach dem A der Oboe!",
     "difficulty": "easy",
     "source": "AI_GENERATED",
     "tags": [
-      "Musik",
       "Orchester",
+      "Musik",
       "Instrumente",
-      "Kultur"
+      "Klassik"
     ],
+    "phoneJokerHint": "Kleiner Tipp aus dem Musikraum: Das Fagott klingt viel zu tief, und Querflöten oder Klarinetten kann man leicht nachstimmen – gesucht ist das schmale Doppelrohrblatt-Instrument mit dem super kurzen Namen!",
+    "quickAnswer": "Die Oboe",
+    "quickHint": "Der Name dieses Holzblasinstruments ist nur vier Buchstaben lang und enthält zweimal denselben Vokal.",
+    "trueFalseStatement": "Vor einem Konzert gibt im Sinfonieorchester traditionell die Querflöte den Kammerton A zum Stimmen aller Instrumente an.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
       "Die Querflöte",
       "Die Oboe",
-      "Das Fagott",
-      "Die Blockflöte"
+      "Die Klarinette",
+      "Das Fagott"
     ],
     "correctIndex": 1
   },
   {
     "id": "kultur-001",
     "category": "KULTUR_MEDIEN",
-    "question": "Wie nennt man in der Musik das Zeichen am Anfang einer Notenzeile, das festlegt, wie hoch oder tief die Noten klingen?",
-    "explanation": "Der bekannteste ist der Violinschlüssel (G-Schlüssel): Er zeigt genau an, auf welcher Linie der Ton G liegt.",
+    "question": "Ganz links am Anfang jeder Notenzeile steht ein geschwungenes Symbol – ohne dieses Zeichen wüsste niemand, welche Tonhöhe die Punkte auf den fünf Linien eigentlich bedeuten. Wie heißt dieses Musikzeichen?",
+    "explanation": "Der Notenschlüssel ‚schließt‘ die Noten erst auf! Der berühmteste ist der Violinschlüssel (G-Schlüssel), dessen Kringel exakt die zweite Linie von unten markiert – dort liegt der Ton G.",
     "difficulty": "easy",
     "source": "BUNDLED_OFFLINE",
     "tags": [
+      "Notenlehre",
       "Musik",
-      "Noten"
+      "Symbole",
+      "Kultur"
     ],
+    "phoneJokerHint": "Schau mal auf das Bild im Namen: Ohne das richtige Werkzeug bleiben die Noten wie hinter einer verschlossenen Tür – mit Violin- oder Bass-Variante ‚schließt‘ du die Tonhöhen auf!",
+    "quickAnswer": "Notenschlüssel",
+    "quickHint": "Das Wort klingt so, als würde man damit die geheimen Töne einer Melodie erst ‚aufschließen‘.",
+    "trueFalseStatement": "Der Violinschlüssel am Anfang einer Notenzeile wird auch G-Schlüssel genannt, weil er genau die Linie für den Ton G festlegt.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
       "Taktstrich",
+      "Vorzeichen",
       "Notenschlüssel",
-      "Pausenzeichen",
-      "Klangbogen"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "kultur-002",
-    "category": "KULTUR_MEDIEN",
-    "question": "Welcher deutsche Schriftsteller schrieb die weltberühmten Bücher „Momo“ und „Die unendliche Geschichte“?",
-    "explanation": "Michael Ende erschuf mit „Momo“ und „Die unendliche Geschichte“ zwei echte Klassiker, die in über 40 Sprachen übersetzt wurden.",
-    "difficulty": "medium",
-    "source": "BUNDLED_OFFLINE",
-    "tags": [
-      "Literatur",
-      "Bücher"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "Erich Kästner",
-      "Cornelia Funke",
-      "Otfried Preußler",
-      "Michael Ende"
-    ],
-    "correctIndex": 3
-  },
-  {
-    "id": "kultur-003",
-    "category": "KULTUR_MEDIEN",
-    "question": "Du siehst in einem Video eine sensationelle Nachricht, die fast zu verrückt klingt. Was ist der beste erste Schritt für einen Faktencheck?",
-    "explanation": "Viele Likes sind kein Beweis für Wahrheit. Ein guter Faktencheck prüft immer die Originalquelle, das Datum und mindestens eine zweite seriöse Nachrichtenseite.",
-    "difficulty": "easy",
-    "source": "BUNDLED_OFFLINE",
-    "tags": [
-      "Medienkompetenz",
-      "Faktencheck"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "Prüfen, ob unabhängige, seriöse Quellen dasselbe berichten",
-      "Das Video sofort weiterleiten, bevor es gelöscht wird",
-      "Nur auf die Anzahl der Likes und Herzen achten",
-      "Ausschließlich die Überschrift lesen"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "kultur-004",
-    "category": "KULTUR_MEDIEN",
-    "question": "Welcher berühmte Maler schuf das weltbekannte Gemälde „Sternennacht“ mit wirbelndem Nachthimmel über einem Dorf?",
-    "explanation": "Vincent van Gogh malte „Sternennacht“ im Jahr 1889 in Südfrankreich mit seinen typischen kräftigen, geschwungenen Pinselstrichen.",
-    "difficulty": "medium",
-    "source": "BUNDLED_OFFLINE",
-    "tags": [
-      "Kunst",
-      "Malerei"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "Leonardo da Vinci",
-      "Pablo Picasso",
-      "Vincent van Gogh",
-      "Albrecht Dürer"
+      "Haltebogen"
     ],
     "correctIndex": 2
   },
   {
-    "id": "kultur-005",
+    "id": "kultur-002",
     "category": "KULTUR_MEDIEN",
-    "question": "Welcher berühmte Komponist schrieb seine gewaltige 9. Sinfonie („Freude, schöner Götterfunken“), obwohl er da schon fast vollständig taub war?",
-    "explanation": "Beethoven hörte die Musik so präzise in seinem Kopf, dass er selbst als gehörloser Komponist eines der berühmtesten Werke der Musikgeschichte schrieb – heute die Europahymne!",
+    "question": "Ein Mädchen, das gestohlene Zeit zurückerobert, und ein Junge, der auf einem Glücksdrachen das Land Phantásien rettet: Welcher deutsche Schriftsteller erfand sowohl „Momo“ als auch „Die unendliche Geschichte“?",
+    "explanation": "Michael Ende erschuf mit ‚Momo‘ und ‚Die unendliche Geschichte‘ zwei der berühmtesten Fantasy-Klassiker der Weltliteratur, die in über 45 Sprachen übersetzt wurden! Auch ‚Jim Knopf und Lukas der Lokomotivführer‘ stammt aus seiner Feder.",
     "difficulty": "medium",
     "source": "BUNDLED_OFFLINE",
     "tags": [
-      "Musik",
-      "Klassik"
+      "Literatur",
+      "Kinderbücher",
+      "Autoren",
+      "Kultur"
     ],
+    "phoneJokerHint": "Geniale Eselsbrücke aus dem Studio: Schau dir den Titel ‚Die unendliche Geschichte‘ an – und dann den Nachnamen des Autors! Erich Kästner schrieb ‚Emil und die Detektive‘, Cornelia Funke ‚Tintenherz‘ und Preußler ‚Krabat‘.",
+    "quickAnswer": "Michael Ende",
+    "quickHint": "Witziger Zufall: Der Nachname dieses Autors ist genau das Gegenteil von ‚unendlich‘!",
+    "trueFalseStatement": "Der weltbekannte Roman ‚Die unendliche Geschichte‘ wurde von dem Kinderbuchautor Otfried Preußler geschrieben.",
+    "trueFalseIsTrue": false,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Michael Ende",
+      "Cornelia Funke",
+      "Otfried Preußler",
+      "Erich Kästner"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "kultur-003",
+    "category": "KULTUR_MEDIEN",
+    "question": "In deinem Feed poppt ein virales Kurzvideo mit einer unfassbaren Eilmeldung auf – Hunderttausende haben es schon gelikt! Was ist der zuverlässigste erste Schritt für einen echten Faktencheck?",
+    "explanation": "Likes, Klicks und sogar täuschend echte Kommentare lassen sich leicht fälschen oder durch Bots hochtreiben. Ein guter Faktencheck schaut immer nach der Originalquelle, dem Datum und prüft, ob unabhängige, seriöse Medien denselben Vorfall bestätigen!",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Medienkompetenz",
+      "Faktencheck",
+      "Fake News",
+      "Internet"
+    ],
+    "phoneJokerHint": "Vorsicht vor Fake-News-Tricks! Follower, Kommentare und sogar blaue Häkchen kann man heute kaufen – frag dich immer, ob auch echte Nachrichtenredaktionen oder seriöse Fachstellen darüber berichten!",
+    "quickAnswer": "Unabhängige Quellen prüfen",
+    "quickHint": "Eine einzelne Internet-Seite oder tausende Likes beweisen noch gar nichts – man braucht eine zweite, vertrauenswürdige Bestätigung.",
+    "trueFalseStatement": "Ein zuverlässiger Faktencheck bei viralen Internet-Meldungen besteht darin, zu prüfen, ob unabhängige und seriöse Quellen denselben Sachverhalt berichten.",
+    "trueFalseIsTrue": true,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "In den Kommentaren nachschauen, ob andere Nutzer die Nachricht bestätigen",
+      "Prüfen, ob der Account sehr viele Follower und ein blaues Häkchen besitzt",
+      "Das Video erst einmal abwarten, ob es nach einer Stunde gelöscht wird",
+      "Überprüfen, ob unabhängige, seriöse Nachrichtenquellen dasselbe berichten"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "kultur-004",
+    "category": "KULTUR_MEDIEN",
+    "question": "Leuchtend gelbe Sterne wirbeln wie gigantische Strudel über einem schlafenden Dorf mit dunkler Zypresse: Welcher berühmte niederländische Maler erschuf im Jahr 1889 das weltbekannte Gemälde „Sternennacht“?",
+    "explanation": "Vincent van Gogh malte ‚Sternennacht‘ aus dem Fenster einer Nervenheilanstalt in Südfrankreich mit seinen unverwechselbaren, dick aufgetragenen Pinselstrichen. Zu seinen Lebzeiten verkaufte er kaum ein einziges Gemälde – heute gehört das Bild zu den berühmtesten Kunstwerken der Welt!",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Malerei",
+      "Kunstgeschichte",
+      "Künstler",
+      "Kultur"
+    ],
+    "phoneJokerHint": "Länder-Check aus dem Studio: Leonardo da Vinci war Italiener (Mona Lisa), Picasso Spanier und Monet Franzose – gesucht ist der niederländische Meister der Sonnenblumen!",
+    "quickAnswer": "Vincent van Gogh",
+    "quickHint": "Derselbe niederländische Künstler malte auch die weltberühmten gelben ‚Sonnenblumen‘.",
+    "trueFalseStatement": "Das weltberühmte Gemälde ‚Sternennacht‘ mit dem wirbelnden Nachthimmel wurde von dem spanischen Künstler Pablo Picasso gemalt.",
+    "trueFalseIsTrue": false,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Pablo Picasso",
+      "Vincent van Gogh",
+      "Leonardo da Vinci",
+      "Claude Monet"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "kultur-005",
+    "category": "KULTUR_MEDIEN",
+    "question": "Eine der berühmtesten Melodien der Welt – heute sogar die offizielle Europahymne – schrieb ihr Komponist ausgerechnet zu einer Zeit, als er fast vollständig gehörlos war! Wer komponierte die 9. Sinfonie mit der „Ode an die Freude“?",
+    "explanation": "Ludwig van Beethoven hörte jedes einzelne Instrument so präzise in seinem Kopf, dass er trotz seiner Taubheit 1824 seine gewaltige 9. Sinfonie vollendete. Bei der Uraufführung in Wien musste ihn eine Sängerin sanft zum Publikum umdrehen, damit er den tosenden Applaus überhaupt sehen konnte!",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Beethoven",
+      "Klassik",
+      "Musik",
+      "Europa"
+    ],
+    "phoneJokerHint": "Denk an den berühmten Komponisten aus Bonn mit der wilden grauen Haarpracht! Mozart starb schon sehr jung, Vivaldi schrieb die ‚Vier Jahreszeiten‘ – aber nur einer der vier hörte am Ende seines Lebens fast nichts mehr!",
+    "quickAnswer": "Ludwig van Beethoven",
+    "quickHint": "Von diesem in Bonn geborenen Komponisten stammt auch das weltbekannte Klavierstück ‚Für Elise‘.",
+    "trueFalseStatement": "Ludwig van Beethoven war bei der Komposition seiner 9. Sinfonie mit der ‚Ode an die Freude‘ bereits nahezu vollständig gehörlos.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
       "Wolfgang Amadeus Mozart",
-      "Ludwig van Beethoven",
       "Johann Sebastian Bach",
+      "Ludwig van Beethoven",
       "Antonio Vivaldi"
     ],
-    "correctIndex": 1
+    "correctIndex": 2
   },
   {
     "id": "kultur-006",
