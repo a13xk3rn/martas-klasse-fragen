@@ -3264,20 +3264,26 @@
   {
     "id": "exp-018",
     "category": "NATUR_EXPERIMENTE",
-    "question": "Welches Tier hält im Winter in Deutschland einen echten, tiefen Winterschlaf, bei dem Körpertemperatur und Herzschlag extrem stark absinken?",
-    "explanation": "Igel (wie auch Siebenschläfer und Murmeltiere) fahren ihren Körper im echten Winterschlaf auf etwa 5 Grad herunter. Eichhörnchen halten dagegen nur Winterruhe und wachen zwischendurch zum Fressen auf.",
+    "question": "Wenn draußen Eis und Schnee liegen, schalten manche Wildtiere ihren Körper fast komplett auf Energiesparmodus: Ihr Herz schlägt nur noch wenige Male pro Minute, und ihre Körpertemperatur sinkt auf etwa 5 Grad. Welches Tier hält in Deutschland diesen echten Winterschlaf?",
+    "explanation": "Igel fahren – genau wie Siebenschläfer, Haselmäuse und Murmeltiere – ihren gesamten Stoffwechsel im echten Winterschlaf extrem stark herunter! Eichhörnchen hingegen halten nur Winterruhe und wachen regelmäßig auf, um ihre versteckten Nüsse zu futtern.",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
-      "Biologie",
+      "Winterschlaf",
       "Tiere",
+      "Biologie",
       "Natur"
     ],
+    "phoneJokerHint": "Achtung, fiese Verwechslungsgefahr beim Eichhörnchen! Das sammelt ja extra Vorräte, um im Winter zwischendurch aufzuwachen und zu fressen – das gesuchte Tier hingegen frisst sich im Herbst nur ordentlich Speck an und schnarcht unter Laub durch!",
+    "quickAnswer": "Der Igel",
+    "quickHint": "Dieses kleine, stachelige Gartentier rollt sich im Herbst tief unter einem trockenen Laubhaufen zusammen.",
+    "trueFalseStatement": "Im Gegensatz zum Eichhörnchen, das nur Winterruhe hält, fällt der Igel im Winter in einen echten, tiefen Winterschlaf.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Das Reh",
       "Das Eichhörnchen",
       "Der Rotfuchs",
+      "Das Reh",
       "Der Igel"
     ],
     "correctIndex": 3
@@ -3285,484 +3291,603 @@
   {
     "id": "exp-019",
     "category": "NATUR_EXPERIMENTE",
-    "question": "Wie helfen Moore und gesunde Wälder ganz aktiv beim Klimaschutz?",
-    "explanation": "Obwohl Moore nur etwa 3 % der weltweiten Landfläche ausmachen, speichern nasse Moore ungefähr doppelt so viel Kohlenstoff wie alle Wälder der Erde zusammen – echte Klima-Helden!",
+    "question": "Obwohl Moore weltweit nur etwa drei Prozent der gesamten Landfläche ausmachen, gelten sie neben gesunden Wäldern als echte Superhelden im Klimaschutz. Was leisten nasse Moore für unser Klima?",
+    "explanation": "Im sauerstoffarmen, nassen Moorboden verrotten abgestorbene Pflanzen nicht vollständig, sondern werden zu Torf – so speichern Moore weltweit ungefähr doppelt so viel Kohlenstoff wie alle Wälder der Erde zusammen! Werden Moore trockengelegt, entweicht genau dieser Kohlenstoff als klimaschädliches CO2.",
     "difficulty": "hard",
     "source": "JSON_IMPORT",
     "tags": [
+      "Moore",
       "Klimaschutz",
-      "Natur",
+      "Ökosystem",
       "Umwelt"
     ],
+    "phoneJokerHint": "Stell dir ein nasses Moor wie eine riesige natürliche Tiefkühltruhe für alte Pflanzenreste vor: Solange das Wasser darin bleibt, ist das ganze klimaschädliche Treibhausgas sicher im Boden weggesperrt!",
+    "quickAnswer": "Speichern riesige Mengen Kohlenstoff",
+    "quickHint": "Unter der nassen Torfschicht bleiben abgestorbene Pflanzen Jahrtausende lang konserviert, statt zu verrotten und Treibhausgas freizusetzen.",
+    "trueFalseStatement": "Nasse Moore sind für den Klimaschutz kaum relevant, weil Wälder weltweit etwa zehnmal mehr Kohlenstoff speichern als alle Moore zusammen.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Sie erzeugen unter der Erde direkt elektrischen Strom",
-      "Sie spiegeln das gesamte Sonnenlicht wie große Spiegel zurück ins All",
-      "Sie ziehen Wolken an und stoppen jeden Wind",
-      "Sie speichern dauerhaft enorme Mengen Kohlenstoff, der sonst als CO2 in die Luft gelangt"
+      "Sie spiegeln über ihre Wasserflächen besonders viel Sonnenlicht direkt zurück ins All",
+      "Sie speichern dauerhaft enorme Mengen Kohlenstoff, der sonst als CO2 in die Luft gelangt",
+      "Sie wandeln in ihren feuchten Böden schädliches Methan blitzschnell in reinen Sauerstoff um",
+      "Sie filtern große Mengen Feinstaub aus den Wolken und verhindern damit heftige Stürme"
     ],
-    "correctIndex": 3
+    "correctIndex": 1
   },
   {
     "id": "exp-020",
     "category": "NATUR_EXPERIMENTE",
-    "question": "Schall-Experiment: Du spannst Frischhaltefolie straff über eine Schüssel, streust Salzkörner darauf und klatschst oder summst ganz laut direkt daneben (ohne die Schüssel zu berühren). Was passiert mit dem Salz?",
-    "explanation": "Schall besteht aus unsichtbaren Druckwellen in der Luft! Sie bringen die straffe Folie zum Mitschwingen – genau so funktioniert auch das Trommelfell in unserem Ohr.",
+    "question": "Studio-Experiment für unsichtbare Kräfte: Du spannst Frischhaltefolie trommelfest über eine Schüssel, streust ein paar feine Salzkörner darauf und summst oder klatschst ganz laut dicht daneben – ohne Schüssel oder Folie jemals zu berühren. Was passiert mit dem Salz?",
+    "explanation": "Schall besteht aus unsichtbaren Druckwellen, die durch die Luft wandern! Sie treffen auf die straffe Folie, versetzen sie in winzige Schwingungen und lassen die Salzkörner wild tanzen – exakt nach demselben Prinzip funktioniert das Trommelfell tief in deinem Ohr!",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
-      "Schall",
+      "Schallwellen",
+      "Akustik",
       "Physik",
       "Experiment"
     ],
+    "phoneJokerHint": "Denk mal an deinen eigenen Körper: In deinem Ohr sitzt genau so eine hauchdünne, straff gespannte Haut – das Trommelfell! Wenn meine Stimme aus dem Lautsprecher kommt, wackelt es los, und auf der Folie macht das Salz genau das sichtbar!",
+    "quickAnswer": "Salzkörner hüpfen und tanzen",
+    "quickHint": "Wenn du auf einem Konzert vor einem riesigen Lautsprecher stehst, kannst du den Bass sogar im Bauch spüren!",
+    "trueFalseStatement": "Schall breitet sich in der Luft über Druckwellen aus, die sogar eine straff über eine Schüssel gespannte Folie ohne direkte Berührung zum Mitschwingen bringen können.",
+    "trueFalseIsTrue": true,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Die Salzkörner beginnen auf der Folie zu hüpfen und zu tanzen",
-      "Gar nichts – Schall bewegt nur feste Gegenstände bei direkter Berührung",
-      "Das Salz schmilzt durch die Lautstärke",
-      "Die Folie reißt sofort in zwei Hälften"
+      "Die Salzkörner beginnen auf der vibrierenden Folie zu hüpfen und zu tanzen",
+      "Die Salzkörner bleiben komplett reglos liegen, weil Schallwellen Luft nicht bewegen",
+      "Die Salzkörner rutschen durch den Luftzug alle ruhig in eine einzige Ecke zusammen",
+      "Die Folie wölbt sich deutlich nach innen, aber die Salzkörner haften fest an ihr"
     ],
     "correctIndex": 0
   },
   {
     "id": "exp-021",
     "category": "NATUR_EXPERIMENTE",
-    "question": "Spiegel-Experiment: Du stellst zwei flache Handspiegel im rechten Winkel (90 Grad) wie ein offenes Buch aneinander und legst eine Spielfigur genau dazwischen. Wie viele Spiegelbilder der Figur siehst du insgesamt?",
-    "explanation": "Jeder der beiden Spiegel erzeugt ein direktes Bild – und genau in der Ecke spiegeln sich beide Spiegel noch einmal gegenseitig! Das ergibt 3 Spiegelbilder (und mit kleinerem Winkel werden es noch mehr, wie im Kaleidoskop).",
+    "question": "Studio-Experiment aus der Spiegelwelt: Du stellst zwei flache Handspiegel genau im rechten Winkel (90 Grad) wie ein halb geöffnetes Buch aneinander und stellst eine kleine Spielfigur exakt in die Mitte dazwischen. Wie viele Spiegelbilder der Figur kannst du insgesamt zählen?",
+    "explanation": "Jeder der beiden Spiegel zeigt natürlich ein direktes Spiegelbild der Figur – aber genau in der Knickstelle werfen sich beide Spiegel das Licht zusätzlich gegenseitig zu und erzeugen ein drittes Bild! Verkleinerst du den Winkel noch weiter, entstehen noch mehr Bilder, genau wie in einem Kaleidoskop.",
     "difficulty": "hard",
     "source": "JSON_IMPORT",
     "tags": [
-      "Licht",
       "Spiegel",
       "Optik",
+      "Licht",
       "Experiment"
     ],
+    "phoneJokerHint": "Achtung, nicht zu schnell bei ‚zwei Spiegeln = zwei Bildern‘ aufhören! Ein rechter Winkel teilt einen ganzen Kreis von 360 Grad in genau vier Viertel: In einem sitzt die echte Figur – wie viele Viertel bleiben für die Spiegelbilder übrig?",
+    "quickAnswer": "Genau 3 Spiegelbilder",
+    "quickHint": "Zähle die beiden direkten Spiegelbilder – und vergiss das zusätzliche Bild direkt in der Ecke zwischen den Spiegeln nicht!",
+    "trueFalseStatement": "Stellt man eine Figur zwischen zwei flache Spiegel, die genau im 90-Grad-Winkel aneinanderstehen, sieht man insgesamt nur zwei Spiegelbilder.",
+    "trueFalseIsTrue": false,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Nur genau 1 Spiegelbild",
+      "Genau 1 Spiegelbild",
       "Genau 2 Spiegelbilder",
       "Genau 3 Spiegelbilder",
-      "Unendlich viele Spiegelbilder"
+      "Genau 4 Spiegelbilder"
     ],
     "correctIndex": 2
   },
   {
     "id": "exp-022",
     "category": "NATUR_EXPERIMENTE",
-    "question": "Licht-Experiment: Du stellst einen kleinen Taschenspiegel schräg in eine Schüssel mit Wasser und leuchtest mit einer Taschenlampe ins Wasser auf den Spiegel, sodass der Strahl auf ein weißes Blatt fällt. Was erscheint auf dem Blatt?",
-    "explanation": "Der Wasserkeil über dem Spiegel wirkt wie ein Prisma! Er bricht die verschiedenen Farben des weißen Lichts unterschiedlich stark und fächert es in einen echten Mini-Regenbogen auf.",
+    "question": "Studio-Experiment mit Lichtzauber: Du stellst einen kleinen Taschenspiegel schräg in eine Schüssel voller Wasser und richtest im abgedunkelten Raum eine weiße Taschenlampe direkt unter die Wasseroberfläche auf den Spiegel, sodass das reflektierte Licht auf ein weißes Blatt fällt. Was erscheint auf dem Papier?",
+    "explanation": "Der schräge Wasserkeil zwischen Wasseroberfläche und Spiegel wirkt genau wie ein Glasprisma! Da weißes Licht aus allen Regenbogenfarben besteht und jede Farbe im Wasser etwas unterschiedlich stark gebrochen wird, fächert sich der Strahl zu einem leuchtenden Mini-Regenbogen auf!",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
-      "Licht",
-      "Spiegel",
+      "Regenbogen",
+      "Lichtbrechung",
       "Optik",
       "Experiment"
     ],
+    "phoneJokerHint": "Was brauchst du draußen am Himmel für das bunteste Wetter-Spektakel der Welt? Genau: weißes Sonnenlicht und Wasser! In der Schüssel baust du denselben optischen Trick einfach auf dem Studiotisch nach!",
+    "quickAnswer": "Ein kleiner Regenbogen",
+    "quickHint": "Weißes Licht enthält heimlich alle Farben – und Wasser bricht rotes Licht ein bisschen anders als blaues!",
+    "trueFalseStatement": "Mit einem schräg in Wasser gestellten Spiegel und einer weißen Taschenlampe lässt sich das Licht wie mit einem Prisma in einen kleinen Regenbogen aufspalten.",
+    "trueFalseIsTrue": true,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Nur reines grünes Licht",
-      "Ein schwarzer Schattenpunkt",
-      "Gar kein Licht, weil Wasser alles verschluckt",
-      "Ein kleiner Regenbogen aus bunten Spektralfarben"
+      "Ein kreisrunder, reinweißer Lichtfleck, der lediglich etwas dunkler wirkt",
+      "Ein gleichmäßig hellblauer Schimmer, weil Wasser alle warmen Farben filtert",
+      "Ein verzerrtes, doppelt so großes Spiegelbild der gesamten Taschenlampe",
+      "Ein kleiner Regenbogen aus leuchtenden, aufgefächerten Spektralfarben"
     ],
     "correctIndex": 3
   },
   {
     "id": "exp-023",
     "category": "NATUR_EXPERIMENTE",
-    "question": "Chemie-Experiment: Du füllst Essig in eine Flasche, gibst Backpulver in einen unaufgeblasenen Luftballon, stülpst ihn über den Flaschenhals und lässt das Pulver hineinrieseln. Was passiert?",
-    "explanation": "Die Säure im Essig reagiert mit dem Natron im Backpulver und setzt blitzschnell Kohlenstoffdioxid (CO2) frei – das Gas braucht viel mehr Platz und bläst den Ballon auf!",
+    "question": "Studio-Experiment aus dem Mini-Labor: In einer Glasflasche steht normaler Haushaltsessig, in einem leeren Luftballon stecken zwei Löffel Backpulver. Du stülpst den Ballon dicht über den Flaschenhals, hebst ihn an und lässt das Pulver in den Essig rieseln. Was passiert?",
+    "explanation": "Die Säure im Essig reagiert sofort chemisch mit dem Natron im Backpulver und erzeugt blitzschnell jede Menge Kohlenstoffdioxid (CO2)! Weil das entstehende Gas viel mehr Platz braucht als Flüssigkeit und Pulver, strömt es in den Ballon und bläst ihn wie von Geisterhand auf.",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
       "Chemie",
-      "Gase",
+      "Kohlenstoffdioxid",
+      "Reaktion",
       "Experiment"
     ],
+    "phoneJokerHint": "Überleg mal, wozu Backpulver in einem Kuchenteig überhaupt da ist: Es bildet winzige Gasbläschen, damit der Teig hochgeht! Und wohin will dieses ganze Gas wohl flüchten, wenn oben ein Luftballon draufsteckt?",
+    "quickAnswer": "Ballon bläst sich auf",
+    "quickHint": "Genau dieselbe chemische Reaktion sorgt im Backofen dafür, dass ein Rührkuchen schön luftig aufgeht!",
+    "trueFalseStatement": "Wenn man Essig und Backpulver in einer Flasche mischt, entsteht ein Unterdruck, der einen darüber gestülpten Luftballon tief in die Flasche hineinzieht.",
+    "trueFalseIsTrue": false,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Es schäumt kräftig und der Ballon bläst sich wie von Zauberhand auf",
-      "Die Flüssigkeit gefriert sofort zu Eis",
-      "Es passiert gar nichts, weil Essig Backpulver auflöst ohne Gas",
-      "Der Ballon zieht sich in die Flasche hinein"
+      "Das Pulver löst sich still am Boden auf, und der Ballon bleibt schlaff hängen",
+      "Es schäumt kräftig in der Flasche, und der Luftballon bläst sich von selbst auf",
+      "Die Mischung zieht die Luft an, sodass der Ballon tief in die Flasche gesaugt wird",
+      "Der Essig erwärmt sich stark, färbt sich milchig und dampft ohne den Ballon zu füllen"
     ],
-    "correctIndex": 0
+    "correctIndex": 1
   },
   {
     "id": "exp-024",
     "category": "NATUR_EXPERIMENTE",
-    "question": "Schall-Experiment: Du baust ein Bechertelefon aus zwei Joghurtbechern und einer langen Schnur. Wann hörst du die Stimme am anderen Ende am deutlichsten?",
-    "explanation": "Feste Körper leiten Schallschwingungen super weiter – aber nur, wenn die Schnur straff gespannt ist! Hängt sie durch oder fasst sie jemand an, werden die feinen Schwingungen sofort gedämpft.",
+    "question": "Studio-Experiment ganz ohne Handy-Empfang: Du bastelst ein klassisches Bechertelefon aus zwei leeren Joghurtbechern und einer fünf Meter langen Schnur. Unter welcher Bedingung hörst du die geflüsterte Nachricht am anderen Ende am klarsten?",
+    "explanation": "Deine Stimme bringt den Becherboden zum Vibrieren, und diese winzigen Schallschwingungen rasen über die Schnur zum anderen Becher! Das klappt aber nur, wenn die Schnur straff gespannt ist und frei in der Luft hängt – hängt sie durch oder fasst jemand sie an, werden die Schwingungen sofort abgebremst.",
     "difficulty": "easy",
     "source": "JSON_IMPORT",
     "tags": [
+      "Bechertelefon",
       "Schall",
       "Akustik",
       "Experiment"
     ],
+    "phoneJokerHint": "Vergleich die Schnur einfach mit einer Gitarrensaite: Wenn jemand in der Mitte den Finger drauflegt oder sie total schlabberig durchhängt, sind die feinen Schwingungen sofort weg – Spannung ist hier alles!",
+    "quickAnswer": "Bei straff gespannter Schnur",
+    "quickHint": "Denk an eine Gitarrensaite: Klingt sie besser, wenn sie schlaff durchhängt oder wenn sie richtig unter Spannung steht?",
+    "trueFalseStatement": "Ein Bechertelefon aus zwei Joghurtbechern und einer Schnur überträgt Sprache am deutlichsten, wenn die Schnur straff gespannt ist und nichts berührt.",
+    "trueFalseIsTrue": true,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Wenn die Schnur ganz straff gespannt ist und nirgends anstößt",
-      "Wenn die Schnur ganz locker auf dem Boden durchhängt",
-      "Wenn die Schnur komplett nass ist und locker liegt",
-      "Wenn du die Schnur in der Mitte mit der Hand festhältst"
+      "Wenn die Schnur straff gespannt ist und nirgendwo anstößt oder berührt wird",
+      "Wenn die Schnur locker im Bogen durchhängt, damit sie frei nachschwingen kann",
+      "Wenn die Schnur komplett angefeuchtet wird, weil Wasser Schall besser leitet",
+      "Wenn eine dritte Person die Schnur in der Mitte festhält, um sie zu stabilisieren"
     ],
     "correctIndex": 0
   },
   {
     "id": "exp-025",
     "category": "NATUR_EXPERIMENTE",
-    "question": "Luftdruck-Experiment: Du legst zwei leere Getränkedosen parallel im Abstand von etwa 2 Zentimetern auf den Tisch und pustest mit einem Strohhalm kräftig genau durch den Spalt zwischen ihnen. Was geschieht?",
-    "explanation": "Das ist der Bernoulli-Effekt! Schnell strömende Luft zwischen den Dosen hat einen niedrigeren Druck als die ruhige Luft außen – deshalb drückt die Außenluft beide Dosen zusammen. Nach demselben Prinzip entsteht Auftrieb am Flugzeugflügel und am Windrad!",
+    "question": "Studio-Experiment mit Überraschungs-Effekt: Zwei leere Getränkedosen liegen nebeneinander parallel auf dem Tisch – genau zwei Zentimeter voneinander entfernt. Jetzt pustest du mit einem Strohhalm kräftig genau durch den schmalen Spalt zwischen den beiden Dosen hindurch. Was passiert?",
+    "explanation": "Hier schlägt der berühmte Bernoulli-Effekt zu! Je schneller Luft strömt, desto geringer wird ihr Druck – im Spalt entsteht also Unterdruck, und die ruhige Außenluft drückt beide Dosen blitzschnell aufeinander zu! Genau nach diesem Prinzip entsteht übrigens auch der Auftrieb an Flugzeugflügeln.",
     "difficulty": "hard",
     "source": "JSON_IMPORT",
     "tags": [
+      "Bernoulli-Effekt",
       "Luftdruck",
       "Physik",
-      "Windkraft",
       "Experiment"
     ],
+    "phoneJokerHint": "Vorsicht, klassischer ‚Die beste Klasse‘-Aha-Moment! Das Bauchgefühl täuscht hier fast jeden: Wenn Luft blitzschnell durch einen engen Spalt saust, sinkt dort der Luftdruck – und plötzlich drückt es von außen stärker als von innen!",
+    "quickAnswer": "Dosen rollen aufeinander zu",
+    "quickHint": "Es passiert genau das Gegenteil von dem, was man aus dem Bauch heraus erwartet – schnell strömende Luft erzeugt Unterdruck!",
+    "trueFalseStatement": "Pustet man mit einem Strohhalm kräftig durch den schmalen Spalt zwischen zwei nebeneinanderliegenden leeren Dosen, treibt der Luftdruck sie weit auseinander.",
+    "trueFalseIsTrue": false,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Beide Dosen heben senkrecht in die Luft ab",
-      "Die Dosen rollen weit voneinander weg",
-      "Die Dosen rollen überraschenderweise aufeinander zu und stoßen zusammen",
-      "Nur die rechte Dose bewegt sich"
+      "Die beiden Dosen rollen durch den starken Luftstrahl weit voneinander weg",
+      "Beide Dosen bleiben wie festgenagelt liegen, weil der Luftstrom gerade durchfliegt",
+      "Die beiden Dosen rollen überraschenderweise aufeinander zu und klacken zusammen",
+      "Die Dosen heben durch den Luftstrom kurz ab und kippen beide nach hinten um"
     ],
     "correctIndex": 2
   },
   {
     "id": "exp-026",
     "category": "NATUR_EXPERIMENTE",
-    "question": "Klima-Experiment: Du stellst zwei baugleiche Gläser mit Thermometer in die Sonne – eines bleibt offen, das andere deckst du mit einer klaren Glasscheibe ab. Was zeigen die Thermometer nach 15 Minuten?",
-    "explanation": "Die Sonnenstrahlen dringen durch das Glas und erwärmen Boden und Luft darin. Die aufsteigende Wärme kann aber nicht entweichen – ein einfaches Modell dafür, wie ein Gewächshaus funktioniert.",
+    "question": "Studio-Experiment im Sonnenschein: Zwei exakt baugleiche Gläser mit je einem Thermometer stehen nebeneinander in der prallen Sonne – Glas A bleibt oben offen, Glas B deckst du mit einer klaren Glasscheibe ab. Was zeigen die beiden Thermometer nach 15 Minuten?",
+    "explanation": "Das Sonnenlicht dringt fast ungehindert durch die klare Glasscheibe und heizt den Boden und die Luft im Inneren auf. Im geschlossenen Glas B staut sich die erwärmte Luft und kann nicht nach oben entweichen – ein anschauliches Modell für ein echtes Gewächshaus!",
     "difficulty": "easy",
     "source": "JSON_IMPORT",
     "tags": [
-      "Klimaschutz",
       "Wärme",
+      "Gewächshaus",
+      "Klima",
       "Experiment"
     ],
+    "phoneJokerHint": "Denk einfach an ein Auto auf dem Supermarktparkplatz im Hochsommer oder an ein gläsernes Gewächshaus im Garten: Licht kommt super rein, aber die warme Luft kommt nicht mehr raus!",
+    "quickAnswer": "Abgedecktes Glas ist wärmer",
+    "quickHint": "Erinnere dich daran, wie unfassbar heiß es im Sommer in einem geparkten Auto mit geschlossenen Fenstern wird!",
+    "trueFalseStatement": "Stellt man zwei gleiche Gläser in die Sonne und deckt eines davon mit einer klaren Glasscheibe ab, erwärmt sich die Luft im abgedeckten Glas spürbar stärker.",
+    "trueFalseIsTrue": true,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Im abgedeckten Glas sinkt die Temperatur unter Zimmertemperatur",
-      "Beide Gläser bleiben exakt gleich warm",
-      "Das abgedeckte Glas ist spürbar wärmer – wie in einem Treibhaus",
-      "Das offene Glas ist deutlich wärmer"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "exp-027",
-    "category": "NATUR_EXPERIMENTE",
-    "question": "Trägheits-Experiment: Du legst eine glatte Spielkarte auf ein leeres Trinkglas, stellst eine 1-Euro-Münze genau in die Mitte der Karte und schnippst die Karte seitlich blitzschnell weg. Wo landet die Münze?",
-    "explanation": "Wegen ihrer Trägheit möchte die schwere Münze an ihrem Platz bleiben. Zieht oder schnippst du die glatte Karte schnell genug weg, reicht die Reibung nicht aus – und die Schwerkraft zieht die Münze geradewegs ins Glas!",
-    "difficulty": "medium",
-    "source": "JSON_IMPORT",
-    "tags": [
-      "Physik",
-      "Trägheit",
-      "Experiment"
-    ],
-    "type": "EXPERIMENT_PREDICTION",
-    "options": [
-      "Das Glas kippt immer um",
-      "Die Münze fällt senkrecht genau ins Glas hinein",
-      "Die Münze fliegt zusammen mit der Karte quer durchs Zimmer",
-      "Die Münze bleibt kurz in der Luft schweben"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "exp-028",
-    "category": "NATUR_EXPERIMENTE",
-    "question": "Alltags-Experiment: Du schneidest einen Apfel in zwei Hälften. Eine Hälfte beträufelst du sofort mit frischem Zitronensaft, die andere lässt du unbehandelt liegen. Was siehst du nach 30 Minuten?",
-    "explanation": "An der Luft reagiert Sauerstoff mit Enzymen im Apfel und färbt ihn braun (Oxidation). Das Vitamin C und die Säure im Zitronensaft bremsen diese Reaktion stark ab!",
-    "difficulty": "medium",
-    "source": "JSON_IMPORT",
-    "tags": [
-      "Chemie",
-      "Alltag",
-      "Experiment"
-    ],
-    "type": "EXPERIMENT_PREDICTION",
-    "options": [
-      "Die Hälfte mit Zitronensaft wird sofort pechschwarz",
-      "Beide Hälften verfärben sich exakt gleich stark braun",
-      "Die Hälfte mit Zitronensaft bleibt deutlich heller und frischer",
-      "Die unbehandelte Hälfte wird leuchtend grün"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "exp-029",
-    "category": "NATUR_EXPERIMENTE",
-    "question": "Schätzfrage: Welche Höchstgeschwindigkeit (in km/h) erreicht ein Gepard – das schnellste Landtier der Erde – bei einem kurzen Sprint ungefähr?",
-    "explanation": "Ein Gepard beschleunigt schneller als viele Sportwagen und schafft im kurzen Sprint bis zu 110 km/h (manche Messungen liegen zwischen 100 und 115 km/h) – allerdings nur für wenige hundert Meter!",
-    "difficulty": "easy",
-    "source": "JSON_IMPORT",
-    "tags": [
-      "Tiere",
-      "Rekorde",
-      "Schätzen"
-    ],
-    "type": "ESTIMATION",
-    "unit": "km/h",
-    "minRange": 40,
-    "maxRange": 180,
-    "correctValue": 110,
-    "tolerancePercent": 15
-  },
-  {
-    "id": "exp-030",
-    "category": "NATUR_EXPERIMENTE",
-    "question": "Schätzfrage zum Umweltschutz: Wie viele Jahre dauert es in der Natur ungefähr, bis eine weggeworfene Plastikflasche (PET) vollständig zersetzt ist?",
-    "explanation": "Eine PET-Flasche braucht schätzungsweise rund 450 Jahre, bis sie zerfallen ist – und selbst dann bleibt winziges Mikroplastik zurück. Pfandflaschen und Mehrweg helfen der Umwelt enorm!",
-    "difficulty": "medium",
-    "source": "JSON_IMPORT",
-    "tags": [
-      "Klimaschutz",
-      "Umwelt",
-      "Schätzen"
-    ],
-    "type": "ESTIMATION",
-    "unit": "Jahre",
-    "minRange": 50,
-    "maxRange": 1000,
-    "correctValue": 450,
-    "tolerancePercent": 20
-  },
-  {
-    "id": "ai-logik-308",
-    "category": "SCHAETZEN_LOGIK",
-    "question": "Mathe-Schätzfrage: Wie viele Minuten hat genau eine ganze Woche – von Montagmorgen 0:00 Uhr bis Sonntagabend 24:00 Uhr?",
-    "explanation": "Ein Tag hat 24 Stunden mal 60 Minuten, also genau 1.440 Minuten. Multipliziert mit 7 Tagen ergibt das exakt 10.080 Minuten pro Woche!",
-    "difficulty": "medium",
-    "source": "AI_GENERATED",
-    "tags": [
-      "Mathe",
-      "Zeit",
-      "Schätzen",
-      "Rechnen"
-    ],
-    "type": "ESTIMATION",
-    "unit": "Minuten",
-    "minRange": 3000,
-    "maxRange": 24000,
-    "correctValue": 10080,
-    "tolerancePercent": 15
-  },
-  {
-    "id": "ai-logik-309",
-    "category": "SCHAETZEN_LOGIK",
-    "question": "Logik-Knobler: Eine magische Seerose auf einem Teich verdoppelt jeden Tag ihre Fläche. Nach genau 20 Tagen ist der gesamte Teich komplett zugewachsen. An welchem Tag war genau die Hälfte des Teichs bedeckt?",
-    "explanation": "Da sich die Seerose jeden Tag verdoppelt, muss sie genau einen Tag vor dem 20. Tag halb so groß gewesen sein – also am 19. Tag! Solches exponentielles Wachstum überrascht unser Gehirn oft.",
-    "difficulty": "hard",
-    "source": "AI_GENERATED",
-    "tags": [
-      "Logik",
-      "Knobeln",
-      "Mathe",
-      "Wachstum"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "Am 10. Tag",
-      "Am 15. Tag",
-      "Am 18. Tag",
-      "Am 19. Tag"
-    ],
-    "correctIndex": 3
-  },
-  {
-    "id": "schaetz-001",
-    "category": "SCHAETZEN_LOGIK",
-    "question": "Schätzfrage: Wie viele Kilometer lang ist der Rhein von seiner Quelle in den Schweizer Alpen bis zur Mündung in die Nordsee ungefähr?",
-    "explanation": "Der Rhein ist rund 1.233 Kilometer lang und damit einer der längsten und verkehrsreichsten Flüsse Europas.",
-    "difficulty": "medium",
-    "source": "BUNDLED_OFFLINE",
-    "tags": [
-      "Geografie",
-      "Schätzen"
-    ],
-    "type": "ESTIMATION",
-    "unit": "km",
-    "minRange": 400,
-    "maxRange": 2500,
-    "correctValue": 1233,
-    "tolerancePercent": 15
-  },
-  {
-    "id": "schaetz-002",
-    "category": "SCHAETZEN_LOGIK",
-    "question": "Schätzfrage: Aus wie vielen Knochen besteht das Skelett eines erwachsenen Menschen ungefähr?",
-    "explanation": "Erwachsene haben rund 206 Knochen – Babys werden übrigens mit etwa 300 geboren, von denen viele beim Wachsen zusammenwachsen!",
-    "difficulty": "medium",
-    "source": "BUNDLED_OFFLINE",
-    "tags": [
-      "Mensch",
-      "Schätzen"
-    ],
-    "type": "ESTIMATION",
-    "unit": "Knochen",
-    "minRange": 50,
-    "maxRange": 450,
-    "correctValue": 206,
-    "tolerancePercent": 15
-  },
-  {
-    "id": "schaetz-003",
-    "category": "SCHAETZEN_LOGIK",
-    "question": "Schätzfrage: Wie hoch ist der Pariser Eiffelturm inklusive seiner Funkantenne auf der Spitze?",
-    "explanation": "Mit seiner modernen Antenne erreicht der Eiffelturm 330 Meter Höhe – im heißen Sommer dehnt sich das Eisen sogar um bis zu 15 Zentimeter aus!",
-    "difficulty": "easy",
-    "source": "BUNDLED_OFFLINE",
-    "tags": [
-      "Bauwerke",
-      "Schätzen"
-    ],
-    "type": "ESTIMATION",
-    "unit": "m",
-    "minRange": 100,
-    "maxRange": 600,
-    "correctValue": 330,
-    "tolerancePercent": 15
-  },
-  {
-    "id": "schaetz-004",
-    "category": "SCHAETZEN_LOGIK",
-    "question": "Logik-Knobelei: Welche Zahl setzt diese Reihe logisch fort? 2 – 6 – 12 – 20 – 30 – ?",
-    "explanation": "Die Abstände wachsen immer um 2: +4, +6, +8, +10 – als Nächstes kommt +12. Und 30 + 12 ergibt 42! (Oder 6 × 7 = 42.)",
-    "difficulty": "hard",
-    "source": "BUNDLED_OFFLINE",
-    "tags": [
-      "Logik",
-      "Mathe"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "36",
-      "38",
-      "40",
-      "42"
-    ],
-    "correctIndex": 3
-  },
-  {
-    "id": "schaetz-005",
-    "category": "SCHAETZEN_LOGIK",
-    "question": "Schätzfrage: Wie hoch ist die Zugspitze, der höchste Berg Deutschlands?",
-    "explanation": "Die Zugspitze im Wettersteingebirge misst exakt 2.962 Meter – knapp unter der magischen 3.000-Meter-Marke!",
-    "difficulty": "medium",
-    "source": "BUNDLED_OFFLINE",
-    "tags": [
-      "Deutschland",
-      "Geografie",
-      "Schätzen"
-    ],
-    "type": "ESTIMATION",
-    "unit": "m",
-    "minRange": 1500,
-    "maxRange": 4800,
-    "correctValue": 2962,
-    "tolerancePercent": 12
-  },
-  {
-    "id": "schaetz-006",
-    "category": "SCHAETZEN_LOGIK",
-    "question": "Schätzfrage: Wie viele Minuten hat ein kompletter Tag (24 Stunden)?",
-    "explanation": "24 Stunden × 60 Minuten ergeben genau 1.440 Minuten pro Tag (und sogar 86.400 Sekunden!).",
-    "difficulty": "easy",
-    "source": "BUNDLED_OFFLINE",
-    "tags": [
-      "Mathe",
-      "Zeit",
-      "Schätzen"
-    ],
-    "type": "ESTIMATION",
-    "unit": "Minuten",
-    "minRange": 500,
-    "maxRange": 3000,
-    "correctValue": 1440,
-    "tolerancePercent": 10
-  },
-  {
-    "id": "schaetz-007",
-    "category": "SCHAETZEN_LOGIK",
-    "question": "Schätzfrage: Wie hoch ist der Mount Everest, der höchste Berg der Erde, über dem Meeresspiegel?",
-    "explanation": "Der Mount Everest im Himalaya ist 8.849 Meter hoch – fast so hoch wie die Reiseflughöhe vieler Passagierflugzeuge!",
-    "difficulty": "medium",
-    "source": "BUNDLED_OFFLINE",
-    "tags": [
-      "Erdkunde",
-      "Rekorde",
-      "Schätzen"
-    ],
-    "type": "ESTIMATION",
-    "unit": "m",
-    "minRange": 5000,
-    "maxRange": 12000,
-    "correctValue": 8849,
-    "tolerancePercent": 10
-  },
-  {
-    "id": "schaetz-008",
-    "category": "SCHAETZEN_LOGIK",
-    "question": "Logik-Knobelei: In einem Wettlauf überholst du kurz vor dem Ziel die Person auf Platz 2. Auf welchem Platz befindest du dich jetzt?",
-    "explanation": "Wenn du die Person auf Platz 2 überholst, übernimmst du genau ihren zweiten Platz – die Person auf Platz 1 läuft noch vor dir!",
-    "difficulty": "easy",
-    "source": "BUNDLED_OFFLINE",
-    "tags": [
-      "Logik",
-      "Rätsel"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "Platz 1",
-      "Platz 2",
-      "Platz 3",
-      "Platz 4"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "schaetz-009",
-    "category": "SCHAETZEN_LOGIK",
-    "question": "Rechen-Knobelaufgabe: 5 Bäckerinnen backen in 5 Minuten zusammen 5 Brezeln. Wie viele Minuten brauchen 10 Bäckerinnen für 10 Brezeln?",
-    "explanation": "Jede einzelne Bäckerin braucht 5 Minuten für eine Brezel. Wenn 10 Bäckerinnen gleichzeitig arbeiten, sind alle 10 Brezeln ebenfalls nach 5 Minuten fertig!",
-    "difficulty": "medium",
-    "source": "BUNDLED_OFFLINE",
-    "tags": [
-      "Logik",
-      "Mathe"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "5 Minuten",
-      "10 Minuten",
-      "2 Minuten",
-      "25 Minuten"
+      "Im abgedeckten Glas B ist es deutlich wärmer als im offenen Glas A",
+      "Im offenen Glas A ist es deutlich wärmer, weil die Sonne direkt hineinscheint",
+      "Beide Thermometer zeigen dieselbe Temperatur, weil klares Glas keine Wärme erzeugt",
+      "Im abgedeckten Glas B bleibt es kühler, weil die Glasscheibe die Hitze abblockt"
     ],
     "correctIndex": 0
   },
   {
-    "id": "schaetz-010",
+    "id": "exp-027",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Studio-Experiment mit Blitzreflex: Auf einem leeren Trinkglas liegt flach eine glatte Spielkarte, und exakt in der Mitte der Karte liegt eine schwere 1-Euro-Münze. Jetzt schnippst du mit dem Finger ganz scharf und waagerecht gegen den Rand der Karte, sodass sie blitzschnell wegfliegt. Wo landet die Münze?",
+    "explanation": "Jeder Körper besitzt Trägheit – er will am liebsten genau dort bleiben, wo er gerade ist! Weil die glatte Karte so rasend schnell unter der Münze wegsaust, reicht die winzige Reibung nicht aus, um die schwere Münze mitzunehmen: Sie bleibt kurz in der Luft und fällt kerzengerade ins Glas!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Trägheit",
+      "Mechanik",
+      "Physik",
+      "Experiment"
+    ],
+    "phoneJokerHint": "Kennst du den legendären Zirkustrick mit der gedeckten Tafel, bei dem blitzschnell die Tischdecke unter Tellern und Gläsern weggezogen wird? Die schwere Münze ist einfach viel zu ‚träge‘, um so plötzlich mitzurennen!",
+    "quickAnswer": "Fällt senkrecht ins Glas",
+    "quickHint": "Es ist exakt dasselbe physikalische Gesetz wie beim berühmten Zaubertrick, bei dem eine Tischdecke unter schwerem Geschirr weggezogen wird!",
+    "trueFalseStatement": "Schnippst man eine glatte Spielkarte blitzschnell waagerecht unter einer schweren Münze auf einem Glas weg, fliegt die Münze durch die Reibung meistens genau so weit wie die Karte.",
+    "trueFalseIsTrue": false,
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Die Münze segelt zusammen mit der Spielkarte im hohen Bogen quer über den Tisch",
+      "Die Münze rutscht ein Stück mit der Karte mit und landet knapp neben dem Glas",
+      "Die Münze kippt auf den Glasrand und springt in die entgegengesetzte Richtung weg",
+      "Die Münze bleibt an ihrem Platz und fällt senkrecht geradewegs ins Glas hinein"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "exp-028",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Studio-Experiment aus der Küche: Du halbierst einen frisch gepflückten Apfel. Eine Schnittfläche beträufelst du sofort gründlich mit frischem Zitronensaft, die andere lässt du völlig unbehandelt auf dem Teller liegen. Was beobachtest du nach einer halben Stunde?",
+    "explanation": "Sobald der aufgeschnittene Apfel mit Luftsauerstoff in Kontakt kommt, sorgen Enzyme für eine chemische Reaktion (Oxidation), die das Fruchtfleisch braun färbt. Die Säure und das Vitamin C im Zitronensaft bremsen diese Reaktion stark ab – die behandelte Hälfte bleibt knackig hell!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Oxidation",
+      "Chemie",
+      "Alltag",
+      "Experiment"
+    ],
+    "phoneJokerHint": "Frag mal deine Oma oder denk an einen richtig guten Obstsalat: Warum kommt über frisch geschnittene Äpfel und Bananen fast immer sofort ein kleiner Spritzer Zitrone?",
+    "quickAnswer": "Zitronen-Hälfte bleibt hell",
+    "quickHint": "Genau diesen alten Küchentrick benutzen Köchinnen und Köche ständig, damit Obstsalat lange appetitlich aussieht!",
+    "trueFalseStatement": "Frischer Zitronensaft enthält Vitamin C und Säure, die das schnelle Braunwerden von aufgeschnittenen Äpfeln an der Luft deutlich verlangsamen.",
+    "trueFalseIsTrue": true,
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Die Hälfte mit Zitronensaft verfärbt sich wegen der starken Säure doppelt so schnell braun",
+      "Die Hälfte mit Zitronensaft bleibt deutlich heller und frischer als die unbehandelte Hälfte",
+      "Beide Hälften werden exakt gleich stark braun, nur die Zitronen-Hälfte schmeckt saurer",
+      "Die unbehandelte Hälfte trocknet komplett weiß aus, während die Zitronen-Hälfte grau wird"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "exp-029",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Schätzfrage aus der Savanne: Der Gepard ist das unangefochtene schnellste Landtier der Erde und beschleunigt schneller als viele Sportwagen. Welche Höchstgeschwindigkeit erreicht er bei einem kurzen Sprint ungefähr?",
+    "explanation": "Im kurzen Jagdsprint beschleunigt ein Gepard in rund drei Sekunden von null auf fast 100 km/h und erreicht Spitzenwerte von etwa 110 km/h (je nach Messung zwischen 100 und 115 km/h)! Diesen Wahnsinnsspeed hält er allerdings nur wenige hundert Meter durch, sonst überhitzt sein Körper.",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Gepard",
+      "Tierrekorde",
+      "Biologie",
+      "Schätzen"
+    ],
+    "phoneJokerHint": "Stell dir vor, ein Gepard rennt neben einem Auto auf der Landstraße her: Auf kurzen Strecken könnte er bei Tempo 100 tatsächlich noch ganz knapp zum Überholen ansetzen!",
+    "type": "ESTIMATION",
+    "unit": "km/h",
+    "minRange": 40,
+    "maxRange": 150,
+    "correctValue": 110,
+    "tolerancePercent": 15,
+    "anchorHint": "Zum Vergleich: Die schnellsten menschlichen 100-Meter-Sprinter erreichen kurzzeitig etwa 44 km/h, und auf deutschen Landstraßen gilt Tempo 100."
+  },
+  {
+    "id": "exp-030",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Schätzfrage zum Umweltschutz: Eine Bananenschale ist im Wald nach wenigen Wochen verschwunden – Plastik hingegen bleibt eine gefühlte Ewigkeit. Wie viele Jahre dauert es in der Natur schätzungsweise, bis eine weggeworfene PET-Plastikflasche vollständig zerfallen ist?",
+    "explanation": "Umweltexpertinnen und -experten schätzen die Zersetzungsdauer einer PET-Flasche in der Natur auf rund 450 Jahre! Selbst dann verschwindet der Kunststoff nicht spurlos, sondern zerfällt in winziges Mikroplastik – jeder Griff zur Mehrweg- oder Pfandflasche lohnt sich also riesig.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Umweltschutz",
+      "Plastik",
+      "Nachhaltigkeit",
+      "Schätzen"
+    ],
+    "phoneJokerHint": "Hätte jemand zur Zeit von Christoph Kolumbus um 1500 eine moderne PET-Flasche im Wald liegen gelassen, würde sie wahrscheinlich heute noch dort verrotten – denk an mehr als doppelt so lange wie eine Aludose!",
+    "type": "ESTIMATION",
+    "unit": "Jahre",
+    "minRange": 50,
+    "maxRange": 1200,
+    "correctValue": 450,
+    "tolerancePercent": 20,
+    "anchorHint": "Zum Vergleich: Eine einfache Papiertüte oder ein Taschentuch verrottet draußen meist innerhalb von wenigen Monaten, eine Getränkedose aus Aluminium braucht rund 200 Jahre."
+  },
+  {
+    "id": "ai-logik-308",
     "category": "SCHAETZEN_LOGIK",
-    "question": "Zahlenreihe: Welche Zahl gehört an die Stelle des Fragezeichens? 1 – 1 – 2 – 3 – 5 – 8 – 13 – ?",
-    "explanation": "Das ist die berühmte Fibonacci-Folge! Jede neue Zahl ist die Summe der beiden vorherigen Zahlen: 8 + 13 = 21. Man findet sie sogar in Tannenzapfen und Sonnenblumen!",
+    "question": "Mathe-Schätzfrage gegen die Uhr: Wie viele Minuten hat genau eine komplette Woche – von Montagmorgen 0:00 Uhr bis Sonntagabend 24:00 Uhr?",
+    "explanation": "Ein einziger Tag hat 24 Stunden mal 60 Minuten, also genau 1.440 Minuten. Mal 7 Tage ergibt das exakt 10.080 Minuten – eine überraschend glatte Zahl ganz knapp über der Zehntausender-Marke!",
+    "difficulty": "medium",
+    "source": "AI_GENERATED",
+    "tags": [
+      "Zeit",
+      "Kopfrechnen",
+      "Mathe",
+      "Schätzen"
+    ],
+    "phoneJokerHint": "Mach es dir beim Kopfrechnen super einfach: Runde einen Tag mal grob auf 1.400 bis 1.500 Minuten und nimm das siebenmal – dann landest du blitzschnell ganz knapp über einer riesigen runden Zahl mit vier Nullen!",
+    "type": "ESTIMATION",
+    "unit": "Minuten",
+    "minRange": 2000,
+    "maxRange": 15000,
+    "correctValue": 10080,
+    "tolerancePercent": 15,
+    "anchorHint": "Zum Vergleich: Ein einziger Tag mit 24 Stunden hat genau 1.440 Minuten."
+  },
+  {
+    "id": "ai-logik-309",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Logik-Falle am Gartenteich: Eine magische Seerose verdoppelt jeden einzelnen Tag ihre komplette Fläche. Nach genau 20 Tagen ist der gesamte Teich zu 100 Prozent zugewachsen. An welchem Tag war genau die Hälfte des Teichs bedeckt?",
+    "explanation": "Unser Gehirn ruft Reflex-artig ‚Tag 10!‘, aber Vorsicht: Weil sich die Fläche jeden Tag verdoppelt, muss sie genau einen Tag vor dem voll bedeckten 20. Tag halb so groß gewesen sein – also am 19. Tag! Genau diese gewaltige Wucht steckt hinter exponentiellem Wachstum.",
+    "difficulty": "hard",
+    "source": "AI_GENERATED",
+    "tags": [
+      "Logik",
+      "Wachstum",
+      "Knobeln",
+      "Mathe"
+    ],
+    "phoneJokerHint": "Stopp, fall nicht auf den ersten Bauchreflex herein! Denk mal rückwärts: Wenn heute am 20. Tag der komplette Teich voll ist und sich die Fläche seit gestern verdoppelt hat – wie voll war er dann gestern?",
+    "quickAnswer": "Am 19. Tag",
+    "quickHint": "Rechne einfach genau einen einzigen Schritt rückwärts vom voll zugewachsenen 20. Tag!",
+    "trueFalseStatement": "Verdoppelt eine Seerose jeden Tag ihre Fläche und bedeckt nach 20 Tagen den gesamten Teich, dann war der Teich bereits am 10. Tag genau zur Hälfte zugewachsen.",
+    "trueFalseIsTrue": false,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Am 10. Tag",
+      "Am 15. Tag",
+      "Am 19. Tag",
+      "Am 18. Tag"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "schaetz-001",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Schätzfrage quer durch Europa: Von seiner Quelle hoch in den Schweizer Alpen rauscht der Rhein vorbei an Bodensee, Schwarzwald, Loreley und Köln bis in die Nordsee. Wie viele Kilometer lang ist dieser berühmte Strom ungefähr?",
+    "explanation": "Der Rhein misst genau rund 1.233 Kilometer und durchquert oder berührt sechs europäische Länder! Lange Zeit stand in alten Schulbüchern übrigens irrtümlich ‚1.320 Kilometer‘ – ein jahrzehntealter Zahlendreher, der erst 2010 offiziell korrigiert wurde!",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Rhein",
+      "Geografie",
+      "Flüsse",
+      "Schätzen"
+    ],
+    "phoneJokerHint": "Denk an eine lange Autofahrt von der Schweiz quer durch Deutschland bis an die niederländische Küste: Luftlinie sind es rund 800 Kilometer, mit allen Flussschleifen kommt locker nochmal die Hälfte obendrauf!",
+    "type": "ESTIMATION",
+    "unit": "km",
+    "minRange": 400,
+    "maxRange": 2800,
+    "correctValue": 1233,
+    "tolerancePercent": 15,
+    "anchorHint": "Zum Vergleich: Die direkte Luftlinie von den Alpen im Süden Deutschlands bis zur Nordseeküste beträgt etwa 800 Kilometer – ein Fluss macht aber viele Kurven."
+  },
+  {
+    "id": "schaetz-002",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Schätzfrage unter deiner Haut: Ohne unser knöchernes Gerüst wären wir ziemlich wabbelig. Aus wie vielen einzelnen Knochen besteht das Skelett eines ausgewachsenen Menschen ungefähr?",
+    "explanation": "Ein erwachsener Mensch besitzt rund 206 Knochen – davon stecken über die Hälfte allein in unseren Händen und Füßen! Kurios: Neugeborene Babys kommen sogar mit etwa 300 Knochen zur Welt, von denen viele beim Wachsen fest zusammenwachsen.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Skelett",
+      "Menschlicher Körper",
+      "Biologie",
+      "Schätzen"
+    ],
+    "phoneJokerHint": "Kleiner Körper-Check aus dem Studio: Hände und Füße machen zusammen schon knapp über 100 Knochen aus – rechnest du noch Wirbelsäule, Rippen, Schädel, Arme und Beine dazu, landest du knapp über dem Doppelten!",
+    "type": "ESTIMATION",
+    "unit": "Knochen",
+    "minRange": 60,
+    "maxRange": 290,
+    "correctValue": 206,
+    "tolerancePercent": 15,
+    "anchorHint": "Zum Vergleich: Allein beide Hände und beide Füße zusammen enthalten schon mehr als 100 kleine Einzelknochen."
+  },
+  {
+    "id": "schaetz-003",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Schätzfrage aus Paris: Als der Eiffelturm 1889 zur Weltausstellung gebaut wurde, sollte er eigentlich nach 20 Jahren wieder abgerissen werden – heute ist er weltberühmt. Wie viele Meter hoch ist der Eiffelturm inklusive seiner modernen Funkantenne auf der Spitze?",
+    "explanation": "Mit seiner aktuellen Radioantenne ragt der Eiffelturm exakt 330 Meter in den Pariser Himmel! Und ein witziger Physik-Fakt obendrauf: Im heißen Sommer dehnt sich das Eisen so stark aus, dass der Turm bis zu 15 Zentimeter größer ist als im Winter.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Eiffelturm",
+      "Bauwerke",
+      "Frankreich",
+      "Schätzen"
+    ],
+    "phoneJokerHint": "Setz den Eiffelturm mal zwischen zwei deutsche Wahrzeichen: Er ist mehr als doppelt so hoch wie der Kölner Dom, bleibt aber noch ein kleines Stück unter dem 368 Meter hohen Berliner Fernsehturm!",
+    "type": "ESTIMATION",
+    "unit": "m",
+    "minRange": 100,
+    "maxRange": 450,
+    "correctValue": 330,
+    "tolerancePercent": 15,
+    "anchorHint": "Zum Vergleich: Der Kölner Dom ist rund 157 Meter hoch, und der Berliner Fernsehturm misst 368 Meter."
+  },
+  {
+    "id": "schaetz-004",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Zahlen-Detektive aufgepasst! In dieser Zahlenreihe steckt eine glasklare mathematische Regel: 2 – 6 – 12 – 20 – 30 – ? Welche Zahl kommt als Nächstes?",
+    "explanation": "Schau auf die Abstände zwischen den Zahlen: erst +4, dann +6, +8, +10 – jeder Sprung wird genau um 2 größer! Deshalb folgt jetzt +12, und 30 + 12 ergibt 42 (genauso elegant geht 1×2, 2×3, 3×4, 4×5, 5×6 und schließlich 6×7 = 42).",
+    "difficulty": "hard",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Zahlenreihe",
+      "Logik",
+      "Mathe",
+      "Knobeln"
+    ],
+    "phoneJokerHint": "Zähl einfach kurz die Sprünge dazwischen ab: Von 2 auf 6 sind es plus 4, dann plus 6, plus 8, plus 10 – welcher gerade Sprung fehlt da jetzt wohl noch hinter der 30?",
+    "quickAnswer": "42",
+    "quickHint": "Berechne die Abstände zwischen je zwei Nachbarzahlen – sie wachsen immer genau um zwei!",
+    "trueFalseStatement": "In der Zahlenreihe 2 – 6 – 12 – 20 – 30 wächst der Abstand zwischen den aufeinanderfolgenden Zahlen in jedem Schritt um genau 2, weshalb als nächste Zahl die 42 folgt.",
+    "trueFalseIsTrue": true,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "42",
+      "40",
+      "38",
+      "44"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "schaetz-005",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Schätzfrage ganz oben in den Alpen: Über den Wolken an der Grenze zu Österreich thront der höchste Gipfel unseres Landes. Wie viele Meter über dem Meeresspiegel ragt die Zugspitze empor?",
+    "explanation": "Die Zugspitze im bayerischen Wettersteingebirge misst exakt 2.962 Meter! Sie verpasst die magische 3.000-Meter-Marke also nur um winzige 38 Meter – eine echte Besonderheit unter den Alpengipfeln.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Zugspitze",
+      "Alpen",
+      "Deutschland",
+      "Schätzen"
+    ],
+    "phoneJokerHint": "Kleiner Gipfel-Tipp aus dem Studio: Deutschland hat offiziell keinen einzigen Dreitausender – die Zugspitze schrammt aber wirklich haarscharf an genau dieser runden Grenze vorbei!",
+    "type": "ESTIMATION",
+    "unit": "m",
+    "minRange": 1500,
+    "maxRange": 5500,
+    "correctValue": 2962,
+    "tolerancePercent": 12,
+    "anchorHint": "Zum Vergleich: Der Feldberg als höchster Berg im Schwarzwald ist 1.493 Meter hoch, und der Mont Blanc als höchster Berg der Alpen misst gut 4.800 Meter."
+  },
+  {
+    "id": "schaetz-006",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Schätzfrage im Sekundentakt: Von Mitternacht bis Mitternacht dreht sich die Erde einmal um ihre eigene Achse. Wie viele Minuten stecken in einem einzigen kompletten Tag (24 Stunden)?",
+    "explanation": "24 Stunden mal 60 Minuten ergeben exakt 1.440 Minuten pro Tag! Übrigens entspricht das stolzen 86.400 Sekunden, die uns jeden einzelnen Tag neu zur Verfügung stehen.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Zeit",
+      "Mathe",
+      "Kopfrechnen",
+      "Schätzen"
+    ],
+    "phoneJokerHint": "Zerleg das Kopfrechnen einfach in zwei leichte Häppchen: 20 Stunden mal 60 sind schon 1.200 Minuten – jetzt pack nur noch die restlichen 4 Stunden drauf!",
+    "type": "ESTIMATION",
+    "unit": "Minuten",
+    "minRange": 600,
+    "maxRange": 2000,
+    "correctValue": 1440,
+    "tolerancePercent": 10,
+    "anchorHint": "Zum Vergleich: Zehn Stunden bestehen aus genau 600 Minuten, zwanzig Stunden also aus 1.200 Minuten."
+  },
+  {
+    "id": "schaetz-007",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Schätzfrage auf dem Dach der Welt: Im gewaltigen Himalaya-Gebirge zwischen Nepal und Tibet steht der Mount Everest – der höchste Berg der Erde über dem Meeresspiegel. Wie viele Meter hoch ist sein Gipfel?",
+    "explanation": "Nach den neuesten gemeinsamen Messungen von Nepal und China ist der Mount Everest exakt 8.849 Meter hoch (8.848,86 m)! Damit reicht sein eisiger Gipfel fast bis in die Reiseflughöhe moderner Passagierflugzeuge hinein.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Mount Everest",
+      "Erdkunde",
+      "Rekorde",
+      "Schätzen"
+    ],
+    "phoneJokerHint": "Denk an den Spitznamen der extremsten Berge im Himalaya: Man nennt sie die ‚Achttausender‘ – und der allerhöchste von ihnen liegt gar nicht mehr weit unter der 9.000-Meter-Marke!",
+    "type": "ESTIMATION",
+    "unit": "m",
+    "minRange": 5500,
+    "maxRange": 15000,
+    "correctValue": 8849,
+    "tolerancePercent": 10,
+    "anchorHint": "Zum Vergleich: Die deutsche Zugspitze ist knapp 3.000 Meter hoch – der Mount Everest ist fast dreimal so hoch."
+  },
+  {
+    "id": "schaetz-008",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Blitz-Knobler beim 100-Meter-Sprint: Kurz vor der Ziellinie gibst du noch einmal Vollgas und überholst die Läuferin auf Platz 2! Auf welchem Platz rennst du genau in diesem Moment?",
+    "explanation": "Achtung, Fangfrage! Wenn du die Person auf Platz 2 überholst, tauschst du mit ihr die Position und bist selbst auf Platz 2 – die Person ganz vorne auf Platz 1 liegt ja immer noch vor dir!",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Fangfrage",
+      "Logik",
+      "Rätsel",
+      "Sport"
+    ],
+    "phoneJokerHint": "Stopp, nicht zu schnell jubeln! Stell dir drei Personen hintereinander vor: Eins, Zwei und Drei – wenn du als Dritter an der Nummer Zwei vorbeizischst, wer rennt dann immer noch vor deiner Nase?",
+    "quickAnswer": "Auf Platz 2",
+    "quickHint": "Hast du beim Überholen wirklich auch die Person ganz vorne an der Spitze hinter dir gelassen?",
+    "trueFalseStatement": "Wer in einem Wettlauf die Person auf Platz 2 überholt, läuft ab diesem Moment automatisch an erster Stelle.",
+    "trueFalseIsTrue": false,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Auf Platz 1",
+      "Auf Platz 3",
+      "Auf Platz 4",
+      "Auf Platz 2"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "schaetz-009",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Bäckerei-Knobler für helle Köpfe: In einer Backstube backen 5 Bäckerinnen in genau 5 Minuten zusammen 5 frische Brezeln. Wie viele Minuten brauchen 10 Bäckerinnen, die im selben Tempo gleichzeitig arbeiten, für genau 10 Brezeln?",
+    "explanation": "Der Trick ist ganz einfach: Wenn 5 Bäckerinnen parallel in 5 Minuten 5 Brezeln schaffen, braucht jede einzelne Bäckerin genau 5 Minuten für eine Brezel! Arbeiten 10 Bäckerinnen gleichzeitig an je einer Brezel, sind alle 10 Brezeln ebenfalls nach exakt 5 Minuten fertig!",
     "difficulty": "medium",
     "source": "BUNDLED_OFFLINE",
     "tags": [
       "Logik",
+      "Kopfrechnen",
+      "Knobeln",
       "Mathe"
     ],
+    "phoneJokerHint": "Lass dich nicht von den vielen gleichen Zahlen austricksen! Stell dir vor, jede Bäckerin steht an ihrem eigenen Ofen und backt einfach ihre eine Brezel – ändert sich an ihrer Backzeit irgendetwas, wenn fünf weitere Kolleginnen dazukommen?",
+    "quickAnswer": "5 Minuten",
+    "quickHint": "Frag dich erst einmal: Wie lange braucht genau EINE Bäckerin für genau EINE einzige Brezel?",
+    "trueFalseStatement": "Wenn 5 Bäckerinnen in 5 Minuten gleichzeitig 5 Brezeln backen, benötigen 10 Bäckerinnen im selben Tempo ebenfalls genau 5 Minuten für 10 Brezeln.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "18",
+      "10 Minuten",
+      "5 Minuten",
+      "2,5 Minuten",
+      "20 Minuten"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "schaetz-010",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Diese berühmte Zahlenfolge taucht sogar in der Natur auf – zum Beispiel bei den Spiralen von Tannenzapfen und Sonnenblumen: 1 – 1 – 2 – 3 – 5 – 8 – 13 – ? Welche Zahl folgt anstelle des Fragezeichens?",
+    "explanation": "Das ist die weltberühmte Fibonacci-Folge! Jede neue Zahl entsteht, indem man einfach die beiden direkt davorstehenden Zahlen zusammenrechnet: 1+1=2, 1+2=3, 2+3=5, 3+5=8, 5+8=13 – und 8+13 ergibt genau 21!",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Fibonacci",
+      "Zahlenreihe",
+      "Logik",
+      "Mathe"
+    ],
+    "phoneJokerHint": "Hier steckt das berühmteste Plus-Muster der Mathematik drin: Schau dir immer drei Zahlen hintereinander an – 2 plus 3 gibt 5, 3 plus 5 gibt 8, 5 plus 8 gibt 13 … jetzt bist du dran!",
+    "quickAnswer": "21",
+    "quickHint": "Addiere immer die beiden direkt benachbarten Zahlen, um die nächste Zahl in der Reihe zu erhalten.",
+    "trueFalseStatement": "In der berühmten Fibonacci-Folge (1 – 1 – 2 – 3 – 5 – 8 – 13 ...) lautet die nächste Zahl nach der 13 genau 20.",
+    "trueFalseIsTrue": false,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "19",
       "20",
       "21",
-      "26"
+      "24"
     ],
     "correctIndex": 2
   },
