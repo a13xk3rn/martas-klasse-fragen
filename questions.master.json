@@ -1,5 +1,69 @@
 [
   {
+    "id": "ai-technik-304",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Licht-Experiment: Du hältst eine normale Fernseh-Fernbedienung vor die eingeschaltete Kamera eines Smartphones und drückst auf eine Taste. Was siehst du auf dem Handy-Display an dem kleinen Lämpchen vorne an der Fernbedienung?",
+    "explanation": "Fernbedienungen senden Signale mit unsichtbarem Infrarotlicht. Die Sensoren vieler Smartphone-Kameras können dieses Licht aber wahrnehmen und machen es auf dem Bildschirm als helles, oft leicht violettes Leuchten sichtbar!",
+    "difficulty": "easy",
+    "source": "AI_GENERATED",
+    "tags": [
+      "Licht",
+      "Experiment",
+      "Technik",
+      "Smartphone"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Das Display flackert kurz schwarz und schaltet sich aus",
+      "Man sieht gar nichts, weil Kameras genau wie Menschenaugen sehen",
+      "Das Lämpchen wirft einen kleinen Regenbogen auf das Display",
+      "Das Lämpchen leuchtet hell auf, obwohl es für unsere Augen dunkel bleibt"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "ai-technik-307",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Warum leuchtet ein ganz normales Fahrrad-Katzenauge (Reflektor) im Dunkeln für Autofahrer so extrem hell auf, obwohl darin gar keine Batterie steckt?",
+    "explanation": "Im Inneren eines Reflektors sitzen Hunderte winziger, rechtwinklig angeordneter Spiegel (Tripelspiegel). Sie schicken jeden Lichtstrahl genau dorthin zurück, woher er kam – direkt ins Auge der Autofahrer!",
+    "difficulty": "medium",
+    "source": "AI_GENERATED",
+    "tags": [
+      "Alltag",
+      "Technik",
+      "Licht",
+      "Spiegel"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Der Kunststoff speichert tagsüber Sonnenlicht wie Leuchtsterne an der Decke",
+      "Der Fahrtwind erzeugt im Inneren eine winzige elektrische Spannung",
+      "Winzige dreieckige Spiegel werfen das Scheinwerferlicht genau zur Quelle zurück",
+      "Rote Farbe verstärkt im Dunkeln automatisch das schwache Mondlicht"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "ai-technik-310",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Technik-Schätzfrage: Wie schnell (in km/h) fahren die schnellsten ICE-Züge auf den Hochgeschwindigkeitsstrecken in Deutschland im normalen Fahrgastbetrieb maximal?",
+    "explanation": "Auf speziellen Schnellfahrstrecken wie zwischen Köln und Frankfurt erreicht der ICE 3 im regulären Betrieb bis zu 300 km/h – da rauscht ein Fußballfeld in nur gut einer Sekunde vorbei!",
+    "difficulty": "easy",
+    "source": "AI_GENERATED",
+    "tags": [
+      "Technik",
+      "Eisenbahn",
+      "Geschwindigkeit",
+      "Schätzen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "km/h",
+    "minRange": 120,
+    "maxRange": 450,
+    "correctValue": 300,
+    "tolerancePercent": 15
+  },
+  {
     "id": "ai-technik-alltag-108",
     "category": "ALLTAG_TECHNIK",
     "question": "Warum sind die Streifen auf den Strichcodes (Barcodes) im Supermarkt nicht alle gleich breit, sondern bestehen aus unterschiedlich dicken und dünnen Linien?",
@@ -638,6 +702,50 @@
     "maxRange": 1200,
     "correctValue": 500,
     "tolerancePercent": 15
+  },
+  {
+    "id": "ai-geschichte-305",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Im August 1888 schrieb Bertha Benz mit ihren beiden Söhnen Technikgeschichte, als sie heimlich von Mannheim nach Pforzheim aufbrach. Was war das Besondere an dieser Reise?",
+    "explanation": "Bertha Benz wollte beweisen, dass der Motorwagen ihres Mannes Carl Benz wirklich alltagstauglich ist. Unterwegs kaufte sie Waschbenzin in einer Apotheke – das war damit die allererste Tankstelle der Welt!",
+    "difficulty": "easy",
+    "source": "AI_GENERATED",
+    "tags": [
+      "Geschichte",
+      "Erfindungen",
+      "Persönlichkeiten",
+      "Mobilität"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Sie flogen erstmals mit einem Heißluftballon über den Schwarzwald",
+      "Sie unternahmen die allererste Überlandfahrt der Welt mit einem Auto",
+      "Sie fuhren mit dem ersten elektrischen Hochgeschwindigkeitszug",
+      "Sie testeten die ersten Fahrräder mit luftgefüllten Gummireifen"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "ai-geschichte-306",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Spannende Abstimmung im Deutschen Bundestag: Was passiert in unserer Demokratie, wenn über ein neues Gesetz abgestimmt wird und genau gleich viele Abgeordnete mit „Ja“ wie mit „Nein“ stimmen?",
+    "explanation": "Im Bundestag gilt eine klare Regel: Bei Stimmengleichheit ist ein Antrag abgelehnt. Nur wenn mehr Abgeordnete dafür als dagegen stimmen, kommt ein Gesetz durch.",
+    "difficulty": "medium",
+    "source": "AI_GENERATED",
+    "tags": [
+      "Demokratie",
+      "Politik",
+      "Bundestag",
+      "Gesellschaft"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Das Gesetz ist abgelehnt, weil es keine Mehrheit bekommen hat",
+      "Die Stimme der Bundeskanzlerin oder des Bundeskanzlers zählt doppelt",
+      "Der Bundespräsident wirft im Plenum eine Münze zur Entscheidung",
+      "Das Gesetz tritt automatisch für genau ein Probejahr in Kraft"
+    ],
+    "correctIndex": 0
   },
   {
     "id": "ai-geschichte-alltag-109",
@@ -1994,6 +2102,72 @@
     "correctIndex": 1
   },
   {
+    "id": "ai-natur-301",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Schall-Experiment: Du stellst zwei genau gleiche Trinkgläser nebeneinander. Glas A ist fast leer, Glas B ist fast bis zum Rand mit Wasser gefüllt. Jetzt tippst du beide Gläser vorsichtig mit einem Metalllöffel am Rand an. Was hörst du?",
+    "explanation": "Beim Antippen schwingt das Glas selbst – und bei Glas B muss die schwere Wassermenge mitschwingen. Dadurch schwingt es langsamer und erzeugt einen tieferen Ton als das fast leere Glas A!",
+    "difficulty": "medium",
+    "source": "AI_GENERATED",
+    "tags": [
+      "Schall",
+      "Experiment",
+      "Physik",
+      "Musik"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Glas A (fast leer) klingt deutlich höher als Glas B",
+      "Glas B (fast voll) klingt deutlich höher als Glas A",
+      "Beide Gläser klingen genau gleich hoch, nur unterschiedlich laut",
+      "Glas B gibt gar keinen Ton von sich, weil Wasser Schall komplett schluckt"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "ai-natur-302",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Licht-Experiment: Du füllst ein hohes, klares Glas mit Wasser, rührst genau drei Tropfen Milch hinein und leuchtest im abgedunkelten Zimmer mit einer weißen Taschenlampe direkt durch das Glas. Welche Farbe hat das Licht, wenn du von der gegenüberliegenden Seite direkt durch das Glas in die Lampe blickst?",
+    "explanation": "Die winzigen Milchtröpfchen streuen vor allem das kurzwellige blaue Licht zur Seite weg – ganz genau wie unsere Erdatmosphäre! Übrig bleibt das rötlich-orange Licht, das geradeaus durch das Glas bis zu deinem Auge gelangt.",
+    "difficulty": "hard",
+    "source": "AI_GENERATED",
+    "tags": [
+      "Licht",
+      "Experiment",
+      "Optik",
+      "Atmosphäre"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Es leuchtet knallgrün wie ein Laserpointer",
+      "Es bleibt strahlend reinweiß, nur etwas dunkler",
+      "Es färbt sich rötlich-orange wie bei einem Sonnenuntergang",
+      "Es wird komplett violett und wirft keine Schatten mehr"
+    ],
+    "correctIndex": 2
+  },
+  {
+    "id": "ai-natur-303",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Spiegel-Experiment: Du bist genau 1,60 Meter groß und möchtest dir einen ganz flachen Wandspiegel aufhängen, in dem du dich im Stehen komplett von den Haarspitzen bis zu den Zehen sehen kannst. Wie hoch muss der Spiegel dafür mindestens sein?",
+    "explanation": "Weil Licht am Spiegel im gleichen Winkel abprallt, in dem es auftrifft, reicht immer exakt die halbe Körpergröße aus! Überraschenderweise ändert sich daran auch nichts, wenn du näher herangehst oder weiter zurücktrittst.",
+    "difficulty": "hard",
+    "source": "AI_GENERATED",
+    "tags": [
+      "Spiegel",
+      "Experiment",
+      "Optik",
+      "Mathe"
+    ],
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Genau so hoch wie du selbst, also 1,60 Meter",
+      "Genau halb so hoch wie du, also 80 Zentimeter",
+      "Etwa ein Viertel deiner Größe, also 40 Zentimeter",
+      "Das hängt allein davon ab, wie viele Meter du zurücktrittst"
+    ],
+    "correctIndex": 1
+  },
+  {
     "id": "ai-natur-licht-101",
     "category": "NATUR_EXPERIMENTE",
     "question": "Licht-Experiment: Du legst eine 1-Euro-Münze in eine leere, undurchsichtige Tasse und gehst so weit zurück, bis die Münze gerade hinter dem Tassenrand verschwindet. Dann gießt jemand vorsichtig Wasser in die Tasse, während du stehen bleibst. Was passiert?",
@@ -2681,6 +2855,48 @@
     "maxRange": 1000,
     "correctValue": 450,
     "tolerancePercent": 20
+  },
+  {
+    "id": "ai-logik-308",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Mathe-Schätzfrage: Wie viele Minuten hat genau eine ganze Woche – von Montagmorgen 0:00 Uhr bis Sonntagabend 24:00 Uhr?",
+    "explanation": "Ein Tag hat 24 Stunden mal 60 Minuten, also genau 1.440 Minuten. Multipliziert mit 7 Tagen ergibt das exakt 10.080 Minuten pro Woche!",
+    "difficulty": "medium",
+    "source": "AI_GENERATED",
+    "tags": [
+      "Mathe",
+      "Zeit",
+      "Schätzen",
+      "Rechnen"
+    ],
+    "type": "ESTIMATION",
+    "unit": "Minuten",
+    "minRange": 3000,
+    "maxRange": 24000,
+    "correctValue": 10080,
+    "tolerancePercent": 15
+  },
+  {
+    "id": "ai-logik-309",
+    "category": "SCHAETZEN_LOGIK",
+    "question": "Logik-Knobler: Eine magische Seerose auf einem Teich verdoppelt jeden Tag ihre Fläche. Nach genau 20 Tagen ist der gesamte Teich komplett zugewachsen. An welchem Tag war genau die Hälfte des Teichs bedeckt?",
+    "explanation": "Da sich die Seerose jeden Tag verdoppelt, muss sie genau einen Tag vor dem 20. Tag halb so groß gewesen sein – also am 19. Tag! Solches exponentielles Wachstum überrascht unser Gehirn oft.",
+    "difficulty": "hard",
+    "source": "AI_GENERATED",
+    "tags": [
+      "Logik",
+      "Knobeln",
+      "Mathe",
+      "Wachstum"
+    ],
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Am 10. Tag",
+      "Am 15. Tag",
+      "Am 18. Tag",
+      "Am 19. Tag"
+    ],
+    "correctIndex": 3
   },
   {
     "id": "schaetz-001",
