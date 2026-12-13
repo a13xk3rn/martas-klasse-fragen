@@ -5829,184 +5829,229 @@
   {
     "id": "quiz-022",
     "category": "WISSEN_QUIZ",
-    "question": "Fake oder No Fake? „Auf dem Planeten Venus dauert ein einziger Venustag (eine Drehung um die eigene Achse) länger als ein ganzes Venusjahr.“",
-    "explanation": "No Fake! Die Venus braucht rund 243 Erdtage für eine Drehung um sich selbst, umrundet die Sonne aber schon in etwa 225 Erdtagen – und dreht sich dabei andersherum als fast alle anderen Planeten.",
+    "question": "Verrückter Planetentakt im Sonnensystem: Auf der glühend heißen Venus dauert eine einzige volle Drehung um die eigene Achse länger als ein ganzes Venusjahr (ein kompletter Umlauf um die Sonne)! Was steckt dahinter?",
+    "explanation": "Es stimmt wirklich: Die Venus rotiert extrem träge – und sogar rückwärts – und braucht rund 243 Erdtage für eine einzige Umdrehung um sich selbst, während sie die Sonne schon in etwa 225 Erdtagen einmal umrundet! Auf der Venus geht die Sonne deshalb im Westen auf und im Osten unter.",
     "difficulty": "hard",
     "source": "JSON_IMPORT",
     "tags": [
-      "Fake oder No Fake",
+      "Venus",
+      "Planeten",
       "Weltraum",
-      "Planeten"
+      "Astronomie"
     ],
+    "phoneJokerHint": "Hier im Studio haben wir kurz ins Planetarium geschaut: Die Venus ist ein echtes kosmisches Kuriosum! Sie schleicht bei ihrer Eigendrehung nicht nur im absoluten Zeitlupentempo, sie dreht sich sogar genau andersherum als die Erde!",
+    "quickAnswer": "Stimmt, dreht extrem langsam rückwärts",
+    "quickHint": "Unser Nachbarplanet ist der absolute Langsamkeits-Weltmeister im Sonnensystem – und dreht sich auch noch gegen den Uhrzeigersinn!",
+    "trueFalseStatement": "Eine volle Drehung der Venus um ihre eigene Achse dauert mit rund 243 Erdtagen tatsächlich länger als ein ganzer Umlauf der Venus um die Sonne.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Fake – ein Tag ist auf jedem Planeten kürzer als ein Jahr",
-      "Fake – die Venus dreht sich gar nicht",
-      "No Fake – die Venus dreht sich extrem langsam und sogar rückwärts",
-      "Fake – ein Venustag dauert genau 12 Stunden"
+      "Das ist ein Mythos – die Venus dreht sich exakt doppelt so schnell wie unsere Erde",
+      "Das liegt daran, dass die Venus der Sonne immer dieselbe Seite zeigt und gar nicht rotiert",
+      "Das stimmt wirklich – die Venus dreht sich extrem langsam und sogar rückwärts um sich selbst",
+      "Das gilt nur für ihre dichten Wolken, während der feste Planet nur zwölf Stunden pro Tag braucht"
     ],
     "correctIndex": 2
   },
   {
     "id": "quiz-023",
     "category": "WISSEN_QUIZ",
-    "question": "Wie nennt man in der Geografie die imaginäre Linie auf dem Globus, die die Erde in Nord- und Südhalbkugel teilt?",
-    "explanation": "Der Äquator liegt genau auf 0 Grad Breite. Der Nullmeridian teilt die Erde dagegen von Nord nach Süd in eine östliche und westliche Hälfte.",
+    "question": "Rund 40.075 Kilometer lang zieht sich eine unsichtbare Linie einmal mitten um den Bauch unserer Erde und trennt die Nordhalbkugel exakt von der Südhalbkugel. Wie heißt dieser berühmte Breitenkreis auf 0 Grad?",
+    "explanation": "Der Äquator liegt genau auf 0 Grad geografischer Breite – sein Name kommt vom lateinischen Wort ‚aequare‘ für ‚gleichmachen‘, weil dort Tag und Nacht das ganze Jahr über fast gleich lang sind! Der Nullmeridian dagegen verläuft von Pol zu Pol und teilt die Erde in Ost und West.",
     "difficulty": "easy",
     "source": "JSON_IMPORT",
     "tags": [
+      "Äquator",
+      "Globus",
       "Erdkunde",
-      "Globus"
+      "Geografie"
     ],
+    "phoneJokerHint": "Nicht waagerecht und senkrecht verwechseln! Der Nullmeridian läuft von Nord nach Süd durch London – gesucht ist der große ‚Gürtel‘ mitten um die Erde, nach dem auch das südamerikanische Land Ecuador benannt ist!",
+    "quickAnswer": "Der Äquator",
+    "quickHint": "Der Name stammt aus dem Lateinischen für ‚gleichmachen‘ – und ein Land in Südamerika ist sogar direkt nach dieser Linie benannt!",
+    "trueFalseStatement": "Der Nullmeridian ist die imaginäre Linie auf 0 Grad Breite, die unsere Erde in Nord- und Südhalbkugel teilt.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Äquator",
-      "Nullmeridian",
-      "Wendekreis",
-      "Polarkreis"
+      "Der Äquator",
+      "Der Nullmeridian",
+      "Der Wendekreis",
+      "Der Polarkreis"
     ],
     "correctIndex": 0
   },
   {
     "id": "quiz-024",
     "category": "WISSEN_QUIZ",
-    "question": "Welcher dieser Vögel kann zwar nicht fliegen, dafür aber im Wasser wie ein kleiner Torpedo tauchen und schwimmen?",
-    "explanation": "Pinguine haben ihre Flügel im Laufe der Evolution zu kräftigen Flossen umgebildet – Kaiserpinguine können damit über 500 Meter tief tauchen!",
+    "question": "In der Luft hebt er keinen einzigen Zentimeter ab – doch unter Wasser verwandelt sich dieser Vogel in einen blitzschnellen Torpedo, der teils über 500 Meter tief taucht! Welcher Seevogel hat seine Flügel komplett zu kräftigen Flossen umgebildet?",
+    "explanation": "Pinguine haben im Lauf der Evolution das Fliegen aufgegeben, um perfekte Unterwasserjäger zu werden: Ihre festen, schmalen Flügel funktionieren wie kraftvolle Propeller! Kaiserpinguine halten beim Tauchen über 20 Minuten die Luft an und erreichen Tiefen von über 500 Metern.",
     "difficulty": "easy",
     "source": "JSON_IMPORT",
     "tags": [
+      "Pinguin",
+      "Vögel",
       "Tiere",
-      "Weltwissen"
+      "Evolution"
     ],
+    "phoneJokerHint": "Aufpassen bei den schlauen Ablenkern! Papageientaucher und Kormorane können zwar auch super tauchen, fliegen aber trotzdem problemlos durch die Luft – gesucht ist der elegante schwarz-weiße Flugverweigerer aus der Antarktis!",
+    "quickAnswer": "Der Pinguin",
+    "quickHint": "Dieser berühmte Frackträger der Südhalbkugel watschelt lustig über das Eis, ist im Meer aber ein absoluter Profi-Schwimmer!",
+    "trueFalseStatement": "Pinguine können zwar nicht fliegen, nutzen aber ihre zu Flossen umgebildeten Flügel unter Wasser so geschickt, dass Kaiserpinguine über 500 Meter tief tauchen können.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Der Mauersegler",
-      "Der Pinguin",
-      "Der Kolibri",
-      "Der Albatros"
+      "Der Papageientaucher",
+      "Der Kormoran",
+      "Der Albatros",
+      "Der Pinguin"
     ],
-    "correctIndex": 1
+    "correctIndex": 3
   },
   {
     "id": "quiz-025",
     "category": "WISSEN_QUIZ",
-    "question": "Warum gibt es auf der Erde überhaupt verschiedene Zeitzonen?",
-    "explanation": "Da die Erde sich in 24 Stunden einmal um 360 Grad dreht, wandert der Sonnenhöchststand pro Stunde um 15 Längengrade weiter – darum ist es in Tokio schon Abend, wenn wir erst mittags essen.",
+    "question": "Während du in Deutschland gemütlich zu Mittag isst, gehen in Tokio schon die Straßenlaternen an, und in New York klingelt gerade erst der Wecker! Welcher astronomische Grund sorgt dafür, dass unsere Erde in verschiedene Zeitzonen aufgeteilt ist?",
+    "explanation": "Unsere Erde dreht sich in 24 Stunden einmal komplett um ihre eigene Achse (360 Grad), sodass die Sonne jede Stunde 15 Längengrade weiter westlich am höchsten steht! Ohne Zeitzonen würde es bei einheitlicher Weltzeit auf der anderen Erdseite mitten in der dunkelsten Nacht ‚12 Uhr mittags‘ schlagen.",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
+      "Zeitzonen",
+      "Erde",
       "Erdkunde",
-      "Zeit",
-      "Weltraum"
+      "Astronomie"
     ],
+    "phoneJokerHint": "Stell dir im Dunkeln einen Globus vor, der von einer Lampe angestrahlt wird: Immer nur eine Seite der Kugel hat gerade Tag, die gegenüberliegende hat tiefe Nacht – und während sich der Globus dreht, wandert der Mittag rund um die Welt!",
+    "quickAnswer": "Wegen der Erdrotation",
+    "quickHint": "Leuchte im Kopf mit einer Taschenlampe auf einen sich drehenden Globus – kann es überall gleichzeitig Mittag sein?",
+    "trueFalseStatement": "Die verschiedenen Zeitzonen auf der Erde entstehen vor allem durch die Neigung der Erdachse und nicht durch die tägliche Drehung der Erde.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Weil jedes Land seine eigene Uhrgeschwindigkeit festlegt",
-      "Weil die Sommerzeit in Europa früher erfunden wurde",
-      "Weil der Mond die Uhren je nach Entfernung bremst",
-      "Weil sich die Erde um ihre Achse dreht und die Sonne überall zu einer anderen Zeit am höchsten steht"
-    ],
-    "correctIndex": 3
-  },
-  {
-    "id": "quiz-026",
-    "category": "WISSEN_QUIZ",
-    "question": "Kompass-Experiment: Du legst einen echten Taschenkompass auf den Tisch und näherst dich ihm von der Seite mit einem kleinen Stabmagneten. Was passiert mit der Kompassnadel?",
-    "explanation": "Ein Kompass reagiert einfach auf das stärkste Magnetfeld in seiner Nähe. Normalerweise ist das das schwache Erdmagnetfeld – ein Magnet direkt daneben ist aber viel stärker und lenkt die Nadel ab!",
-    "difficulty": "medium",
-    "source": "JSON_IMPORT",
-    "tags": [
-      "Erdkunde",
-      "Magnetismus",
-      "Experiment"
-    ],
-    "type": "EXPERIMENT_PREDICTION",
-    "options": [
-      "Sie bleibt starr nach Norden ausgerichtet",
-      "Sie dreht sich sofort zum nahen Magneten statt nach Norden",
-      "Sie beginnt sich dauerhaft im Kreis zu drehen",
-      "Sie verliert für immer ihren Magnetismus"
+      "Weil die Erde auf ihrer Bahn unterschiedlich weit von der Sonne entfernt ist",
+      "Weil sich die Erde dreht und die Sonne überall zu einer anderen Zeit am höchsten steht",
+      "Weil die Anziehungskraft des Mondes den Tagesverlauf in Küstenregionen verschiebt",
+      "Weil die schräge Erdachse dafür sorgt, dass Tage auf Kontinenten unterschiedlich lang sind"
     ],
     "correctIndex": 1
   },
   {
-    "id": "quiz-027",
+    "id": "quiz-026",
     "category": "WISSEN_QUIZ",
-    "question": "Karten-Experiment: Du schälst eine Orange vorsichtig in einem Stück und versuchst, die runde Schale komplett flach ohne Risse auf den Tisch zu drücken. Was zeigt dieses Experiment über Weltkarten?",
-    "explanation": "Eine Kugeloberfläche lässt sich nicht ohne Verzerrung auf ein flaches Blatt Papier übertragen. Darum wirkt Grönland auf vielen Weltkarten fast so groß wie Afrika, obwohl Afrika rund 14-mal größer ist!",
+    "question": "Studio-Experiment für echte Pfadfinder: Ein klassischer Taschenkompass liegt ruhig auf dem Holztisch, seine rote Nadel zeigt brav nach Norden. Jetzt schiebst du von der rechten Seite langsam einen kleinen, starken Stabmagneten bis auf wenige Zentimeter heran. Was passiert mit der Kompassnadel?",
+    "explanation": "Die Kompassnadel selbst ist ein winziger, drehbar gelagerter Magnet, der sich immer am stärksten Magnetfeld seiner unmittelbaren Umgebung ausrichtet! Das Erdmagnetfeld ist erstaunlich schwach – ein kleiner Magnet direkt daneben ist zigmal stärker und lenkt die Nadel sofort zu sich hin ab.",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
-      "Erdkunde",
-      "Karten",
+      "Kompass",
+      "Magnetismus",
+      "Physik",
       "Experiment"
     ],
+    "phoneJokerHint": "Genau deshalb warnen Bergführer davor, beim Wandern einen Kompass direkt neben das Smartphone oder ein Eisenmesser zu halten: Ein starkes Magnetfeld aus der Nähe übertönt das schwache Erdmagnetfeld sofort!",
+    "quickAnswer": "Sie dreht sich zum Magneten",
+    "quickHint": "Ein kleiner Magnet direkt vor der Nase wirkt auf die Kompassnadel viel stärker als der riesige, aber weit entfernte Magnet unserer Erde!",
+    "trueFalseStatement": "Nähert man einem Kompass von der Seite einen kleinen Stabmagneten, dreht sich die Kompassnadel von Norden weg und richtet sich nach dem stärkeren Magnetfeld des nahen Magneten aus.",
+    "trueFalseIsTrue": true,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Nur die Pole bleiben flach, der Äquator verschwindet",
-      "Die Schale schrumpft auf die Hälfte ihrer Größe",
-      "Die Schale lässt sich mühelos glatt streichen",
-      "Die Schale reißt ein oder verformt sich – jede flache Weltkarte verzerrt deshalb Größen oder Formen"
+      "Sie bleibt exakt nach Norden gerichtet, weil das Erdmagnetfeld viel größer ist",
+      "Sie beginnt sich ununterbrochen mit hoher Geschwindigkeit im Kreis zu drehen",
+      "Sie schwenkt sofort von Norden weg und richtet sich nach dem nahen Magneten aus",
+      "Sie kippt senkrecht nach unten und verliert danach dauerhaft ihren Magnetismus"
     ],
-    "correctIndex": 3
+    "correctIndex": 2
+  },
+  {
+    "id": "quiz-027",
+    "category": "WISSEN_QUIZ",
+    "question": "Studio-Experiment aus der Kartografie: Du schälst eine runde Orange vorsichtig in einem einzigen großen Stück und versuchst danach, die gewölbte Schale ganz glatt und ohne Risse flach auf den Studiotisch zu drücken. Was beweist dieser Versuch über jede gedruckte Weltkarte?",
+    "explanation": "Eine gekrümmte Kugeloberfläche lässt sich mathematisch unmöglich völlig verlustfrei auf ein flaches Blatt Papier abrollen – sie reißt ein oder dehnt sich! Genau deshalb verzerrt jede flache Weltkarte entweder Flächen, Formen oder Abstände: Auf vielen Karten wirkt Grönland so riesig wie Afrika, obwohl Afrika rund 14-mal größer ist!",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Weltkarte",
+      "Geografie",
+      "Projektion",
+      "Experiment"
+    ],
+    "phoneJokerHint": "Probier es im Kopf kurz mit einer runden Orangenschale aus: Wenn du sie plattdrückst, knickt sie ein oder platzt an den Rändern auf – genau dieses Problem haben Kartografen seit Jahrhunderten beim Wechsel vom Globus aufs Papier!",
+    "quickAnswer": "Schale reißt, Karten verzerren immer",
+    "quickHint": "Hast du dich schon mal gewundert, warum Grönland auf manchen Klassenzimmer-Karten fast so gigantisch aussieht wie ganz Afrika?",
+    "trueFalseStatement": "Mit moderner Computertechnik lassen sich heute flache Weltkarten erstellen, die gleichzeitig alle Flächen, Winkel und Abstände der Erdkugel völlig ohne jede Verzerrung abbilden.",
+    "trueFalseIsTrue": false,
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Die Schale reißt ein oder staucht sich – deshalb verzerrt jede flache Weltkarte Größen oder Formen",
+      "Die Schale lässt sich glatt drücken, was zeigt, dass flache Karten die Erde exakt maßstabsgetreu abbilden",
+      "Nur der mittlere Bereich reißt ein, während Nord- und Südpol auf Karten immer exakt unverzerrt bleiben",
+      "Die Schale rollt sich immer wieder auf, weshalb Weltkarten zwingend kreisrund gezeichnet werden müssen"
+    ],
+    "correctIndex": 0
   },
   {
     "id": "quiz-028",
     "category": "WISSEN_QUIZ",
-    "question": "Schätzfrage: Wie viele Kilometer lang ist die Donau von ihrem Ursprung im Schwarzwald bis zur Mündung ins Schwarze Meer ungefähr?",
-    "explanation": "Die Donau ist rund 2.857 Kilometer lang und nach der Wolga der zweitlängste Fluss Europas – und sie beginnt mit Brigach und Breg direkt im Schwarzwald!",
+    "question": "Schätzfrage quer durch zehn Länder: Im Schwarzwald vereinen sich die beiden Quellflüsse Brigach und Breg zur jungen Donau – und ab dort bahnt sie sich ihren Weg bis ins Schwarze Meer! Wie viele Kilometer lang ist die Donau insgesamt ungefähr?",
+    "explanation": "Von der Quelle der Breg im Schwarzwald bis zur Mündung ins Schwarze Meer misst die Donau stolze 2.857 Kilometer! Damit ist sie nach der russischen Wolga der zweitlängste Fluss Europas – mehr als doppelt so lang wie der Rhein.",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
-      "Erdkunde",
+      "Donau",
+      "Flüsse",
       "Europa",
-      "Schwarzwald",
       "Schätzen"
     ],
+    "phoneJokerHint": "Rechne mal mit dem Rhein als Maßstab: Zwei Rheine hintereinander ergeben schon fast 2.500 Kilometer, und die Donau legt durch zehn europäische Länder noch ein kräftiges Stück obendrauf – knapp unter der 3.000er-Marke!",
     "type": "ESTIMATION",
     "unit": "km",
-    "minRange": 1000,
-    "maxRange": 5000,
+    "minRange": 1200,
+    "maxRange": 6000,
     "correctValue": 2857,
-    "tolerancePercent": 15
+    "tolerancePercent": 15,
+    "anchorHint": "Zum Vergleich: Der Rhein ist rund 1.233 Kilometer lang – die Donau ist mehr als doppelt so lang."
   },
   {
     "id": "quiz-029",
     "category": "WISSEN_QUIZ",
-    "question": "Schätzfrage: An wie viele verschiedene Nachbarländer grenzt Deutschland auf dem Festland direkt an?",
-    "explanation": "Deutschland hat genau 9 Nachbarländer: Dänemark, Polen, Tschechien, Österreich, die Schweiz, Frankreich, Luxemburg, Belgien und die Niederlande.",
+    "question": "Schätzfrage mitten in Europa: Kaum ein anderes Land auf dem Kontinent liegt so zentral wie unseres – ob Richtung Nordsee, Alpen oder Ostsee, überall stößt man schnell auf eine Grenze! An wie viele verschiedene Nachbarländer grenzt Deutschland auf dem Festland direkt an?",
+    "explanation": "Deutschland hat exakt 9 direkte Nachbarländer – mehr als jedes andere Land in der Europäischen Union! Im Uhrzeigersinn beginnend im Norden sind es Dänemark, Polen, Tschechien, Österreich, die Schweiz, Frankreich, Luxemburg, Belgien und die Niederlande.",
     "difficulty": "easy",
     "source": "JSON_IMPORT",
     "tags": [
       "Deutschland",
+      "Nachbarländer",
       "Europa",
       "Schätzen"
     ],
+    "phoneJokerHint": "Geh im Kopf einmal im Uhrzeigersinn rund um Deutschland! Ganz oben das kleine Dänemark, rechts zwei große Nachbarn, unten zwei Alpenländer – und links an der Westgrenze kommen noch vier weitere Länder inklusive dem winzigen Luxemburg dazu!",
     "type": "ESTIMATION",
     "unit": "Länder",
     "minRange": 3,
-    "maxRange": 16,
+    "maxRange": 12,
     "correctValue": 9,
-    "tolerancePercent": 12
+    "tolerancePercent": 12,
+    "anchorHint": "Zum Vergleich: Allein im Süden und Osten grenzt Deutschland an die vier Länder Schweiz, Österreich, Tschechien und Polen."
   },
   {
     "id": "quiz-030",
     "category": "WISSEN_QUIZ",
-    "question": "Schätzfrage: Wie viele Meter unter dem Meeresspiegel liegt der Marianengraben, die tiefste bekannte Stelle aller Ozeane?",
-    "explanation": "Im Challengertief des Marianengrabens im Pazifik geht es knapp 11.000 Meter in die Tiefe – selbst der Mount Everest würde dort komplett unter Wasser verschwinden!",
+    "question": "Schätzfrage aus der stockdunklen Tiefsee: Im westlichen Pazifik fällt der Meeresboden im Marianengraben unfassbar tief ab – bis zum berühmten Challengertief, der tiefsten bekannten Stelle aller Weltmeere. Wie viele Meter unter dem Meeresspiegel liegt dieser Rekordpunkt?",
+    "explanation": "Das Challengertief im Marianengraben reicht rund 10.984 Meter (knapp 11 Kilometer!) tief unter die Meeresoberfläche! Würde man den gesamten 8.849 Meter hohen Mount Everest dort hineinstellen, läge sein Gipfel immer noch über zwei Kilometer tief unter Wasser.",
     "difficulty": "hard",
     "source": "JSON_IMPORT",
     "tags": [
-      "Erdkunde",
-      "Meere",
+      "Marianengraben",
+      "Tiefsee",
       "Rekorde",
       "Schätzen"
     ],
+    "phoneJokerHint": "Stell dir den Mount Everest auf dem Kopf unter Wasser vor: Der höchste Berg der Erde misst knapp 9.000 Meter, und im Marianengraben ist noch rund zwei Kilometer tiefer Platz – du landest also haarscharf an einer runden Elftausender-Marke!",
     "type": "ESTIMATION",
     "unit": "m",
     "minRange": 4000,
-    "maxRange": 16000,
+    "maxRange": 14000,
     "correctValue": 10984,
-    "tolerancePercent": 15
+    "tolerancePercent": 15,
+    "anchorHint": "Zum Vergleich: Der Mount Everest ist 8.849 Meter hoch – im Marianengraben würde er komplett verschwinden, mit über 2.000 Metern Wasser über seinem Gipfel."
   }
 ]
