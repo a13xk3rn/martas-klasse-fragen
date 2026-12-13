@@ -2,52 +2,62 @@
   {
     "id": "ai-technik-304",
     "category": "ALLTAG_TECHNIK",
-    "question": "Licht-Experiment: Du hältst eine normale Fernseh-Fernbedienung vor die eingeschaltete Kamera eines Smartphones und drückst auf eine Taste. Was siehst du auf dem Handy-Display an dem kleinen Lämpchen vorne an der Fernbedienung?",
-    "explanation": "Fernbedienungen senden Signale mit unsichtbarem Infrarotlicht. Die Sensoren vieler Smartphone-Kameras können dieses Licht aber wahrnehmen und machen es auf dem Bildschirm als helles, oft leicht violettes Leuchten sichtbar!",
+    "question": "Studio-Experiment: Du richtest eine normale Fernseh-Fernbedienung direkt auf die eingeschaltete Frontkamera eines Smartphones und drückst eine Taste. Was zeigt das Display an der kleinen Diode vorn?",
+    "explanation": "Fernbedienungen funken ihre Befehle per unsichtbarem Infrarotlicht. Die Bildsensoren vieler Smartphone-Kameras nehmen dieses Licht noch wahr und machen es auf dem Display als helles, oft leicht violettes Blinken sichtbar!",
     "difficulty": "easy",
     "source": "AI_GENERATED",
     "tags": [
       "Licht",
-      "Experiment",
-      "Technik",
-      "Smartphone"
+      "Infrarot",
+      "Smartphone",
+      "Experiment"
     ],
+    "phoneJokerHint": "Hey aus dem KiKA-LIVE-Studio! Fernbedienungen arbeiten nicht mit Funk und nicht mit Wärmebild, sondern mit unsichtbarem Licht knapp unterhalb von Rot – und Kameras sind da schlauer als unsere Augen!",
+    "quickAnswer": "Die Diode leuchtet auf",
+    "quickHint": "Der Kamerasensor erkennt eine unsichtbare Lichtart, die unseren menschlichen Augen verborgen bleibt.",
+    "trueFalseStatement": "Eine Smartphone-Kamera kann das für unsere Augen unsichtbare Infrarotlicht einer Fernseh-Fernbedienung auf dem Bildschirm sichtbar machen.",
+    "trueFalseIsTrue": true,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Das Display flackert kurz schwarz und schaltet sich aus",
-      "Man sieht gar nichts, weil Kameras genau wie Menschenaugen sehen",
-      "Das Lämpchen wirft einen kleinen Regenbogen auf das Display",
-      "Das Lämpchen leuchtet hell auf, obwohl es für unsere Augen dunkel bleibt"
+      "Man sieht gar nichts, weil Kamerasensoren exakt denselben Lichtbereich wie unsere Augen erfassen",
+      "Die Kamera meldet eine Störung, weil die Funksignale der Fernbedienung das Display überlagern",
+      "Statt der kleinen Diode leuchtet die gesamte Vorderseite der Fernbedienung wie ein Wärmebild auf",
+      "Auf dem Display blitzt die kleine Diode hell auf, obwohl sie für unsere Augen dunkel bleibt"
     ],
     "correctIndex": 3
   },
   {
     "id": "ai-technik-307",
     "category": "ALLTAG_TECHNIK",
-    "question": "Warum leuchtet ein ganz normales Fahrrad-Katzenauge (Reflektor) im Dunkeln für Autofahrer so extrem hell auf, obwohl darin gar keine Batterie steckt?",
-    "explanation": "Im Inneren eines Reflektors sitzen Hunderte winziger, rechtwinklig angeordneter Spiegel (Tripelspiegel). Sie schicken jeden Lichtstrahl genau dorthin zurück, woher er kam – direkt ins Auge der Autofahrer!",
+    "question": "Ein Fahrrad-Katzenauge hat weder Batterie noch Lämpchen, strahlt im Autoscheinwerfer aber extrem hell auf. Welcher clevere Optik-Trick steckt darin?",
+    "explanation": "Im Kunststoff sitzen Hunderte winzige, rechtwinklig angeordnete Spiegel (Tripelspiegel). Sie lenken jeden Lichtstrahl genau dorthin zurück, woher er kam – direkt in die Augen der Autofahrenden!",
     "difficulty": "medium",
     "source": "AI_GENERATED",
     "tags": [
       "Alltag",
-      "Technik",
-      "Licht",
-      "Spiegel"
+      "Optik",
+      "Spiegel",
+      "Fahrrad"
     ],
+    "phoneJokerHint": "Überleg mal: Würde ein Katzenauge Licht speichern wie Leuchtsterne an der Zimmerdecke, müsste es ja auch im stockdunklen Keller glühen – tut es aber nicht! Und Streuen in alle Richtungen wäre viel zu schwach.",
+    "quickAnswer": "Winzige Tripelspiegel",
+    "quickHint": "Im Inneren des Kunststoffs sitzen hunderte winzige rechtwinklige Ecken, die Licht wie einen Bumerang zurückschicken.",
+    "trueFalseStatement": "Ein Fahrrad-Reflektor strahlt nachts deshalb so hell, weil sein Kunststoff tagsüber Sonnenlicht speichert.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Der Kunststoff speichert tagsüber Sonnenlicht wie Leuchtsterne an der Decke",
-      "Der Fahrtwind erzeugt im Inneren eine winzige elektrische Spannung",
-      "Winzige dreieckige Spiegel werfen das Scheinwerferlicht genau zur Quelle zurück",
-      "Rote Farbe verstärkt im Dunkeln automatisch das schwache Mondlicht"
+      "Eine spezielle Phosphorschicht speichert tagsüber Sonnenlicht und gibt es im Dunkeln wieder ab",
+      "Winzige dreieckige Spiegel werfen das Scheinwerferlicht genau zur Lichtquelle zurück",
+      "Kleine Kunststofflinsen bündeln das Restlicht im Inneren und verstärken es wie eine Lupe",
+      "Eine glatte Metallfolie streut das auftreffende Licht gleichmäßig in alle Himmelsrichtungen"
     ],
-    "correctIndex": 2
+    "correctIndex": 1
   },
   {
     "id": "ai-technik-310",
     "category": "ALLTAG_TECHNIK",
-    "question": "Technik-Schätzfrage: Wie schnell (in km/h) fahren die schnellsten ICE-Züge auf den Hochgeschwindigkeitsstrecken in Deutschland im normalen Fahrgastbetrieb maximal?",
-    "explanation": "Auf speziellen Schnellfahrstrecken wie zwischen Köln und Frankfurt erreicht der ICE 3 im regulären Betrieb bis zu 300 km/h – da rauscht ein Fußballfeld in nur gut einer Sekunde vorbei!",
+    "question": "Schätzfrage auf Schienen: Welche Höchstgeschwindigkeit (in km/h) erreichen die schnellsten ICE-Züge im regulären Fahrgastbetrieb auf deutschen Schnellfahrstrecken?",
+    "explanation": "Auf ausgewählten Schnellfahrstrecken – etwa zwischen Köln und Frankfurt – fährt der ICE 3 planmäßig bis zu 300 km/h schnell. Da rauscht ein ganzes Fußballfeld in gut einer Sekunde am Fenster vorbei!",
     "difficulty": "easy",
     "source": "AI_GENERATED",
     "tags": [
@@ -56,19 +66,21 @@
       "Geschwindigkeit",
       "Schätzen"
     ],
+    "phoneJokerHint": "Tipp aus dem KiKA-LIVE-Studio: Der ICE ist auf seiner schnellsten Strecke mehr als doppelt so flott wie ein Auto bei Richtgeschwindigkeit, knackt im Alltag aber nicht die 350er-Marke!",
     "type": "ESTIMATION",
     "unit": "km/h",
     "minRange": 120,
-    "maxRange": 450,
+    "maxRange": 380,
     "correctValue": 300,
-    "tolerancePercent": 15
+    "tolerancePercent": 15,
+    "anchorHint": "Zum Vergleich: Auf der Autobahn liegt die Richtgeschwindigkeit bei 130 km/h, und ein großes Passagierflugzeug hebt bei rund 250 bis 300 km/h ab."
   },
   {
     "id": "ai-technik-alltag-108",
     "category": "ALLTAG_TECHNIK",
-    "question": "Warum sind die Streifen auf den Strichcodes (Barcodes) im Supermarkt nicht alle gleich breit, sondern bestehen aus unterschiedlich dicken und dünnen Linien?",
-    "explanation": "Der Scanner misst mit einem Lichtstrahl, wie viel Licht von den weißen Lücken zurückgeworfen und von den schwarzen Balken geschluckt wird. Die genauen Breiten ergeben einen Zahlencode, über den die Kasse das Produkt in ihrer Datenbank findet.",
-    "difficulty": "hard",
+    "question": "Piep – und schon steht der Preis an der Supermarktkasse! Warum bestehen Strichcodes (Barcodes) auf Verpackungen aus unterschiedlich breiten schwarzen Balken und weißen Lücken?",
+    "explanation": "Der Scanner misst per Lichtstrahl das genaue Muster aus hellen und dunklen Breiten und übersetzt es in eine Produktnummer. Erst die Kasse schlägt zu dieser Nummer in ihrer Datenbank Name und aktuellen Preis nach.",
+    "difficulty": "medium",
     "source": "AI_GENERATED",
     "tags": [
       "Technik",
@@ -76,82 +88,104 @@
       "Informatik",
       "Scanner"
     ],
+    "phoneJokerHint": "Denk kurz an eine Rabattaktion im Supermarkt: Da klebt ja niemand neue Barcodes auf tausende Müslipackungen! Der Strichcode verrät der Kasse also nur, um welches Produkt es sich handelt.",
+    "quickAnswer": "Sie codieren Produktziffern",
+    "quickHint": "Direkt unter dem Balkenmuster steht fast immer eine lange Zahlenreihe – die Linien sind die maschinenlesbare Version davon.",
+    "trueFalseStatement": "Im Strichcode einer Supermarkt-Verpackung ist immer direkt der aktuelle Verkaufspreis gespeichert.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Die Breite der Linien zeigt dem Kassierer direkt den Preis in Euro an.",
-      "Die breiten Streifen verhindern, dass der Laser beim Scannen das Etikett erhitzt.",
-      "Die unterschiedlichen Breiten von schwarzen und weißen Streifen codieren Ziffern für den Scanner.",
-      "Die Streifenmuster sind rein zufällig und dienen nur als Diebstahlschutz."
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "ai-technik-schall-104",
-    "category": "ALLTAG_TECHNIK",
-    "question": "Alltags-Experiment: Du lässt auf deinem Smartphone Musik laufen und legst es mit dem Lautsprecher nach unten in eine leere, trockene Keramikschüssel. Was passiert mit dem Klang?",
-    "explanation": "Die harte, gebogene Wand der Schüssel wirft die Schallwellen gebündelt in eine Richtung zurück, statt sie im Raum verpuffen zu lassen. So wirkt die Schüssel wie ein kleiner Trichter und verstärkt den Klang ganz ohne Strom.",
-    "difficulty": "easy",
-    "source": "AI_GENERATED",
-    "tags": [
-      "Schall",
-      "Smartphone",
-      "Alltag",
-      "Experiment"
-    ],
-    "type": "EXPERIMENT_PREDICTION",
-    "options": [
-      "Die Musik wird sofort viel dumpfer und fast unhörbar.",
-      "Die Musik klingt deutlich lauter und voller.",
-      "Die Musik spielt durch das Echo spürbar langsamer ab.",
-      "Nur noch die tiefen Bässe sind zu hören, die Stimmen verschwinden."
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "tech-001",
-    "category": "ALLTAG_TECHNIK",
-    "question": "Wofür steht das 'QR' im Namen des bekannten QR-Codes?",
-    "explanation": "QR-Codes wurden 1994 in Japan entwickelt, damit Kameras Informationen aus jedem Winkel blitzschnell auslesen können.",
-    "difficulty": "medium",
-    "source": "BUNDLED_OFFLINE",
-    "tags": [
-      "Digitales",
-      "Alltag"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "Quick Response (schnelle Antwort)",
-      "Quality Raster (Qualitätsraster)",
-      "Quantum Reader (Quantenleser)",
-      "Quadrat-Regel"
+      "Die genauen Breiten von Balken und Lücken codieren eine Produktnummer für den Scanner",
+      "Die dicken Balken geben direkt den Euro-Preis an, die dünnen das Mindesthaltbarkeitsdatum",
+      "Die Abstände lenken nur den Laser aus, während die eigentlichen Daten unsichtbar darunter liegen",
+      "Die Streifenbreiten verraten dem Scanner vor allem das Gewicht und Verpackungsmaterial"
     ],
     "correctIndex": 0
   },
   {
-    "id": "tech-002",
+    "id": "ai-technik-schall-104",
     "category": "ALLTAG_TECHNIK",
-    "question": "Mit welchen beiden Ziffern arbeitet das Binärsystem, in dem Computer intern alle Daten speichern?",
-    "explanation": "In winzigen elektronischen Schaltern bedeutet 0 einfach „Strom aus“ und 1 „Strom an“ – aus Milliarden solcher Bits entstehen Texte, Musik und Videos.",
+    "question": "Akustik-Experiment im Studio: Du spielst auf deinem Smartphone Musik ab und stellst es mit dem Lautsprecher nach unten in eine leere, trockene Keramikschüssel. Wie verändert sich der Klang?",
+    "explanation": "Die harte, gebogene Schüsselwand wirft die Schallwellen gebündelt nach oben zurück, statt sie ungerichtet im Raum verpuffen zu lassen. So entsteht ganz ohne Strom ein natürlicher Schalltrichter!",
     "difficulty": "easy",
-    "source": "BUNDLED_OFFLINE",
+    "source": "AI_GENERATED",
     "tags": [
-      "Informatik",
-      "Computer"
+      "Schall",
+      "Akustik",
+      "Smartphone",
+      "Experiment"
     ],
-    "type": "MULTIPLE_CHOICE",
+    "phoneJokerHint": "Weiche Kissen schlucken Schall – aber eine harte, glatte Schüssel? Die wirft Schallwellen zurück und bündelt sie wie ein kleines Megafon!",
+    "quickAnswer": "Musik klingt lauter und voller",
+    "quickHint": "Stell dir vor, du formst beim Rufen beide Hände wie einen Trichter vor deinen Mund.",
+    "trueFalseStatement": "Eine leere Keramikschüssel kann den Klang eines Smartphone-Lautsprechers ganz ohne Strom spürbar verstärken.",
+    "trueFalseIsTrue": true,
+    "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "1 und 2",
-      "0 und 9",
-      "0 und 1",
-      "1 und 10"
+      "Die Musik wird deutlich dumpfer und leiser, weil Keramik den Schall stark abblockt",
+      "Nur die hohen Töne bleiben hörbar, während die tiefen Bässe komplett geschluckt werden",
+      "Die Musik klingt spürbar lauter und voller, fast wie aus einem kleinen Lautsprecher",
+      "Die Lautstärke bleibt gleich, aber durch das Echo entsteht eine hörbare Zeitverzögerung"
     ],
     "correctIndex": 2
   },
   {
+    "id": "tech-001",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Ob auf Konzerttickets, im Museum oder auf Fahrkarten – überall begegnet uns der quadratische QR-Code. Wofür stehen eigentlich die beiden Buchstaben ‚QR‘?",
+    "explanation": "‚Quick Response‘ bedeutet ‚schnelle Antwort‘: Der Code wurde 1994 in Japan für die Autoindustrie entwickelt, damit Kameras Daten aus jedem beliebigen Winkel blitzschnell auslesen können.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Digitales",
+      "Alltag",
+      "Informatik"
+    ],
+    "phoneJokerHint": "Eselsbrücke aus dem Studio: Bei der Erfindung ging es um maximales Tempo beim Scannen – such nach dem englischen Begriff, der mit ‚schnell‘ startet!",
+    "quickAnswer": "Quick Response",
+    "quickHint": "Die beiden englischen Wörter bedeuten übersetzt ‚schnelle Antwort‘.",
+    "trueFalseStatement": "Der QR-Code wurde in den 1990er-Jahren in Japan erfunden, damit Kameras Bauteile blitzschnell erfassen können.",
+    "trueFalseIsTrue": true,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Quality Raster (Qualitätsraster)",
+      "Quantum Reader (Quantenleser)",
+      "Quadrat-Register (Flächenverzeichnis)",
+      "Quick Response (schnelle Antwort)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "tech-002",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Egal ob Lieblingslied, 3D-Game oder Sprachnachricht – tief im Inneren übersetzt jeder Computer alles ins Binärsystem. Welche beiden Ziffern reichen ihm dafür komplett aus?",
+    "explanation": "Im Prozessor bedeuten Milliarden winziger Schalter einfach ‚Strom aus‘ (0) und ‚Strom an‘ (1). Aus diesen kleinsten Informationseinheiten – den Bits – baut der Computer jedes Foto und jedes Video zusammen.",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Informatik",
+      "Computer",
+      "Digitales"
+    ],
+    "phoneJokerHint": "Die Vorsilbe ‚Bi-‘ steht für zwei – und wenn ein Lichtschalter auf ‚aus‘ steht, entspricht das der kleinsten Ziffer überhaupt!",
+    "quickAnswer": "0 und 1",
+    "quickHint": "Ein winziger elektronischer Schalter kennt nur zwei Zustände: aus oder an.",
+    "trueFalseStatement": "Computer speichern intern sämtliche Texte, Fotos und Videos ausschließlich mithilfe der beiden Ziffern 0 und 1.",
+    "trueFalseIsTrue": true,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "0 und 1",
+      "1 und 2",
+      "0 und 9",
+      "1 und 10"
+    ],
+    "correctIndex": 0
+  },
+  {
     "id": "tech-003",
     "category": "ALLTAG_TECHNIK",
-    "question": "Experiment: Du reibst einen aufgeblasenen Luftballon kräftig an einem Wollpullover und hältst ihn knapp über winzige Papierschnipsel. Was geschieht?",
-    "explanation": "Durch Reibung lädt sich der Ballon elektrostatisch auf. Diese elektrische Ladung zieht die leichten Papierschnipsel wie ein unsichtbarer Magnet an.",
+    "question": "Studio-Experiment: Du reibst einen aufgeblasenen Luftballon kräftig an einem Wollpullover und hältst ihn ganz nah über winzige Papierschnipsel auf dem Tisch. Was passiert?",
+    "explanation": "Durch die Reibung wandern winzige elektrische Ladungen auf den Ballon – er lädt sich elektrostatisch auf. Diese Ladung zieht die federleichten Papierschnipsel wie ein unsichtbarer Magnet nach oben!",
     "difficulty": "easy",
     "source": "BUNDLED_OFFLINE",
     "tags": [
@@ -159,162 +193,209 @@
       "Alltag",
       "Experiment"
     ],
+    "phoneJokerHint": "Kennst du das Knistern beim Ausziehen eines Wollpullis? Genau diese statische Ladung entsteht am Ballon – und Feuchtigkeit würde den Effekt übrigens sogar kaputtmachen!",
+    "quickAnswer": "Schnipsel kleben am Ballon",
+    "quickHint": "Dasselbe Phänomen sorgt im Winter manchmal dafür, dass nach dem Mütze-Abziehen deine Haare zu Berge stehen.",
+    "trueFalseStatement": "Ein an einem Wollpullover geriebener Luftballon zieht winzige Papierschnipsel durch elektrostatische Ladung an.",
+    "trueFalseIsTrue": true,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Die Papierschnipsel werden weggeblasen",
-      "Die Papierschnipsel hüpfen hoch und bleiben am Ballon kleben",
-      "Der Ballon verliert sofort die ganze Luft",
-      "Die Papierschnipsel bewegen sich kein Stück"
+      "Die Papierschnipsel werden durch die Ladung kräftig vom Ballon weggeblasen",
+      "Die Papierschnipsel hüpfen hoch und bleiben wie magnetisch am Ballon kleben",
+      "Die Papierschnipsel drehen sich kurz auf dem Tisch, heben aber nicht ab",
+      "Es passiert nichts, solange der Ballon nicht vorher leicht angefeuchtet wird"
     ],
     "correctIndex": 1
   },
   {
     "id": "tech-004",
     "category": "ALLTAG_TECHNIK",
-    "question": "Woher weiß ein Navigationsgerät im Auto oder Smartphone auf wenige Meter genau, wo es sich auf der Erde befindet?",
-    "explanation": "GPS-Satelliten senden extrem genaue Zeitsignale. Aus dem winzigen Zeitunterschied von mindestens vier Satelliten berechnet das Gerät die exakte Position.",
+    "question": "Mitten im Wald oder in einer fremden Stadt zeigt dein Smartphone auf wenige Meter genau, wo du stehst. Wie ermittelt das GPS-System deine genaue Position?",
+    "explanation": "GPS-Satelliten funken extrem präzise Zeitsignale aus dem All zur Erde. Aus den winzigen Laufzeit-Unterschieden von mindestens vier Satelliten berechnet dein Gerät blitzschnell deinen genauen Standort!",
     "difficulty": "medium",
     "source": "BUNDLED_OFFLINE",
     "tags": [
       "Technik",
-      "Satelliten"
+      "Satelliten",
+      "Navigation"
     ],
+    "phoneJokerHint": "Vorsicht vor einer beliebten Falle! Dein kleines Handy funkt gar nicht ins All hinauf – sonst wäre der Akku ruckzuck leer. Es empfängt nur extrem genaue Zeitsignale von oben!",
+    "quickAnswer": "Laufzeiten von Satellitensignalen",
+    "quickHint": "Hoch über der Erde kreisen spezielle Raumfahrzeuge mit Atomuhren, deren Funksignale dein Handy still empfängt.",
+    "trueFalseStatement": "Zur GPS-Ortung sendet dein Smartphone laufend eigene Funksignale bis hinauf zu den Satelliten im Weltall.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Es misst den Luftdruck der Umgebung",
-      "Es zählt die Schritte mit dem Mikrofon",
-      "Es fragt nur die Helligkeit der Sonne ab",
-      "Es berechnet Laufzeiten von Funksignalen mehrerer GPS-Satelliten"
-    ],
-    "correctIndex": 3
-  },
-  {
-    "id": "tech-005",
-    "category": "ALLTAG_TECHNIK",
-    "question": "Welches dieser Passwörter schützt ein Benutzerkonto im Internet am besten?",
-    "explanation": "Ein sicheres Passwort ist lang (mindestens 12 Zeichen), enthält Groß- und Kleinbuchstaben, Zahlen sowie Sonderzeichen und verzichtet auf leicht erratbare Namen oder Geburtsjahre.",
-    "difficulty": "easy",
-    "source": "BUNDLED_OFFLINE",
-    "tags": [
-      "Sicherheit",
-      "Digitales"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "12345678",
-      "Tanne!42#Fuchs-Show",
-      "Passwort1",
-      "marta2014"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "tech-006",
-    "category": "ALLTAG_TECHNIK",
-    "question": "Was wandelt eine Solarzelle auf dem Hausdach direkt in elektrischen Strom um?",
-    "explanation": "In Photovoltaik-Modulen löst das Sonnenlicht Elektronen in Siliziumschichten und setzt so direkt elektrischen Strom in Gang – ganz ohne bewegliche Teile.",
-    "difficulty": "easy",
-    "source": "BUNDLED_OFFLINE",
-    "tags": [
-      "Energie",
-      "Umwelt"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "Windkraft",
-      "Regenwasser",
-      "Sonnenlicht",
-      "Erdwärme"
+      "Es misst per Barometer den Luftdruck und vergleicht ihn mit digitalen Höhenkarten",
+      "Es sendet dauerhaft einen eigenen Radarstrahl ins All, den Satelliten zurückwerfen",
+      "Es vergleicht winzige Laufzeit-Unterschiede von Funksignalen mehrerer Satelliten",
+      "Es errechnet den Standort ausschließlich über die Signalstärke naher WLAN-Router"
     ],
     "correctIndex": 2
   },
   {
-    "id": "tech-007",
+    "id": "tech-005",
     "category": "ALLTAG_TECHNIK",
-    "question": "Warum sind Stromkabel außen fast immer mit Kunststoff oder Gummi ummantelt?",
-    "explanation": "Kupfer im Inneren ist ein hervorragender elektrischer Leiter, während Gummi und Kunststoff kaum Strom durchlassen – sie isolieren die Leitung sicher nach außen.",
+    "question": "Hackern die Arbeit so schwer wie möglich machen: Welches dieser vier Passwörter schützt ein Benutzerkonto im Internet mit Abstand am besten?",
+    "explanation": "Ein richtig starkes Passwort ist lang (mindestens 12 Zeichen), kombiniert Groß- und Kleinbuchstaben, Zahlen sowie Sonderzeichen und verzichtet komplett auf persönliche Namen, einfache Wörterbücher oder aktuelle Jahreszahlen.",
     "difficulty": "easy",
     "source": "BUNDLED_OFFLINE",
     "tags": [
-      "Elektrizität",
-      "Alltag"
+      "Netz-Sicherheit",
+      "Datenschutz",
+      "Digitales"
     ],
+    "phoneJokerHint": "Schmeiß im Kopf sofort alles raus, was wie ein einzelnes Wort mit Jahreszahl, ein echter Name oder eine bekannte Zahlenreihe klingt – Knack-Programme testen solche Muster in Millisekunden!",
+    "quickAnswer": "Tanne!42#Fuchs-Show (lang & gemischt)",
+    "quickHint": "Achte auf große Länge, bunte Zeichenmischung und null verräterische Namen oder Jahreszahlen.",
+    "trueFalseStatement": "Das Passwort ‚Schwarzwald2026‘ gilt als sehr sicher, weil es einen Großbuchstaben und vier Zahlen enthält.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Weil Kunststoff ein Isolator ist und uns vor gefährlichen Stromschlägen schützt",
-      "Weil Kunststoff den Strom schneller macht",
-      "Damit der Strom im Dunkeln leuchtet",
-      "Weil Kupfer sonst sofort schmilzt"
+      "Schwarzwald2026",
+      "Marta-Gymnasium6",
+      "Passwort!12345",
+      "Tanne!42#Fuchs-Show"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "tech-006",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Immer mehr Hausdächer tragen dunkelblaue oder schwarze Photovoltaik-Module. Was wandelt eine Solarzelle darin direkt in elektrischen Strom um?",
+    "explanation": "In Photovoltaik-Modulen löst das Sonnenlicht Elektronen in dünnen Siliziumschichten und setzt direkt Strom in Gang – ganz ohne bewegliche Teile. Wärme nutzt dagegen eine andere Technik: die Solarthermie!",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Erneuerbare Energien",
+      "Technik",
+      "Umwelt"
+    ],
+    "phoneJokerHint": "Kleiner Wort-Trick aus dem Studio: ‚Photo‘ heißt auf Griechisch nicht Hitze, sondern genau das, was du auch für ein scharfes Bild brauchst! Bei großer Hitze sinkt die Leistung von Solarzellen sogar etwas.",
+    "quickAnswer": "Sonnenlicht",
+    "quickHint": "Schon der griechische Wortteil ‚Photo-‘ in Photovoltaik verrät, was hier gemeint ist.",
+    "trueFalseStatement": "Photovoltaik-Solarzellen erzeugen umso mehr Strom, je heißer die Dachziegel unter ihnen aufgeheizt sind.",
+    "trueFalseIsTrue": false,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Sonnenlicht",
+      "Sonnenwärme",
+      "Luftdruck",
+      "Erdwärme"
     ],
     "correctIndex": 0
   },
   {
+    "id": "tech-007",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Innen glänzt Kupfer, außen steckt fast jedes Stromkabel in einer Hülle aus Kunststoff oder Gummi. Welchen entscheidenden Hauptzweck erfüllt diese Ummantelung?",
+    "explanation": "Kupfer leitet elektrischen Strom hervorragend, während Kunststoff und Gummi Nichtleiter (Isolatoren) sind. Die Hülle hält den Strom sicher im Kabel und schützt uns vor gefährlichen Stromschlägen!",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Elektrizität",
+      "Alltag",
+      "Sicherheit"
+    ],
+    "phoneJokerHint": "Frag dich kurz: Was passiert, wenn du ein blankes Kupferkabel aus der Steckdose anfasst? Die Hülle macht den Strom nicht schneller, sie sorgt schlicht für Sicherheit!",
+    "quickAnswer": "Isolierung und Schutz",
+    "quickHint": "Während Metall Strom super weiterleitet, sperrt die äußere Hülle ihn zuverlässig ein.",
+    "trueFalseStatement": "Kunststoff- und Gummihüllen an Stromkabeln wirken als Isolatoren und schützen Menschen vor Stromschlägen.",
+    "trueFalseIsTrue": true,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Sie bündelt die Elektronen, damit der Strom im Kupferdraht spürbar schneller fließt",
+      "Sie isoliert den Strom nach außen und schützt uns vor gefährlichen Stromschlägen",
+      "Sie hält Sauerstoff fern, weil Kupfer beim Stromfluss sonst sofort schmelzen würde",
+      "Sie speichert eine kleine Notreserve Strom, wenn der Stecker kurz gezogen wird"
+    ],
+    "correctIndex": 1
+  },
+  {
     "id": "tech-008",
     "category": "ALLTAG_TECHNIK",
-    "question": "Technik-Experiment: Du stellst einen Metalllöffel und einen Holzlöffel gleichzeitig in eine Tasse mit heißem Tee. Welcher Griff wird nach zwei Minuten deutlich wärmer?",
-    "explanation": "Metall ist ein sehr guter Wärmeleiter und transportiert die Wärme rasch bis in den Griff. Holz leitet Wärme schlecht – deshalb bestehen Kochlöffel oft aus Holz.",
+    "question": "Wärme-Experiment im Studio: Du stellst einen Metalllöffel und einen gleich großen Holzlöffel gleichzeitig in eine Tasse mit kochend heißem Tee. Was spürst du nach zwei Minuten an den Griffen?",
+    "explanation": "Metall ist ein erstklassiger Wärmeleiter und transportiert die Hitze blitzschnell bis in den Griff. Holz leitet Wärme dagegen kaum – genau deshalb bestehen Kochlöffel oft aus Holz!",
     "difficulty": "easy",
     "source": "BUNDLED_OFFLINE",
     "tags": [
       "Physik",
       "Wärme",
+      "Alltag",
       "Experiment"
     ],
+    "phoneJokerHint": "Kurz in die Küche denken: Wenn du einen Löffel im heißen Suppentopf vergisst, an welchem Material verbrennst du dir danach sofort die Finger?",
+    "quickAnswer": "Metalllöffel wird deutlich wärmer",
+    "quickHint": "Denk daran, aus welchem Material deshalb die meisten Kochlöffel und viele Topfgriffe in der Küche bestehen.",
+    "trueFalseStatement": "Holz leitet Wärme viel besser als Metall, weshalb man Kochlöffel zum Umrühren heißer Suppen lieber aus blankem Eisen fertigt.",
+    "trueFalseIsTrue": false,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Der Holzlöffel wird kochend heiß",
-      "Beide Löffel bleiben komplett eiskalt",
-      "Keiner von beiden verändert seine Temperatur",
-      "Der Metalllöffel wird deutlich wärmer"
+      "Der Holzlöffel wird schneller heiß, weil er heißen Tee wie ein Schwamm aufsaugt",
+      "Beide Griffe werden exakt gleich warm, da sie in derselben heißen Tasse stehen",
+      "Der Metalllöffel wird deutlich wärmer, während der Holzlöffel fast kühl bleibt",
+      "Beide Griffe bleiben kühl, weil sich Wärme im Wasser nur am Tassenboden sammelt"
     ],
-    "correctIndex": 3
+    "correctIndex": 2
   },
   {
     "id": "tech-009",
     "category": "ALLTAG_TECHNIK",
-    "question": "Alltags-Experiment: Du schließt eine kleine LED-Lampe, eine Batterie und ein Kabel zu einem Stromkreis zusammen – legst aber dazwischen ein Stück Radiergummi in die Leitung. Was passiert?",
-    "explanation": "Ein Radiergummi ist ein Nichtleiter (Isolator). Nur wenn ein elektrisch leitfähiges Material wie Kupfer, Eisen oder Aluminium den Kreis schließt, fließt Strom.",
+    "question": "Stromkreis-Experiment: Du baust mit einer Batterie, Kabeln und einer kleinen LED einen Stromkreis auf – klemmst aber an einer Stelle ein Stück Radiergummi dazwischen. Was passiert?",
+    "explanation": "Gummi ist ein elektrischer Nichtleiter (Isolator) und blockiert den Elektronenfluss vollständig. Erst wenn ein leitfähiges Material wie Kupfer, Eisen oder Aluminium die Lücke schließt, leuchtet die LED!",
     "difficulty": "easy",
     "source": "BUNDLED_OFFLINE",
     "tags": [
       "Elektrizität",
+      "Physik",
       "Experiment"
     ],
+    "phoneJokerHint": "Erinnerst du dich an das Material außen um Stromkabel? Genau daraus – oder ganz ähnlich – besteht dein Radiergummi. Da fließt kein bisschen Strom durch!",
+    "quickAnswer": "Die LED bleibt aus",
+    "quickHint": "Überlege, ob Gummi zu den elektrischen Leitern wie Kupfer oder zu den Nichtleitern gehört.",
+    "trueFalseStatement": "Ein Stück Radiergummi unterbricht einen einfachen Stromkreis, weil Gummi elektrischen Strom nicht leitet.",
+    "trueFalseIsTrue": true,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Die LED leuchtet besonders grell",
-      "Die LED bleibt aus, weil Gummi den Stromkreis unterbricht",
-      "Die Batterie lädt sich von selbst auf",
-      "Die LED blinkt im Sekundentakt"
+      "Die LED leuchtet halb so hell, weil Gummi den Strom nur teilweise abbremst",
+      "Die LED blitzt einmal kurz auf und erlischt erst nach wenigen Sekunden",
+      "Die Batterie erwärmt sich sofort, weil sich der Strom im Radiergummi staut",
+      "Die LED bleibt komplett aus, weil Gummi den Stromkreis unterbricht"
     ],
-    "correctIndex": 1
+    "correctIndex": 3
   },
   {
     "id": "tech-010",
     "category": "ALLTAG_TECHNIK",
-    "question": "Optik-Experiment: Du stellst einen geraden Strohhalm schräg in ein Glas Wasser und schaust von der Seite hinein. Was fällt dir sofort auf?",
-    "explanation": "Licht ändert beim Übergang von Luft in Wasser seine Geschwindigkeit und Richtung – diese Lichtbrechung nutzt man übrigens auch in Brillen, Lupen und Kameras!",
+    "question": "Optik-Experiment im Studio: Du stellst einen geraden Trinkhalm schräg in ein klares Glas Wasser und schaust von der Seite hinein. Was fällt dir sofort ins Auge?",
+    "explanation": "Beim Übergang vom Wasser in die Luft ändert das Licht seine Geschwindigkeit und knickt leicht ab (Lichtbrechung). Genau diesen Effekt nutzt man übrigens auch in Brillen, Lupen und Kameraobjektiven!",
     "difficulty": "medium",
     "source": "BUNDLED_OFFLINE",
     "tags": [
       "Optik",
+      "Licht",
       "Alltag",
       "Experiment"
     ],
+    "phoneJokerHint": "Stichwort Lichtbrechung! Wenn Lichtstrahlen schräg aus dem Wasser austreten, machen sie einen Knick – und genau deshalb trügt dein Auge an der Wassergrenze.",
+    "quickAnswer": "Halm wirkt geknickt / versetzt",
+    "quickHint": "Licht ändert beim Wechsel zwischen Wasser und Luft seine Richtung – man nennt das Lichtbrechung.",
+    "trueFalseStatement": "Ein schräg im Wasserglas stehender Strohhalm wirkt durch Lichtbrechung geknickt, obwohl er in Wirklichkeit gerade bleibt.",
+    "trueFalseIsTrue": true,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Der Strohhalm wirkt an der Wasseroberfläche geknickt oder versetzt",
-      "Der Strohhalm wird unter Wasser unsichtbar",
-      "Der Strohhalm biegt sich tatsächlich dauerhaft krumm",
-      "Der Strohhalm leuchtet rot"
+      "Der Halm wirkt genau an der Wasseroberfläche geknickt und leicht versetzt",
+      "Der Teil unter Wasser wirkt doppelt so dünn und völlig verschwommen",
+      "Der Halm erscheint kerzengerade, wirkt unter Wasser aber deutlich kürzer und dunkler",
+      "Der obere Teil spiegelt sich auf dem Kopf stehend an der Glaswand wider"
     ],
     "correctIndex": 0
   },
   {
     "id": "tech-011",
     "category": "ALLTAG_TECHNIK",
-    "question": "Schätzfrage: Wie viel Volt beträgt die normale Netzspannung an einer Haushalts-Steckdose in Deutschland?",
-    "explanation": "In Deutschland und ganz Europa liefern Steckdosen 230 Volt Wechselspannung – viel stärker als eine kleine 1,5-Volt-AA-Batterie, weshalb Sicherheit so wichtig ist!",
+    "question": "Strom-Schätzfrage: Wie hoch ist die normale elektrische Netzspannung (in Volt), die aus einer ganz normalen Haushalts-Steckdose in Deutschland kommt?",
+    "explanation": "Aus deutschen und europäischen Haushaltssteckdosen kommen 230 Volt Wechselspannung – über 150-mal so stark wie eine kleine 1,5-Volt-AA-Batterie, weshalb Sicherheit beim Strom so enorm wichtig ist!",
     "difficulty": "medium",
     "source": "BUNDLED_OFFLINE",
     "tags": [
@@ -322,18 +403,20 @@
       "Alltag",
       "Schätzen"
     ],
+    "phoneJokerHint": "Hier dein Eingrenzungs-Tipp aus dem Studio: Es ist spürbar weniger als Starkstrom für den Backofen, aber deutlich über 200!",
     "type": "ESTIMATION",
     "unit": "Volt",
-    "minRange": 50,
-    "maxRange": 500,
+    "minRange": 100,
+    "maxRange": 550,
     "correctValue": 230,
-    "tolerancePercent": 15
+    "tolerancePercent": 15,
+    "anchorHint": "Zum Vergleich: Eine normale AA-Batterie liefert 1,5 Volt, eine Autobatterie 12 Volt und ein Starkstromanschluss für den Küchenherd 400 Volt."
   },
   {
     "id": "tech-012",
     "category": "ALLTAG_TECHNIK",
-    "question": "Schätzfrage: In welcher Höhe (in Kilometern) umkreist die Internationale Raumstation ISS unsere Erde ungefähr?",
-    "explanation": "Die ISS fliegt in rund 400 bis 420 Kilometern Höhe mit etwa 28.000 km/h – die Astronautinnen und Astronauten erleben dort 16 Sonnenaufgänge an einem einzigen Tag!",
+    "question": "Weltraum-Schätzfrage: In welcher Höhe über der Erde (in Kilometern) umkreist die Internationale Raumstation ISS unseren Planeten ungefähr?",
+    "explanation": "Die ISS fliegt in rund 400 bis 420 Kilometern Höhe mit etwa 28.000 km/h um die Erde – das ist näher als die Luftlinie von Hamburg nach München, und die Crew sieht 16 Sonnenaufgänge am Tag!",
     "difficulty": "hard",
     "source": "BUNDLED_OFFLINE",
     "tags": [
@@ -341,39 +424,46 @@
       "Technik",
       "Schätzen"
     ],
+    "phoneJokerHint": "Viele schätzen viel zu hoch! Die Raumstation kreist gar nicht tausende Kilometer weit weg, sondern eher so hoch wie eine mittlere Autofahrt quer durch Süddeutschland.",
     "type": "ESTIMATION",
     "unit": "km",
     "minRange": 100,
-    "maxRange": 1200,
+    "maxRange": 1100,
     "correctValue": 420,
-    "tolerancePercent": 20
+    "tolerancePercent": 20,
+    "anchorHint": "Zum Vergleich: Ein Passagierflugzeug fliegt in rund 10 km Höhe, und die Luftlinie von Hamburg nach München beträgt etwa 610 km."
   },
   {
     "id": "tech-013",
     "category": "ALLTAG_TECHNIK",
-    "question": "Wie lernt eine moderne Sprach-KI (wie ein Chatbot) eigentlich, Texte zu schreiben und Fragen zu beantworten?",
-    "explanation": "Sprach-KIs verstehen die Welt nicht wie Menschen, sondern berechnen blitzschnell Wahrscheinlichkeiten aus Trainingsdaten – deshalb klingen sie sehr überzeugend, können aber manchmal auch Fehler erfinden (‚Halluzinationen‘)!",
+    "question": "Moderne Sprach-KIs schreiben Gedichte, erklären Mathe und helfen beim Programmieren. Wie lernen solche Chatbots eigentlich, passende Texte zu formulieren?",
+    "explanation": "Sprach-KIs verstehen die Welt nicht wie Menschen, sondern berechnen blitzschnell statistische Sprachmuster aus gewaltigen Trainingsdaten. Deshalb klingen sie sehr überzeugend, können aber manchmal auch Fehler erfinden!",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
       "KI",
-      "Digitales",
-      "Informatik"
+      "Informatik",
+      "Digitales"
     ],
+    "phoneJokerHint": "Niemand könnte alle möglichen Fragen der Welt vorher eintippen – und echte Gefühle hat Software nicht. Denk eher an eine gigantische Autovervollständigung auf Basis von Sprachmustern!",
+    "quickAnswer": "Statistische Sprachmuster",
+    "quickHint": "Die Software berechnet blitzschnell Wahrscheinlichkeiten aus gewaltigen Datenmengen, ohne ein eigenes Bewusstsein zu haben.",
+    "trueFalseStatement": "Eine moderne Sprach-KI erzeugt ihre Texte über gelernte Wahrscheinlichkeitsmuster und nicht aus eigenem menschlichem Bewusstsein.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Sie erkennt beim Training an riesigen Textmengen statistische Muster, welche Wörter und Zusammenhänge gut zusammenpassen",
-      "Sie speichert einfach nur ein einziges Schulbuch auswendig",
-      "Sie hat ein echtes menschliches Bewusstsein und Gefühle",
-      "Hinter dem Bildschirm tippen heimlich tausende Menschen live die Antworten ab"
+      "Programmierer tippen vorab Millionen fertige Frage-Antwort-Paare von Hand in eine Liste",
+      "Sie erkennen beim Training an riesigen Textmengen Muster, welche Wörter gut zusammenpassen",
+      "Sie kopieren bei jeder Anfrage live ganze Absätze aus Online-Lexika aneinander",
+      "Sie entwickeln durch das Rechnen eigene Gefühle und begreifen Sätze wie ein Gehirn"
     ],
-    "correctIndex": 0
+    "correctIndex": 1
   },
   {
     "id": "tech-014",
     "category": "ALLTAG_TECHNIK",
-    "question": "Was bedeutet „Phishing“ im Zusammenhang mit E-Mails, SMS oder Chat-Nachrichten?",
-    "explanation": "Typische Warnsignale für Phishing sind künstlicher Zeitdruck (‚Sofort klicken, sonst wird dein Konto gesperrt!‘) und seltsame Absender-Adressen oder Links.",
+    "question": "Plötzlich ploppt eine hektische Nachricht auf: ‚Dein Konto wird in 2 Stunden gesperrt – jetzt hier einloggen!‘ Wie heißt diese verbreitete Betrugsmasche im Netz?",
+    "explanation": "Bei Phishing (abgeleitet vom englischen ‚fishing‘ fürs Angeln) tarnen sich Betrüger als echte Firmen oder Freunde, um mit künstlichem Zeitdruck Passwörter und persönliche Daten abzufischen.",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
@@ -381,20 +471,25 @@
       "Netz-Sicherheit",
       "Digitales"
     ],
+    "phoneJokerHint": "Sprich die vier Wörter mal leise auf Englisch aus! Eines davon klingt nach Angeln – und genau nach diesem Prinzip werfen Betrüger im Netz ihre digitalen Köder aus.",
+    "quickAnswer": "Phishing",
+    "quickHint": "Das englische Fachwort klingt genau wie eine Freizeitbeschäftigung am See mit Köder und Haken.",
+    "trueFalseStatement": "Als ‚Phishing‘ bezeichnet man ein Sicherheitsprogramm, das gefährliche Links automatisch aus E-Mails herausfischt.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Betrügerische Nachrichten, die sich als echte Firmen oder Freunde tarnen, um Passwörter oder Daten abzufischen",
-      "Ein Computerspiel zum virtuellen Angeln",
-      "Ein schneller Weg, große Dateien zu komprimieren",
-      "Ein automatisches Sicherheits-Update fürs Smartphone"
+      "Tracking",
+      "Caching",
+      "Phishing",
+      "Mining"
     ],
-    "correctIndex": 0
+    "correctIndex": 2
   },
   {
     "id": "tech-015",
     "category": "ALLTAG_TECHNIK",
-    "question": "Wofür steht die Zwei-Faktor-Authentifizierung (2FA) beim Einloggen in ein wichtiges Konto?",
-    "explanation": "Selbst wenn jemand dein Passwort errät oder stiehlt, kommt die Person dank 2FA ohne dein Smartphone oder deinen zweiten Faktor nicht ins Konto hinein.",
+    "question": "Immer mehr Apps empfehlen die ‚Zwei-Faktor-Authentifizierung‘ (kurz 2FA). Was genau macht den Login damit so viel sicherer?",
+    "explanation": "Selbst wenn jemand dein Passwort errät oder stiehlt, kommt die Person dank 2FA ohne den zweiten Faktor – meistens einen kurzlebigen Einmal-Code auf deinem eigenen Smartphone – nicht in dein Konto!",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
@@ -402,41 +497,51 @@
       "Netz-Sicherheit",
       "Digitales"
     ],
+    "phoneJokerHint": "Ein Passwort einfach zweimal einzutippen hält keinen Dieb auf, der es schon kennt! Der Clou ist ein zweiter, völlig unabhängiger Schlüssel – meist auf deinem eigenen Gerät.",
+    "quickAnswer": "Zweiter Nachweis (z. B. Code)",
+    "quickHint": "Es kombiniert etwas, das du im Kopf weißt, mit etwas, das nur du physisch besitzt.",
+    "trueFalseStatement": "Mit aktivierter Zwei-Faktor-Authentifizierung reicht ein gestohlenes Passwort allein nicht aus, um sich einzuloggen.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Dass man das Passwort einfach zweimal eintippen muss",
-      "Dass zwei verschiedene Personen dasselbe Konto teilen",
-      "Dass sich das Passwort jeden Tag automatisch verdoppelt",
-      "Dass man neben dem Passwort noch einen zweiten Nachweis braucht – zum Beispiel einen Einmal-Code auf dem eigenen Handy"
+      "Man muss dasselbe Passwort direkt zweimal hintereinander fehlerfrei eintippen",
+      "Das Benutzerkonto wird automatisch auf zwei getrennten Servern gleichzeitig gesichert",
+      "Immer zwei verschiedene Personen müssen denselben Login gemeinsam freigeben",
+      "Neben dem Passwort braucht man einen zweiten Nachweis, etwa einen Einmal-Code auf dem Handy"
     ],
     "correctIndex": 3
   },
   {
     "id": "tech-016",
     "category": "ALLTAG_TECHNIK",
-    "question": "Was ist die wichtigste Aufgabe von „Cookies“, wenn du eine Website im Browser besuchst?",
-    "explanation": "Technisch notwendige Cookies sind praktisch (z. B. damit der Warenkorb voll bleibt). Werbe- oder Tracking-Cookies dagegen verfolgen dich quer durchs Netz – deshalb sollte man sie in Cookie-Bannern ablehnen!",
+    "question": "Kaum öffnest du eine Website, fragt ein Banner nach ‚Cookies‘. Was steckt technisch eigentlich hinter diesen digitalen ‚Keksen‘?",
+    "explanation": "Cookies sind winzige Textdateien in deinem Browser. Technisch notwendige Cookies merken sich etwa Sprache oder Warenkorb – Werbe-Cookies verfolgen dich dagegen quer durchs Netz und sollten im Banner abgelehnt werden!",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
       "Datenschutz",
-      "Netz-Sicherheit",
-      "Internet"
+      "Internet",
+      "Netz-Sicherheit"
     ],
+    "phoneJokerHint": "Denk mal an den Button ‚Alle ablehnen‘ auf Webseiten: Einen echten Virenschutz würde ja niemand ablehnen wollen! Es geht um kleine gespeicherte Infos über deine Einstellungen und dein Surfverhalten.",
+    "quickAnswer": "Kleine Textdateien im Browser",
+    "quickHint": "Manche sind praktisch für deinen Warenkorb, andere merken sich für Werbung, welche Seiten du besuchst.",
+    "trueFalseStatement": "Browser-Cookies sind Mini-Schutzprogramme, die deinen Computer aktiv vor Viren auf Webseiten bewahren.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Sie sind kleine Textdateien, die sich Einstellungen wie Sprache, Warenkorb oder leider manchmal auch dein Surfverhalten merken",
-      "Sie reinigen den Arbeitsspeicher deines Computers von Viren",
-      "Sie beschleunigen die WLAN-Funkwellen im Zimmer",
-      "Sie kühlen den Prozessor beim Videoschauen"
+      "Kleine Textdateien im Browser, die Einstellungen, Warenkörbe oder auch Surfspuren speichern",
+      "Winzige Schutzprogramme, die jede geöffnete Webseite live nach Computerviren durchsuchen",
+      "Komprimierte Bildpakete, damit Fotos und Videos im Mobilfunknetz schneller laden",
+      "Verschlüsselte Sicherheitskopien deiner Passwörter direkt beim Internetanbieter"
     ],
     "correctIndex": 0
   },
   {
     "id": "tech-017",
     "category": "ALLTAG_TECHNIK",
-    "question": "Wofür sorgt das kleine geschlossene Schloss-Symbol (bzw. „https://“) in der Adresszeile deines Browsers?",
-    "explanation": "HTTPS verschlüsselt den Transportweg, sodass niemand im offenen WLAN mitlesen kann. Achtung: Auch betrügerische Seiten können heute HTTPS nutzen – die Adresse selbst muss man trotzdem prüfen!",
+    "question": "In der Adresszeile deines Browsers steht vor modernen Webseiten ‚https://‘ statt nur ‚http://‘. Was garantiert dieses zusätzliche kleine ‚s‘ wirklich?",
+    "explanation": "HTTPS verschlüsselt den Transportweg zwischen deinem Gerät und dem Server, sodass im offenen WLAN niemand mitlesen kann. Achtung: Auch Betrugsseiten nutzen heute HTTPS – die Webadresse selbst muss man immer prüfen!",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
@@ -444,20 +549,25 @@
       "Internet",
       "Datenschutz"
     ],
+    "phoneJokerHint": "Stell dir ‚https://‘ wie einen zugeklebten Briefumschlag vor: Auf dem Postweg kann niemand mitlesen – aber ob der Absender ehrlich ist, prüft der Umschlag leider nicht!",
+    "quickAnswer": "Verschlüsselte Verbindung",
+    "quickHint": "Das ‚s‘ steht für ‚secure‘ und schützt den Transportweg deiner Daten vor neugierigen Mitlesern.",
+    "trueFalseStatement": "Wenn eine Internetadresse mit ‚https://‘ beginnt, garantiert das automatisch, dass die Seite seriös und kein Betrug ist.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Es blockiert automatisch jede Werbung",
-      "Es zeigt an, dass die Datenverbindung zwischen deinem Gerät und dem Server verschlüsselt übertragen wird",
-      "Es bedeutet, dass die Seite vom Staat betrieben wird",
-      "Es garantiert, dass alle Aussagen auf der Website zu 100 % wahr sind"
+      "Alle Inhalte und Fakten auf der Seite wurden vorab von einer offiziellen Stelle geprüft",
+      "Die Datenverbindung zwischen deinem Gerät und dem Server wird verschlüsselt übertragen",
+      "Die Website ist garantiert frei von Werbung, Tracking-Cookies und Betrugsversuchen",
+      "Die Webseite lädt über eine staatliche Spezialleitung deutlich schneller als normal"
     ],
     "correctIndex": 1
   },
   {
     "id": "tech-018",
     "category": "ALLTAG_TECHNIK",
-    "question": "Wie erzeugt ein Pumpspeicherkraftwerk in den Bergen – zum Beispiel im Schwarzwald – genau dann Strom, wenn gerade kein Wind weht?",
-    "explanation": "Pumpspeicherkraftwerke funktionieren wie gigantische Wasser-Akkus! Im Schwarzwald gibt es mehrere berühmte Anlagen (z. B. am Schluchsee), die in Sekunden Strom liefern können.",
+    "question": "Wind weht nicht immer und nachts scheint keine Sonne. Wie speichert ein Pumpspeicherkraftwerk – etwa am Schluchsee im Schwarzwald – gewaltige Energiemengen für windstille Stunden?",
+    "explanation": "Pumpspeicherkraftwerke funktionieren wie gigantische Wasser-Akkus: Bei Stromüberschuss pumpen sie Wasser ins obere Becken, und bei Bedarf stürzt es wieder hinab und treibt innerhalb von Sekunden Turbinen an!",
     "difficulty": "hard",
     "source": "JSON_IMPORT",
     "tags": [
@@ -465,20 +575,25 @@
       "Technik",
       "Schwarzwald"
     ],
+    "phoneJokerHint": "Schau genau auf den Namen: ‚Pump-speicher‘! In den Bergen brauchst du weder riesige Batterien noch Eis – einfach Schwerkraft und zwei Wasserbecken auf verschiedener Höhe.",
+    "quickAnswer": "Wasser bergauf pumpen & ablassen",
+    "quickHint": "Schon die erste Silbe des Namens verrät, wie hier zwei Seen auf unterschiedlicher Höhe wie ein riesiger Akku arbeiten.",
+    "trueFalseStatement": "Ein Pumpspeicherkraftwerk speichert Energie wie ein riesiger Wasser-Akku, indem es Wasser bei Stromüberschuss in ein höheres Becken pumpt.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Es wandelt Mondlicht über Spiegel in Strom um",
-      "Es speichert Wind in großen Luftballons unter der Erde",
-      "Es brennt heimlich Holz aus dem Wald",
-      "Bei Stromüberschuss pumpt es Wasser in ein oberes Becken; bei Bedarf rauscht das Wasser hinab durch Turbinen"
+      "Es speichert überschüssigen Strom in riesigen Lithium-Batteriehallen tief im Bergstollen",
+      "Es kühlt Seewasser mithilfe von Windstrom zu Eis, das später Dampfturbinen antreibt",
+      "Bei Stromüberschuss pumpt es Wasser bergauf; bei Bedarf rauscht es bergab durch Turbinen",
+      "Es presst Bergluft in Drucktanks und bläst damit bei Flaute die Windräder im Tal an"
     ],
-    "correctIndex": 3
+    "correctIndex": 2
   },
   {
     "id": "tech-019",
     "category": "ALLTAG_TECHNIK",
-    "question": "Fake oder No Fake? „Wenn man im Chat-Verlauf eine KI nach einem historischen Datum fragt, überprüft sie jedes Mal automatisch echte Geschichtsbücher und macht deshalb nie Faktenfehler.“",
-    "explanation": "Fake! Weil KIs wahrscheinliche Wortfolgen vorhersagen, erfinden sie manchmal überzeugend klingende Jahreszahlen oder Quellen. Für Referate oder Quiz-Training gilt daher: wichtige Fakten kurz verifizieren!",
+    "question": "Fake oder No Fake? ‚Fragt man eine Sprach-KI nach einer historischen Jahreszahl, schlägt sie diese jedes Mal automatisch in geprüften Geschichtsbüchern nach und macht nie Faktenfehler.‘",
+    "explanation": "Fake! Weil Sprach-KIs wahrscheinliche Wortfolgen vorhersagen, erfinden sie manchmal überzeugend klingende Jahreszahlen oder Quellen (‚Halluzinationen‘). Für Referate und Quiz-Training gilt daher: Wichtiges immer kurz gegenchecken!",
     "difficulty": "easy",
     "source": "JSON_IMPORT",
     "tags": [
@@ -486,20 +601,25 @@
       "KI",
       "Medienkompetenz"
     ],
+    "phoneJokerHint": "Lass dich nicht vom Satz ‚Computer machen keine Fehler‘ austricksen! Bei Sprach-KIs gibt es sogar ein eigenes Wort dafür, wenn sie Fakten einfach dazudichten.",
+    "quickAnswer": "Fake (KI kann halluzinieren)",
+    "quickHint": "Weil Chatbots wahrscheinliche Sätze berechnen, erfinden sie manchmal auch verblüffend echt klingende Falschinfos.",
+    "trueFalseStatement": "Sprach-KIs machen bei historischen Jahreszahlen niemals Fehler, weil sie jede Angabe automatisch in Fachbüchern überprüfen.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "No Fake – jede KI ist direkt mit allen Bibliotheken der Welt verbunden",
-      "No Fake – Fehler passieren nur bei Matheaufgaben",
-      "No Fake – Computer können sich bei Zahlen niemals irren",
-      "Fake – eine KI kann plausibel klingende, aber frei erfundene Fakten ausgeben (‚Halluzinationen‘), weshalb man Wichtiges gegenchecken sollte"
+      "No Fake – Computer können sich bei Zahlen und Jahreszahlen technisch gar nicht irren",
+      "No Fake – jede Sprach-KI gleicht jede Zahl vorab live mit geprüften Lexika ab",
+      "Fake – Fehler entstehen bei KIs nur dann, wenn die Frage auf Deutsch statt Englisch gestellt wird",
+      "Fake – eine KI kann überzeugend klingende Fehler erfinden, sogenannte Halluzinationen"
     ],
     "correctIndex": 3
   },
   {
     "id": "tech-020",
     "category": "ALLTAG_TECHNIK",
-    "question": "Welches Bauteil in einem Fahrrad-Dynamo oder einer Windkraftanlage verwandelt Drehbewegung direkt in elektrischen Strom?",
-    "explanation": "Bewegt sich ein Magnet an einer Kupferspule vorbei, entsteht elektrische Spannung (elektromagnetische Induktion) – das Grundprinzip fast aller Kraftwerke weltweit!",
+    "question": "Ob am Fahrrad-Dynamo oder ganz oben in einer riesigen Windkraftanlage: Welches zentrale Bauteil verwandelt dort Drehbewegung direkt in elektrischen Strom?",
+    "explanation": "In einem Generator drehen sich Magnet und Kupferspule gegeneinander und erzeugen durch elektromagnetische Induktion elektrische Spannung – das gemeinsame Grundprinzip fast aller Kraftwerke weltweit!",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
@@ -507,148 +627,187 @@
       "Windkraft",
       "Technik"
     ],
+    "phoneJokerHint": "Geh die vier Bauteile nach ihrer Aufgabe durch: Einer verändert nur die Spannung, einer speichert Ladung, einer schaltet – gesucht ist der echte ‚Erzeuger‘ aus dem Lateinischen!",
+    "quickAnswer": "Generator",
+    "quickHint": "In seinem Inneren erzeugen Magnet und Kupferspule durch Bewegung Spannung – der Name stammt vom lateinischen Wort für ‚erzeugen‘.",
+    "trueFalseStatement": "In einer Windkraftanlage verwandelt ein Transformator die Drehbewegung der Rotorblätter direkt in elektrischen Strom.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Ein Lautsprecher",
-      "Ein Kondensator",
+      "Ein Generator",
       "Ein Transformator",
-      "Ein Generator (mit Spule und Magnet)"
+      "Ein Kondensator",
+      "Ein Transistor"
     ],
-    "correctIndex": 3
+    "correctIndex": 0
   },
   {
     "id": "tech-021",
     "category": "ALLTAG_TECHNIK",
-    "question": "Warum haben viele moderne Brücken und Eisenbahnschienen kleine Metall-Fugen oder Dehnungsübergänge eingebaut?",
-    "explanation": "Fast alle festen Stoffe dehnen sich bei Wärme aus und ziehen sich bei Kälte zusammen – eine 100 Meter lange Stahlbrücke kann im Hochsommer mehrere Zentimeter länger sein als im Winter!",
+    "question": "Auf vielen Stahlbrücken rattert es kurz, wenn du über seltsame Metallzacken in der Fahrbahn fährst. Warum bauen Ingenieurinnen und Ingenieure diese Dehnungsfugen ein?",
+    "explanation": "Fast alle festen Stoffe dehnen sich bei Wärme aus und ziehen sich bei Kälte wieder zusammen – eine 100 Meter lange Stahlbrücke kann im Hochsommer tatsächlich mehrere Zentimeter länger sein als im Winter! Ohne die beweglichen Metallzacken würde der gewaltige Druck die Fahrbahn sprengen.",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
-      "Alltag",
-      "Technik",
-      "Physik"
+      "Brückenbau",
+      "Wärmeausdehnung",
+      "Physik",
+      "Technik"
     ],
+    "phoneJokerHint": "Hör mal, hier im Studio haben wir gerade an ein Thermometer gedacht: Wenn es warm wird, dehnen sich Stoffe aus – und das gilt nicht nur für Flüssigkeiten, sondern sogar für tonnenschweren Brückenstahl!",
+    "quickAnswer": "Wärmeausdehnung ausgleichen",
+    "quickHint": "Denk daran, was mit Metall passiert, wenn die Sommersonne es auf über 50 Grad aufheizt.",
+    "trueFalseStatement": "Eine lange Stahlbrücke kann im heißen Hochsommer mehrere Zentimeter länger sein als bei frostigen Wintertemperaturen.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Damit Regenwasser schneller abfließt",
-      "Damit die Züge beim Fahren lauter klackern",
-      "Damit sich Stahl und Beton bei Sommerhitze ausdehnen können, ohne sich zu verbiegen oder zu reißen",
-      "Um beim Bau Material zu sparen"
+      "Damit sich die Brücke bei Sommerhitze ausdehnen kann, ohne zu reißen",
+      "Damit Regen- und Schmelzwasser kontrolliert unter der Brücke abfließt",
+      "Damit Erschütterungen von schweren Lkw wie durch Stoßdämpfer abgefedert werden",
+      "Damit die Fahrbahn bei Glatteis im Winter mehr Grip für Autoreifen bietet"
     ],
-    "correctIndex": 2
+    "correctIndex": 0
   },
   {
     "id": "tech-022",
     "category": "ALLTAG_TECHNIK",
-    "question": "Spiegel-Experiment: Du stehst genau 1 Meter vor einem großen, flachen Wandspiegel. Wie weit scheint dein Spiegelbild hinter dem Spiegel von dir entfernt zu sein?",
-    "explanation": "Ein ebener Spiegel erzeugt das virtuelle Bild genauso weit scheinbar hinter dem Glas, wie du davor stehst: 1 Meter bis zum Spiegel plus 1 Meter dahinter ergeben 2 Meter Abstand!",
+    "question": "Studio-Experiment mit dem Maßband: Du stellst dich genau 1 Meter vor einen großen, völlig flachen Wandspiegel und blickst hinein. In welcher Entfernung von dir scheint dein Spiegelbild zu stehen?",
+    "explanation": "Das Licht wandert von dir 1 Meter zum Spiegel und 1 Meter zurück in deine Augen – dein Gehirn verlängert die Strahlen geradeaus hinter das Glas. Deshalb wirkt dein Spiegelbild genau 1 Meter hinter der Scheibe, also insgesamt 2 Meter von dir entfernt!",
     "difficulty": "hard",
     "source": "JSON_IMPORT",
     "tags": [
       "Spiegel",
-      "Licht",
       "Optik",
-      "Experiment"
-    ],
-    "type": "EXPERIMENT_PREDICTION",
-    "options": [
-      "Genau 4 Meter von dir entfernt",
-      "Genau 50 Zentimeter von dir entfernt",
-      "Direkt auf der Glasoberfläche (1 Meter von dir entfernt)",
-      "Genau 2 Meter von dir entfernt (1 Meter vor + 1 Meter scheinbar hinter dem Spiegel)"
-    ],
-    "correctIndex": 3
-  },
-  {
-    "id": "tech-023",
-    "category": "ALLTAG_TECHNIK",
-    "question": "Magnet-Experiment: Du legst eine Büroklammer auf ein dünnes Blatt Papier und fährst mit einem starken Magneten dicht unter dem Papier entlang. Was passiert?",
-    "explanation": "Magnetfelder dringen problemlos durch Papier, Holz, Kunststoff, Glas und sogar Wasser hindurch! Nur spezielle magnetische Metalle wie Eisen können ein Magnetfeld umlenken.",
-    "difficulty": "easy",
-    "source": "JSON_IMPORT",
-    "tags": [
-      "Magnetismus",
-      "Alltag",
-      "Experiment"
-    ],
-    "type": "EXPERIMENT_PREDICTION",
-    "options": [
-      "Die Büroklammer wird vom Magneten abgestoßen und fliegt weg",
-      "Nichts – Papier blockiert Magnetfelder vollständig",
-      "Das Papier fängt an zu vibrieren, die Klammer bleibt stehen",
-      "Die Büroklammer folgt dem Magneten wie ferngesteuert über das Papier"
-    ],
-    "correctIndex": 3
-  },
-  {
-    "id": "tech-024",
-    "category": "ALLTAG_TECHNIK",
-    "question": "Hebel-Experiment: Du versuchst, eine schwere Tür einmal ganz dicht an den Scharnieren (Angeln) und einmal ganz außen am Türgriff aufzudrücken. Wo brauchst du viel weniger Kraft?",
-    "explanation": "Je größer der Abstand zum Drehpunkt (Scharnier), desto größer die Hebelwirkung! Darum sitzen Türgriffe immer ganz außen – und Nussknacker oder Schraubenschlüssel nutzen dasselbe Gesetz.",
-    "difficulty": "medium",
-    "source": "JSON_IMPORT",
-    "tags": [
-      "Mechanik",
-      "Alltag",
-      "Physik",
-      "Experiment"
-    ],
-    "type": "EXPERIMENT_PREDICTION",
-    "options": [
-      "In der exakten Mitte der Tür",
-      "Ganz außen am Türgriff – wegen des längeren Hebelarms",
-      "Ganz dicht an den Scharnieren",
-      "Beide Stellen erfordern exakt dieselbe Kraft"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "tech-025",
-    "category": "ALLTAG_TECHNIK",
-    "question": "Licht- & Schatten-Experiment: Du hältst deine Hand zwischen eine Taschenlampe und eine weiße Wand und bewegst die Hand dann näher an die Taschenlampe heran. Was passiert mit dem Schatten an der Wand?",
-    "explanation": "Je näher die Hand an der Lichtquelle ist, desto mehr Lichtstrahlen fängt sie in einem breiteren Winkel ab – der Schattenkegel dahinter wird riesig! So entstehen auch beeindruckende Schattenspiele.",
-    "difficulty": "easy",
-    "source": "JSON_IMPORT",
-    "tags": [
       "Licht",
-      "Optik",
       "Experiment"
     ],
+    "phoneJokerHint": "Probier es im Kopf mal wie beim Blick durch ein Fenster: Wenn du einen Schritt zurückgehst, weicht auch dein Doppelgänger im Spiegel einen ganzen Schritt zurück – der Abstand wächst also immer doppelt so schnell!",
+    "quickAnswer": "2 Meter entfernt",
+    "quickHint": "Dein Spiegelbild steht scheinbar genauso tief hinter der Wand, wie du vor dem Glas stehst – zähle beide Strecken zusammen.",
+    "trueFalseStatement": "Wenn du genau einen Meter vor einem ebenen Wandspiegel stehst, erscheint dein Spiegelbild in genau einem Meter Entfernung von dir.",
+    "trueFalseIsTrue": false,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Der Schatten schrumpft auf Erbsengröße",
-      "Der Schatten dreht sich auf den Kopf",
-      "Der Schatten wird deutlich größer (und am Rand etwas unschärfer)",
-      "Der Schatten verschwindet komplett"
+      "In 1 Meter Entfernung – direkt auf der Oberfläche des Glases",
+      "In 1,5 Metern Entfernung – weil das Glas das Licht leicht bremst",
+      "In 2 Metern Entfernung – genauso weit scheinbar hinter dem Spiegel wie du davor",
+      "In 0,5 Metern Entfernung – weil der Spiegel den Weg des Lichts halbiert"
     ],
     "correctIndex": 2
   },
   {
-    "id": "tech-026",
+    "id": "tech-023",
     "category": "ALLTAG_TECHNIK",
-    "question": "Strom-Experiment: Du baust einen Stromkreis mit einer Batterie und zwei kleinen Lämpchen hintereinander (Reihenschaltung). Was passiert mit dem zweiten Lämpchen, wenn du das erste herausschraubst?",
-    "explanation": "In einer Reihenschaltung gibt es nur einen einzigen Weg für den Strom. Schraubst du eine Lampe heraus, ist der Kreis unterbrochen. Im Haus sind Lampen deshalb parallel geschaltet!",
+    "question": "Studio-Experiment am Tisch: Auf einem Blatt Zeichenpapier liegt eine Büroklammer aus Stahl, und du führst einen starken Stabmagneten dicht an der Unterseite des Papiers entlang. Was passiert?",
+    "explanation": "Magnetfelder durchdringen nicht-magnetische Materialien wie Papier, Holz, Glas oder sogar deine Hand fast ungehindert! Deshalb zieht der Magnet die eisenhaltige Büroklammer durch das Blatt hindurch an und lenkt sie wie von Zauberhand.",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Magnetismus",
+      "Kräfte",
+      "Alltag",
+      "Experiment"
+    ],
+    "phoneJokerHint": "Kleiner Tipp aus dem Studio: Denk an Kühlschrankmagnete! Die halten schließlich auch dicke Postkarten oder mehrere Zettel gleichzeitig an der Tür fest.",
+    "quickAnswer": "Sie folgt dem Magneten",
+    "quickHint": "Überlege, ob ein dünnes Blatt Papier eine unsichtbare Anziehungskraft wirklich aufhalten kann.",
+    "trueFalseStatement": "Ein Magnetfeld kann nicht nur durch Papier und Holz, sondern sogar durch Glas und Wasser hindurch auf eine Büroklammer wirken.",
+    "trueFalseIsTrue": true,
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Die Büroklammer bleibt reglos liegen, weil Papier das Magnetfeld abschirmt",
+      "Die Büroklammer gleitet wie ferngesteuert direkt mit dem Magneten mit",
+      "Die Büroklammer richtet sich nur kurz auf, kann sich aber nicht fortbewegen",
+      "Die Büroklammer wird durch das Papier hindurch vom Magneten weggestoßen"
+    ],
+    "correctIndex": 1
+  },
+  {
+    "id": "tech-024",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Studio-Experiment an einer massiven Holztür: Du drückst die Tür einmal ganz dicht an den Scharnieren auf und beim zweiten Versuch ganz außen am Türgriff. Wo brauchst du am wenigsten Kraft?",
+    "explanation": "Eine Tür funktioniert wie ein einseitiger Hebel mit den Scharnieren als Drehpunkt: Je größer dein Abstand zum Drehpunkt ist, desto weniger Kraft brauchst du – dafür legt deine Hand beim Öffnen einen längeren Weg zurück!",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
+      "Hebelgesetz",
+      "Mechanik",
+      "Physik",
+      "Experiment"
+    ],
+    "phoneJokerHint": "Stell dir eine Wippe oder einen Schraubenschlüssel vor: Warum baut wohl niemand einen Türgriff direkt neben die Angeln, und warum haben Nussknacker so lange Griffe?",
+    "quickAnswer": "Außen am Türgriff",
+    "quickHint": "Erinnere dich an eine Wippe auf dem Spielplatz: Wo musst du sitzen, um jemand Schwereren leicht hochzuheben?",
+    "trueFalseStatement": "Je näher du beim Öffnen einer schweren Tür an den Scharnieren drückst, desto weniger Kraft musst du aufwenden.",
+    "trueFalseIsTrue": false,
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Ganz dicht an den Scharnieren – weil dort der Weg beim Öffnen am kürzesten ist",
+      "Genau in der Türmitte – weil sich dort das Gewicht der Tür perfekt ausgleicht",
+      "An allen Stellen exakt gleich viel – weil sich das Gewicht der Tür nicht ändert",
+      "Ganz außen am Türgriff – weil dort der Abstand zum Drehpunkt am größten ist"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "tech-025",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Studio-Experiment im Dunkeln: Eine Taschenlampe strahlt auf eine weiße Wand, und du hältst deine Hand mitten in den Lichtkegel. Was passiert mit dem Schatten an der Wand, wenn du deine Hand näher zur Taschenlampe bewegst?",
+    "explanation": "Licht breitet sich geradlinig aus und fächert sich von der Taschenlampe wie ein Trichter auf. Je näher deine Hand an der Lampe ist, desto mehr Lichtstrahlen blockiert sie – und dahinter wächst der Schatten an der Wand riesig an!",
+    "difficulty": "easy",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Optik",
+      "Licht und Schatten",
+      "Physik",
+      "Experiment"
+    ],
+    "phoneJokerHint": "Mach den Test kurz mit den Augen: Wenn ein Freund direkt vor dem Beamer im Klassenzimmer steht, wirft er dann einen winzigen oder einen gigantischen Schatten auf die Tafel?",
+    "quickAnswer": "Der Schatten wird größer",
+    "quickHint": "Stell dir vor, du hältst deinen Daumen ganz dicht vor dein Auge – wie viel von einem ganzen Haus kannst du damit verdecken?",
+    "trueFalseStatement": "Wenn du einen Gegenstand näher an eine Taschenlampe heranführst, wächst sein Schatten an der dahinterliegenden Wand.",
+    "trueFalseIsTrue": true,
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Der Schatten wird deutlich größer und am Rand etwas unschärfer",
+      "Der Schatten wird kleiner, dafür aber messerscharf abgegrenzt",
+      "Der Schatten bleibt gleich groß, wandert aber langsam nach oben",
+      "Der Schatten wird deutlich heller und verblasst fast vollständig"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "tech-026",
+    "category": "ALLTAG_TECHNIK",
+    "question": "Studio-Experiment mit Strom: Auf dem Tisch leuchten zwei Lämpchen an einer Batterie, die in einer einzigen Leitung direkt hintereinander geschaltet sind (Reihenschaltung). Was passiert mit dem zweiten Lämpchen, wenn du das erste herausschraubst?",
+    "explanation": "In einer Reihenschaltung fließt der Strom wie Wasser durch einen einzigen Schlauch von einem Lämpchen ins nächste. Schraubst du ein Lämpchen heraus, entsteht eine Lücke – der gesamte Stromfluss stoppt sofort! Genau deshalb sind Lampen in Wohnungen parallel geschaltet.",
+    "difficulty": "medium",
+    "source": "JSON_IMPORT",
+    "tags": [
+      "Stromkreis",
       "Elektrizität",
       "Technik",
       "Experiment"
     ],
+    "phoneJokerHint": "Erinnerst du dich an alte Lichterketten am Weihnachtsbaum? Wenn da ein einziges Birnchen kaputtging, stand plötzlich der ganze Baum im Dunkeln – genau dieses Prinzip steckt dahinter!",
+    "quickAnswer": "Es geht auch aus",
+    "quickHint": "Der elektrische Strom braucht immer einen geschlossenen Rundweg – wie eine Modelleisenbahn ohne fehlendes Gleisstück.",
+    "trueFalseStatement": "Wenn bei einer Reihenschaltung aus zwei Lämpchen das erste herausgeschraubt wird, leuchtet das zweite Lämpchen doppelt so hell weiter.",
+    "trueFalseIsTrue": false,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Das zweite Lämpchen leuchtet plötzlich doppelt so hell",
-      "Es passiert gar nichts – das zweite leuchtet unverändert weiter",
-      "Das zweite Lämpchen geht sofort ebenfalls aus",
-      "Das zweite Lämpchen flackert rot"
+      "Es leuchtet plötzlich doppelt so hell, weil es die ganze Energie bekommt",
+      "Es leuchtet unverändert weiter, weil der Strom über das Kabel abkürzt",
+      "Es geht sofort ebenfalls aus, weil der Stromkreis unterbrochen ist",
+      "Es glimmt noch einige Sekunden schwach nach, bevor es langsam erlischt"
     ],
     "correctIndex": 2
   },
   {
     "id": "tech-027",
     "category": "ALLTAG_TECHNIK",
-    "question": "Schätzfrage: Wie hoch ist eine moderne große Windkraftanlage an Land heute ungefähr – vom Boden bis zur höchsten Spitze eines Rotorblatts?",
-    "explanation": "Moderne Windräder an Land erreichen heute oft Gesamthöhen zwischen 200 und 250 Metern – deutlich höher als der Kölner Dom (157 m)! In größerer Höhe weht der Wind gleichmäßiger und stärker.",
+    "question": "Schätzfrage aus der Energiewelt: Wie hoch ist eine moderne, große Windkraftanlage an Land heute vom Boden bis zur höchsten Spitze eines Rotorblatts ungefähr?",
+    "explanation": "Moderne Windkraftanlagen an Land erreichen heute Gesamthöhen von rund 220 Metern (oft zwischen 200 und 250 Metern) – damit ragen ihre Rotorblätter über 60 Meter höher in den Himmel als der Kölner Dom! Dort oben weht der Wind stärker und viel gleichmäßiger.",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
@@ -657,375 +816,475 @@
       "Technik",
       "Schätzen"
     ],
+    "phoneJokerHint": "Kleiner Maßstab aus dem Studio: Moderne Windräder überragen den Kölner Dom inzwischen deutlich, bleiben aber ein ganzes Stück unter dem 368 Meter hohen Berliner Fernsehturm.",
     "type": "ESTIMATION",
     "unit": "m",
     "minRange": 50,
-    "maxRange": 400,
+    "maxRange": 300,
     "correctValue": 220,
-    "tolerancePercent": 20
+    "tolerancePercent": 20,
+    "anchorHint": "Zum Vergleich: Der Kölner Dom ist rund 157 Meter hoch."
   },
   {
     "id": "tech-028",
     "category": "ALLTAG_TECHNIK",
-    "question": "Schätzfrage: Welche Höchstgeschwindigkeit (in km/h) erreicht ein deutscher ICE 3 im regulären Fahrgastbetrieb auf Schnellfahrstrecken?",
-    "explanation": "Auf ausgewählten Schnellfahrstrecken – etwa zwischen Frankfurt und Köln oder auf Teilen der Rheintalbahn – rollt der ICE 3 planmäßig mit bis zu 300 km/h!",
+    "question": "Schätzfrage auf Schienen: Mit welcher Höchstgeschwindigkeit rast ein ICE 3 in Deutschland im regulären Fahrgastbetrieb über die schnellsten Neubaustrecken?",
+    "explanation": "Im regulären Fahrgastbetrieb erreicht der ICE 3 auf deutschen Schnellfahrstrecken bis zu 300 km/h – das sind über 83 Meter pro Sekunde! In jeder einzelnen Sekunde saust der Zug also fast über die komplette Länge eines Fußballfelds.",
     "difficulty": "easy",
     "source": "JSON_IMPORT",
     "tags": [
+      "Eisenbahn",
       "Verkehr",
       "Technik",
       "Schätzen"
     ],
+    "phoneJokerHint": "Vergleich es mal mit der Autobahn und dem Regionalzug: Auf den schnellsten Strecken wie zwischen Köln und Frankfurt ist der ICE 3 fast doppelt so schnell wie ein Regionalexpress – eine richtig runde Hunderterzahl!",
     "type": "ESTIMATION",
     "unit": "km/h",
     "minRange": 100,
-    "maxRange": 500,
+    "maxRange": 380,
     "correctValue": 300,
-    "tolerancePercent": 15
+    "tolerancePercent": 12,
+    "anchorHint": "Zum Vergleich: Ein normaler Regionalexpress schafft auf deutschen Gleisen meistens bis zu 160 km/h."
   },
   {
     "id": "tech-029",
     "category": "ALLTAG_TECHNIK",
-    "question": "Schätzfrage: Wie viele Sekunden braucht das Licht der Sonne ungefähr, bis es durchs Weltall auf unserer Erde ankommt?",
-    "explanation": "Obwohl Licht rasante 300.000 km pro Sekunde schafft, ist die Sonne rund 150 Millionen Kilometer entfernt – das Licht ist daher etwa 500 Sekunden (gut 8 Minuten und 20 Sekunden) unterwegs!",
+    "question": "Schätzfrage mit Lichtgeschwindigkeit: Wie viele Sekunden ist ein Lichtstrahl von der Sonne unterwegs, bis er nach seiner Reise durchs All auf unserer Erde ankommt?",
+    "explanation": "Obwohl Licht unfassbare 300.000 Kilometer pro Sekunde schafft, braucht es für die rund 150 Millionen Kilometer bis zur Erde etwa 500 Sekunden – also gut 8 Minuten und 20 Sekunden! Wenn du in die Sonne blinzelst, siehst du sie also immer so, wie sie vor über acht Minuten aussah.",
     "difficulty": "hard",
     "source": "JSON_IMPORT",
     "tags": [
-      "Licht",
+      "Lichtgeschwindigkeit",
       "Weltraum",
       "Physik",
       "Schätzen"
     ],
+    "phoneJokerHint": "Hier im Studio haben wir eine super Eselsbrücke: Das Sonnenlicht braucht etwas mehr als acht Minuten bis zur Erde – rechne diese Minuten einfach grob in Sekunden um!",
     "type": "ESTIMATION",
     "unit": "Sekunden",
     "minRange": 60,
-    "maxRange": 1200,
+    "maxRange": 1500,
     "correctValue": 500,
-    "tolerancePercent": 15
+    "tolerancePercent": 15,
+    "anchorHint": "Zum Vergleich: Licht rast mit rund 300.000 Kilometern pro Sekunde, und die Sonne ist etwa 150 Millionen Kilometer von uns entfernt."
   },
   {
     "id": "ai-geschichte-305",
     "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Im August 1888 schrieb Bertha Benz mit ihren beiden Söhnen Technikgeschichte, als sie heimlich von Mannheim nach Pforzheim aufbrach. Was war das Besondere an dieser Reise?",
-    "explanation": "Bertha Benz wollte beweisen, dass der Motorwagen ihres Mannes Carl Benz wirklich alltagstauglich ist. Unterwegs kaufte sie Waschbenzin in einer Apotheke – das war damit die allererste Tankstelle der Welt!",
+    "question": "Im August 1888 startete Bertha Benz frühmorgens heimlich mit ihren beiden Söhnen von Mannheim nach Pforzheim – und schrieb damit Weltgeschichte. Was genau machten die drei?",
+    "explanation": "Bertha Benz wollte der skeptischen Welt beweisen, dass der Motorwagen ihres Mannes Carl Benz wirklich alltagstauglich ist! Unterwegs kaufte sie in Wiesloch Waschbenzin in einer Apotheke – die wurde damit zur ersten Tankstelle der Welt.",
     "difficulty": "easy",
     "source": "AI_GENERATED",
     "tags": [
-      "Geschichte",
       "Erfindungen",
+      "Mobilität",
       "Persönlichkeiten",
-      "Mobilität"
+      "Geschichte"
     ],
+    "phoneJokerHint": "Schau dir mal ihren Nachnamen ganz genau an – den kennst du garantiert von der Straße! Es ging um die Erfindung ihres Mannes Carl, und damals gab es dafür noch nicht einmal Tankstellen.",
+    "quickAnswer": "Erste Überlandfahrt mit Auto",
+    "quickHint": "Ihr Nachname steht noch heute als weltberühmte Marke auf Millionen Fahrzeugen.",
+    "trueFalseStatement": "Auf ihrer berühmten Fahrt von Mannheim nach Pforzheim kaufte Bertha Benz den Treibstoff für ihren Motorwagen in einer Apotheke.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Sie flogen erstmals mit einem Heißluftballon über den Schwarzwald",
-      "Sie unternahmen die allererste Überlandfahrt der Welt mit einem Auto",
-      "Sie fuhren mit dem ersten elektrischen Hochgeschwindigkeitszug",
-      "Sie testeten die ersten Fahrräder mit luftgefüllten Gummireifen"
+      "Sie überquerten als erste Menschen in einem Heißluftballon den Schwarzwald",
+      "Sie unternahmen die allererste Überlandfahrt der Geschichte mit einem Auto",
+      "Sie testeten die ersten serienreifen Fahrräder mit luftgefüllten Gummireifen",
+      "Sie fuhren auf der ersten elektrisch betriebenen Eisenbahnstrecke Deutschlands"
     ],
     "correctIndex": 1
   },
   {
     "id": "ai-geschichte-306",
     "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Spannende Abstimmung im Deutschen Bundestag: Was passiert in unserer Demokratie, wenn über ein neues Gesetz abgestimmt wird und genau gleich viele Abgeordnete mit „Ja“ wie mit „Nein“ stimmen?",
-    "explanation": "Im Bundestag gilt eine klare Regel: Bei Stimmengleichheit ist ein Antrag abgelehnt. Nur wenn mehr Abgeordnete dafür als dagegen stimmen, kommt ein Gesetz durch.",
+    "question": "Hochspannung im Deutschen Bundestag: Über ein neues Gesetz wird abgestimmt – und am Ende stehen exakt gleich viele Ja- wie Nein-Stimmen auf der Anzeige. Was passiert laut Geschäftsordnung?",
+    "explanation": "Im Bundestag gilt eine glasklare demokratische Regel: Für ein neues Gesetz braucht es mehr Ja- als Nein-Stimmen. Bei exakter Stimmengleichheit fehlt diese Mehrheit – der Antrag ist damit sofort abgelehnt!",
     "difficulty": "medium",
     "source": "AI_GENERATED",
     "tags": [
+      "Bundestag",
       "Demokratie",
       "Politik",
-      "Bundestag",
       "Gesellschaft"
     ],
+    "phoneJokerHint": "Überleg mal wie im Sport oder bei einer Abstimmung in eurer Klasse: Wenn genau die Hälfte für etwas ist und genau die andere Hälfte dagegen, gibt es dann wirklich eine Mehrheit dafür?",
+    "quickAnswer": "Antrag ist abgelehnt",
+    "quickHint": "In einer Demokratie braucht eine Veränderung eine echte Mehrheit – Gleichstand reicht dafür nicht.",
+    "trueFalseStatement": "Herrscht bei einer Gesetzesabstimmung im Deutschen Bundestag exakte Stimmengleichheit, gibt die Stimme der Bundeskanzlerin oder des Bundeskanzlers den Ausschlag.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Das Gesetz ist abgelehnt, weil es keine Mehrheit bekommen hat",
-      "Die Stimme der Bundeskanzlerin oder des Bundeskanzlers zählt doppelt",
-      "Der Bundespräsident wirft im Plenum eine Münze zur Entscheidung",
-      "Das Gesetz tritt automatisch für genau ein Probejahr in Kraft"
+      "Die Stimme der Bundestagspräsidentin oder des Bundestagspräsidenten entscheidet",
+      "Die Abstimmung muss eine Woche später noch einmal komplett wiederholt werden",
+      "Der Bundesrat übernimmt automatisch die endgültige Entscheidung über das Gesetz",
+      "Der Gesetzesvorschlag ist abgelehnt, weil er keine Mehrheit erreicht hat"
     ],
-    "correctIndex": 0
+    "correctIndex": 3
   },
   {
     "id": "ai-geschichte-alltag-109",
     "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Woher stammt eigentlich die Redewendung „etwas auf dem Kerbholz haben“, wenn jemand heimlich etwas angestellt hat?",
-    "explanation": "Im Mittelalter konnten viele Menschen nicht schreiben, deshalb schnitzte man Schulden in ein der Länge nach gespaltenes Holzstück. Gläubiger und Schuldner behielten je eine Hälfte – so konnte niemand heimlich Kerben hinzufügen oder wegschnitzen.",
+    "question": "Wenn jemand heimlich etwas ausgefressen hat, sagt man oft, die Person habe „etwas auf dem Kerbholz“. Woher stammt diese Redewendung ursprünglich?",
+    "explanation": "Im Mittelalter konnten nur wenige Menschen lesen und schreiben, deshalb schnitzte man Schulden quer in ein längs gespaltenes Holzstück. Gläubiger und Schuldner behielten je eine Hälfte – beim Aneinanderlegen konnte niemand schummeln oder heimlich Kerben wegschnitzen!",
     "difficulty": "medium",
     "source": "AI_GENERATED",
     "tags": [
-      "Geschichte",
-      "Sprache",
+      "Redewendungen",
       "Mittelalter",
-      "Alltag"
+      "Sprache",
+      "Geschichte"
     ],
+    "phoneJokerHint": "Denk mal an eine Zeit, in der fast niemand schreiben konnte, aber trotzdem aufgeschrieben werden musste, wer beim Wirt oder Händler noch Geld schuldig war – ein gespaltenes Holz war da absolut betrugssicher!",
+    "quickAnswer": "Mittelalterliche Schuldenkerben",
+    "quickHint": "Früher war das ein fälschungssicheres Quittungs-System für Menschen, die nicht schreiben konnten.",
+    "trueFalseStatement": "Das mittelalterliche Kerbholz wurde der Länge nach gespalten, damit Schuldner und Gläubiger jeweils eine passende Hälfte zur Kontrolle behalten konnten.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Aus der Seefahrt, wo Seeleute jeden überstandenen Sturm in den Schiffsmast schnitzten.",
-      "Aus alten Schulklassen, in denen Fehler in die hölzerne Schulbank geritzt wurden.",
-      "Aus der Römerzeit, als Soldaten ihre Dienstjahre auf einem Holzbrett zählten.",
-      "Aus dem Mittelalter, als Schulden mit Kerben in ein geteiltes Holzstäbchen geritzt wurden."
+      "Aus dem Mittelalter, als Schulden als Kerben in ein geteiltes Holzstäbchen geritzt wurden",
+      "Aus der Seefahrt, wo jeder Regelverstoß an Bord in den Schiffsmast geschnitzt wurde",
+      "Aus dem alten Handwerk, wo Lehrlinge ihre misslungenen Werkstücke an einem Balken zählten",
+      "Aus der Römerzeit, als Soldaten ihre Strafen auf einer hölzernen Diensttafel festhielten"
     ],
-    "correctIndex": 3
+    "correctIndex": 0
   },
   {
     "id": "ai-geschichte-pyramide-110",
     "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Schätzfrage aus der Weltgeschichte: Wie hoch war die berühmte Cheops-Pyramide im Alten Ägypten ursprünglich, als sie vor über 4500 Jahren fertiggestellt wurde?",
-    "explanation": "Ursprünglich ragte die Cheops-Pyramide rund 147 Meter in den Himmel und war damit fast 4000 Jahre lang das höchste Bauwerk der Erde. Heute ist sie durch Verwitterung und die fehlende Spitze etwa 139 Meter hoch.",
+    "question": "Schätzfrage aus dem Alten Ägypten: Wie hoch war die berühmte Cheops-Pyramide von Gizeh ursprünglich, als sie vor über 4500 Jahren komplett fertiggestellt wurde?",
+    "explanation": "Ursprünglich ragte die Cheops-Pyramide stolze 147 Meter in den Wüstenhimmel und trug eine glatt polierte Kalksteinverkleidung. Heute ist sie ohne Spitze und durch Jahrtausende der Verwitterung noch etwa 139 Meter hoch – immer noch so hoch wie ein Wolkenkratzer mit rund 45 Stockwerken!",
     "difficulty": "hard",
     "source": "AI_GENERATED",
     "tags": [
-      "Geschichte",
       "Ägypten",
-      "Bauwerke",
+      "Antike",
+      "Weltwunder",
       "Schätzen"
     ],
+    "phoneJokerHint": "Fast 4000 Jahre lang war die Cheops-Pyramide das höchste Bauwerk der Menschheit – stell sie dir knapp kleiner vor als den 157 Meter hohen Kölner Dom!",
     "type": "ESTIMATION",
     "unit": "m",
-    "minRange": 50,
-    "maxRange": 220,
+    "minRange": 40,
+    "maxRange": 200,
     "correctValue": 147,
-    "tolerancePercent": 15
+    "tolerancePercent": 15,
+    "anchorHint": "Zum Vergleich: Ein normales fünfstöckiges Wohnhaus ist ungefähr 15 Meter hoch."
   },
   {
     "id": "gesch-001",
     "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Welche Erfindung von Johannes Gutenberg im 15. Jahrhundert veränderte die Verbreitung von Wissen weltweit?",
-    "explanation": "Vor Gutenberg mussten Bücher mühsam per Hand abgeschrieben werden. Durch den Buchdruck wurden Bücher plötzlich viel schneller und günstiger verfügbar.",
+    "question": "Um das Jahr 1450 löste der Mainzer Erfinder Johannes Gutenberg eine echte Medienrevolution aus. Welche Erfindung veränderte durch ihn die Verbreitung von Wissen weltweit?",
+    "explanation": "Vor Gutenberg mussten Bücher monatelang Wort für Wort per Hand abgeschrieben werden und waren unbezahlbar. Mit seinen einzelnen, immer wieder neu kombinierbaren Metallbuchstaben und der Druckerpresse wurden Bücher plötzlich in Massen bezahlbar – das Internet des 15. Jahrhunderts!",
     "difficulty": "easy",
     "source": "BUNDLED_OFFLINE",
     "tags": [
+      "Buchdruck",
+      "Erfindungen",
       "Mittelalter",
-      "Erfindungen"
+      "Geschichte"
     ],
+    "phoneJokerHint": "Kleiner Tipp aus dem Studio: Gutenberg hat nicht das Buch selbst erfunden, sondern ein geniales Baukasten-System aus einzelnen Buchstaben-Stempeln, die man für jede Seite neu zusammensetzen konnte!",
+    "quickAnswer": "Buchdruck mit Metalllettern",
+    "quickHint": "Dank dieser Technik mussten Mönche Bücher nicht mehr mühsam mit der Feder abschreiben.",
+    "trueFalseStatement": "Johannes Gutenberg erfand im 15. Jahrhundert die erste moderne Papierfabrik aus Holzfasern.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Die Dampfmaschine",
-      "Das Fernrohr",
-      "Der Kompass",
-      "Der Buchdruck mit beweglichen Metalllettern"
-    ],
-    "correctIndex": 3
-  },
-  {
-    "id": "gesch-002",
-    "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "In welchem Jahr fiel die Berliner Mauer nach 28 Jahren Teilung der Stadt?",
-    "explanation": "Am Abend des 9. November 1989 wurden die Grenzübergänge in Berlin geöffnet – ein knappes Jahr später folgte am 3. Oktober 1990 die Deutsche Einheit.",
-    "difficulty": "easy",
-    "source": "BUNDLED_OFFLINE",
-    "tags": [
-      "Zeitgeschichte",
-      "Deutschland"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "1989",
-      "1975",
-      "1995",
-      "1961"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "gesch-003",
-    "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Welche internationale Organisation verabschiedete 1989 die weltweite Kinderrechtskonvention?",
-    "explanation": "Die UN-Kinderrechtskonvention schützt weltweit Rechte wie Bildung, Spiel, Freizeit, Schutz vor Gewalt und das Recht, die eigene Meinung zu sagen.",
-    "difficulty": "medium",
-    "source": "BUNDLED_OFFLINE",
-    "tags": [
-      "Gesellschaft",
-      "Kinderrechte"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "Das Internationale Olympische Komitee",
-      "Die Europäische Zentralbank",
-      "Die Vereinten Nationen (UN)",
-      "Die Weltraumorganisation ESA"
+      "Die Herstellung von dünnem Papier aus Holzfasern",
+      "Die erste mechanische Schreibmaschine mit Tasten",
+      "Der Buchdruck mit beweglichen Metalllettern",
+      "Die erste optische Linse für Lesebrillen und Fernrohre"
     ],
     "correctIndex": 2
   },
   {
-    "id": "gesch-004",
+    "id": "gesch-002",
     "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Wie hieß die berühmte Bilderschrift, die im Alten Ägypten in Tempelwände und auf Papyrus geschrieben wurde?",
-    "explanation": "Hieroglyphen bestehen aus hunderten Bildzeichen für Laute, Wörter und Ideen. Erst durch den dreisprachigen Stein von Rosette konnten sie 1822 entziffert werden.",
+    "question": "28 Jahre lang teilte die Berliner Mauer Familien, Freunde und eine ganze Stadt in Ost und West. In welchem historischen Jahr wurden die Grenzübergänge schließlich geöffnet?",
+    "explanation": "Am Abend des 9. November 1989 strömten tausende Menschen aus Ost- und West-Berlin jubelnd aufeinander zu und tanzten auf der Mauer. Knapp elf Monate später folgte am 3. Oktober 1990 die offizielle Wiedervereinigung Deutschlands!",
     "difficulty": "easy",
     "source": "BUNDLED_OFFLINE",
     "tags": [
-      "Antike",
-      "Ägypten"
+      "Berliner Mauer",
+      "Zeitgeschichte",
+      "Deutschland",
+      "Wiedervereinigung"
     ],
+    "phoneJokerHint": "Super Eselsbrücke für euch: Die Mauer wurde 1961 gebaut und stand 28 Jahre lang – oder noch schneller: Zähl einfach ein Jahr von der Wiedervereinigung 1990 zurück!",
+    "quickAnswer": "1989",
+    "quickHint": "Das Ereignis fand genau ein Jahr vor der Deutschen Einheit im Jahr 1990 statt.",
+    "trueFalseStatement": "Die Berliner Mauer fiel am 9. November 1989 – knapp ein Jahr vor dem offiziellen Tag der Deutschen Einheit.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Keilschrift",
-      "Hieroglyphen",
-      "Runen",
-      "Morsezeichen"
+      "1985",
+      "1989",
+      "1991",
+      "1979"
     ],
     "correctIndex": 1
   },
   {
-    "id": "gesch-005",
+    "id": "gesch-003",
     "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Wie heißt das Parlament der Bundesrepublik Deutschland, das im Berliner Reichstagsgebäude tagt?",
-    "explanation": "Im Deutschen Bundestag beraten und beschließen die gewählten Abgeordneten neue Gesetze für ganz Deutschland und wählen den Bundeskanzler oder die Bundeskanzlerin.",
+    "question": "Recht auf Bildung, auf Freizeit und Spiel sowie auf eine eigene Meinung: Welche internationale Organisation verabschiedete 1989 die weltweite Kinderrechtskonvention?",
+    "explanation": "Am 20. November 1989 beschloss die Generalversammlung der Vereinten Nationen (UN) die Kinderrechtskonvention. Fast alle Staaten der Erde haben sie unterschrieben – damit ist sie das am weitesten verbreitete Menschenrechtsabkommen der Welt!",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Kinderrechte",
+      "Vereinte Nationen",
+      "Gesellschaft",
+      "Politik"
+    ],
+    "phoneJokerHint": "Schau auf das Wort ‚weltweite‘ in der Frage – damit fällt alles raus, was nur für Europa gilt. Und es geht nicht nur um Medizin, sondern um den ganz großen Staatenbund mit dem weltbekannten Kinderhilfswerk UNICEF!",
+    "quickAnswer": "Vereinte Nationen (UN)",
+    "quickHint": "In dieser weltweiten Organisation mit Sitz in New York sitzen fast alle Staaten der Erde gemeinsam an einem Tisch.",
+    "trueFalseStatement": "Die weltweite Kinderrechtskonvention von 1989 wurde ursprünglich vom Europarat verabschiedet und gilt deshalb nur in Europa.",
+    "trueFalseIsTrue": false,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Der Europarat in Straßburg",
+      "Die Weltgesundheitsorganisation (WHO)",
+      "Das Internationale Rote Kreuz (IKRK)",
+      "Die Vereinten Nationen (UN)"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "gesch-004",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Vögel, Augen, Wellenlinien und Skarabäen: Wie heißt die berühmte Bilderschrift, mit der die alten Ägypter Tempelwände und Papyrusrollen verzierten?",
+    "explanation": "Das Wort „Hieroglyphen“ kommt aus dem Griechischen und bedeutet wörtlich „heilige eingeritzte Zeichen“. Die Schrift besteht aus hunderten Zeichen für Laute, ganze Wörter und Ideen – erst 1822 gelang ihre Entzifferung dank des berühmten Steins von Rosette!",
     "difficulty": "easy",
     "source": "BUNDLED_OFFLINE",
     "tags": [
-      "Demokratie",
-      "Deutschland"
+      "Hieroglyphen",
+      "Ägypten",
+      "Antike",
+      "Schrift"
     ],
+    "phoneJokerHint": "Ausschluss-Tipp aus dem Studio: Runen gehören zu den Germanen und Wikingern, die Keilschrift nach Mesopotamien – gesucht ist das Wort mit den ‚heiligen Zeichen‘ am Nil!",
+    "quickAnswer": "Hieroglyphen",
+    "quickHint": "Das Wort klingt griechisch und bedeutet wörtlich übersetzt ‚heilige eingeritzte Zeichen‘.",
+    "trueFalseStatement": "Die ägyptischen Hieroglyphen blieben jahrhundertelang unlesbar und konnten erst mithilfe des dreisprachigen Steins von Rosette entziffert werden.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Der Deutsche Bundestag",
-      "Das Europaparlament",
-      "Der Senat",
-      "Der Weltrat"
+      "Hieroglyphen",
+      "Keilschrift",
+      "Runenschrift",
+      "Linearschrift"
     ],
     "correctIndex": 0
   },
   {
+    "id": "gesch-005",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Unter einer riesigen, begehbaren Glaskuppel mitten in Berlin treffen sich gewählte Abgeordnete aus ganz Deutschland, um neue Gesetze zu beschließen. Wie heißt dieses Parlament im Reichstagsgebäude?",
+    "explanation": "Der Deutsche Bundestag ist die direkt von den Bürgerinnen und Bürgern gewählte Volksvertretung Deutschlands. Seine Abgeordneten debattieren und beschließen Bundesgesetze, kontrollieren die Regierung und wählen die Bundeskanzlerin oder den Bundeskanzler!",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Bundestag",
+      "Demokratie",
+      "Deutschland",
+      "Politik"
+    ],
+    "phoneJokerHint": "Achtung, nicht verwechseln! Im Bundesrat sitzen die Regierungen der 16 Bundesländer, und die Bundesversammlung kommt nur alle fünf Jahre für das Staatsoberhaupt zusammen – gesucht ist das tägliche Arbeitsparlament!",
+    "quickAnswer": "Deutscher Bundestag",
+    "quickHint": "In diesem Namen stecken das Wort für unseren Gesamtstaat und das Wort für eine Versammlung, die dort ‚tagt‘.",
+    "trueFalseStatement": "Die vom Volk direkt gewählten Abgeordneten Deutschlands tagen regelmäßig im Bundesrat im Berliner Reichstagsgebäude.",
+    "trueFalseIsTrue": false,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Der Bundesrat",
+      "Die Bundesversammlung",
+      "Der Deutsche Bundestag",
+      "Das Europäische Parlament"
+    ],
+    "correctIndex": 2
+  },
+  {
     "id": "gesch-006",
     "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Welche Wissenschaftlerin erhielt als erster Mensch der Geschichte zwei Nobelpreise – einen in Physik und einen in Chemie?",
-    "explanation": "Marie Curie erforschte die Radioaktivität und entdeckte die Elemente Polonium und Radium. Bis heute ist sie der einzige Mensch mit Nobelpreisen in zwei verschiedenen Naturwissenschaften.",
+    "question": "Einen Nobelpreis zu gewinnen, schaffen nur die brillantesten Köpfe der Welt – ihr gelang es sogar zweimal! Welche Forscherin erhielt als erster Mensch überhaupt zwei Nobelpreise, nämlich in Physik und in Chemie?",
+    "explanation": "Marie Curie erforschte die Radioaktivität und entdeckte die chemischen Elemente Polonium und Radium. Bis heute ist sie der einzige Mensch der Geschichte, der Nobelpreise in zwei verschiedenen Naturwissenschaften gewonnen hat!",
     "difficulty": "medium",
     "source": "BUNDLED_OFFLINE",
     "tags": [
+      "Nobelpreis",
       "Persönlichkeiten",
-      "Wissenschaft"
+      "Wissenschaft",
+      "Geschichte"
     ],
+    "phoneJokerHint": "Alle vier Namen sind echte Pionierinnen der Wissenschaft – aber Ada Lovelace lebte noch vor den Nobelpreisen, und gesucht ist die berühmte Entdeckerin der Radioaktivität und des Radiums!",
+    "quickAnswer": "Marie Curie",
+    "quickHint": "Diese aus Polen stammende Forscherin entdeckte zusammen mit ihrem Mann die radioaktiven Elemente Polonium und Radium.",
+    "trueFalseStatement": "Marie Curie ist bis heute der einzige Mensch der Geschichte, der Nobelpreise in zwei verschiedenen Naturwissenschaften erhalten hat.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
       "Rosalind Franklin",
       "Marie Curie",
-      "Ada Lovelace",
-      "Jane Goodall"
+      "Lise Meitner",
+      "Ada Lovelace"
     ],
     "correctIndex": 1
   },
   {
     "id": "gesch-007",
     "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Wie nannten die alten Römer ihre gewaltigen Wasserleitungen über Brückenbögen, die frisches Quellwasser in die Städte brachten?",
-    "explanation": "Aquädukte (von lateinisch 'aqua' = Wasser und 'ducere' = leiten) nutzten ein sanftes Gefälle, um Wasser oft dutzende Kilometer weit bis in römische Thermen und Brunnen zu führen.",
+    "question": "Schon vor über 2000 Jahren plätscherten in römischen Städten hunderte öffentliche Brunnen und beheizte Badehäuser. Wie nannten die Römer ihre gewaltigen, oft über mehrstöckige Brückenbögen geführten Wasserleitungen?",
+    "explanation": "Der Name stammt von den lateinischen Wörtern „aqua“ (Wasser) und „ducere“ (leiten). Ganz ohne elektrische Pumpen nutzten römische Ingenieure ein winziges, millimetergenaues Gefälle, um frisches Bergquellwasser teils über 90 Kilometer weit in die Städte fließen zu lassen!",
     "difficulty": "medium",
     "source": "BUNDLED_OFFLINE",
     "tags": [
+      "Römer",
       "Antike",
-      "Römer"
+      "Baukunst",
+      "Geschichte"
     ],
+    "phoneJokerHint": "Schau dir mal die Wortanfänge genau an! Ein Viadukt führt Straßen oder Gleise über ein Tal – für Wasser brauchst du aber das lateinische Wort ‚aqua‘, wie beim Aquarium!",
+    "quickAnswer": "Aquädukte",
+    "quickHint": "In dem gesuchten Fremdwort steckt direkt das lateinische Wort für ‚Wasser‘.",
+    "trueFalseStatement": "In römischen Aquädukten wurde das Wasser mithilfe großer, dampfbetriebener Pumpen über steile Berge gedrückt.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Amphitheater",
-      "Triumphbögen",
-      "Aquädukte",
-      "Limes"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "gesch-008",
-    "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Was bedeutet der Begriff 'Demokratie', der ursprünglich aus dem Altgriechischen stammt?",
-    "explanation": "Das Wort setzt sich aus 'demos' (Volk) und 'kratos' (Macht/Herrschaft) zusammen – in einer Demokratie bestimmen die Bürgerinnen und Bürger durch freie Wahlen mit.",
-    "difficulty": "easy",
-    "source": "BUNDLED_OFFLINE",
-    "tags": [
-      "Demokratie",
-      "Antike"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "Herrschaft der Könige",
-      "Herrschaft der Reichen",
-      "Herrschaft der Ritter",
-      "Herrschaft des Volkes"
+      "Viadukte",
+      "Thermen",
+      "Kolosseen",
+      "Aquädukte"
     ],
     "correctIndex": 3
   },
   {
-    "id": "gesch-009",
+    "id": "gesch-008",
     "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Welcher Seefahrer landete im Jahr 1492 auf der Suche nach einem westlichen Seeweg nach Indien in Amerika?",
-    "explanation": "Kolumbus segelte mit drei Schiffen über den Atlantik und erreichte zunächst Inseln in der Karibik – er glaubte lange, er sei tatsächlich in Indien angekommen.",
+    "question": "Vor rund 2500 Jahren erfanden die Bürger im antiken Athen eine völlig neue Staatsform, deren Name bis heute um die ganze Welt geht. Was bedeutet das altgriechische Wort „Demokratie“ wörtlich?",
+    "explanation": "„Demokratie“ setzt sich aus den altgriechischen Wörtern „demos“ (Volk) und „kratos“ (Macht oder Herrschaft) zusammen. Anders als in einer Monarchie geht die Staatsgewalt hier von den Bürgerinnen und Bürgern aus, die in freien Wahlen mitentscheiden!",
     "difficulty": "easy",
     "source": "BUNDLED_OFFLINE",
     "tags": [
-      "Entdecker",
-      "Neuzeit"
+      "Demokratie",
+      "Antike",
+      "Griechenland",
+      "Politik"
     ],
+    "phoneJokerHint": "Kleine Eselsbrücke aus dem Studio: Bei einer ‚Monarchie‘ steckt ‚mono‘ für einen Einzelnen drin, bei ‚Aristokratie‘ die ‚Besten‘ – und ‚demos‘ kennst du vielleicht vom Wort ‚Demo‘, wenn Menschen gemeinsam auf die Straße gehen!",
+    "quickAnswer": "Herrschaft des Volkes",
+    "quickHint": "Das altgriechische Wort ‚demos‘ ist auch der Anfang von ‚Demonstration‘, wenn viele Menschen auf die Straße gehen.",
+    "trueFalseStatement": "Der Begriff ‚Demokratie‘ stammt aus dem Altgriechischen und setzt sich aus den Wörtern für ‚Volk‘ und ‚Herrschaft‘ zusammen.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Christoph Kolumbus",
-      "Marco Polo",
-      "James Cook",
-      "Roald Amundsen"
+      "Herrschaft des Volkes",
+      "Herrschaft der Besten",
+      "Herrschaft eines Einzelnen",
+      "Herrschaft der Gesetze"
     ],
     "correctIndex": 0
   },
   {
+    "id": "gesch-009",
+    "category": "GESCHICHTE_GESELLSCHAFT",
+    "question": "Eigentlich suchte er im Jahr 1492 mit seinen drei Schiffen Santa Maria, Niña und Pinta einen schnelleren Seeweg nach Indien – stattdessen landete er in der Karibik. Welcher Seefahrer war das?",
+    "explanation": "Christoph Kolumbus überquerte im Auftrag der spanischen Krone den Atlantik und erreichte am 12. Oktober 1492 eine Insel der heutigen Bahamas. Weil er bis an sein Lebensende glaubte, er sei in Asien gelandet, nannte er die Ureinwohner irrtümlich „Indianer“!",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Entdecker",
+      "Seefahrt",
+      "Neuzeit",
+      "Geschichte"
+    ],
+    "phoneJokerHint": "Vorsicht vor der Namens-Falle! Amerigo Vespucci gab Amerika zwar später seinen Namen, aber die drei legendären Schiffe von 1492 standen unter dem Kommando eines anderen Seefahrers aus Genua!",
+    "quickAnswer": "Christoph Kolumbus",
+    "quickHint": "Der aus Genua stammende Seefahrer war im Auftrag der spanischen Krone mit den Schiffen Santa Maria, Niña und Pinta unterwegs.",
+    "trueFalseStatement": "Christoph Kolumbus erkannte sofort nach seiner Landung im Jahr 1492, dass er einen für Europäer bis dahin unbekannten Kontinent entdeckt hatte.",
+    "trueFalseIsTrue": false,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Vasco da Gama",
+      "Ferdinand Magellan",
+      "Christoph Kolumbus",
+      "Amerigo Vespucci"
+    ],
+    "correctIndex": 2
+  },
+  {
     "id": "gesch-010",
     "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Was versteht man in der Demokratie unter 'Gewaltenteilung'?",
-    "explanation": "Damit niemand allein zu viel Macht bekommt, teilen sich Gesetzgebung (Legislative), Ausführung (Exekutive) und Rechtsprechung (Judikative) die Aufgaben und kontrollieren einander.",
+    "question": "Damit in einer Demokratie niemals eine einzelne Person oder Gruppe die komplette Macht an sich reißen kann, gibt es das Prinzip der „Gewaltenteilung“. Was genau wird dabei aufgeteilt?",
+    "explanation": "Bei der Gewaltenteilung überwachen sich drei unabhängige Säulen gegenseitig: Das Parlament macht die Gesetze (Legislative), Regierung und Verwaltung setzen sie um (Exekutive) und unabhängige Gerichte kontrollieren ihre Einhaltung (Judikative)!",
     "difficulty": "hard",
     "source": "BUNDLED_OFFLINE",
     "tags": [
+      "Gewaltenteilung",
       "Demokratie",
-      "Gesellschaft"
+      "Grundgesetz",
+      "Politik"
     ],
+    "phoneJokerHint": "Das Wort ‚Gewalt‘ meint hier übrigens nicht Schlägerei, sondern die alte Bedeutung ‚Staatsmacht‘! Denk an die drei berühmten Säulen: Einer macht die Spielregeln, einer führt sie aus und ein neutraler Schiedsrichter wacht darüber.",
+    "quickAnswer": "Parlament, Regierung, Gerichte",
+    "quickHint": "Es geht um drei große Säulen der Macht im Staat: Wer Gesetze schreibt, wer sie ausführt und wer darüber richtet.",
+    "trueFalseStatement": "Bei der Gewaltenteilung in Deutschland wird die Staatsmacht auf Parlament, Regierung und unabhängige Gerichte aufgeteilt, damit sie sich gegenseitig kontrollieren.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Dass Polizisten nur tagsüber arbeiten dürfen",
-      "Die Aufteilung der Staatsmacht auf Parlament, Regierung und unabhängige Gerichte",
-      "Dass jede Schule ihre eigene Währung druckt",
-      "Die Teilung eines Landes in Nord und Süd"
+      "Die Aufteilung der Polizeiaufgaben zwischen Bund, Ländern und Gemeinden",
+      "Die Trennung der Staatsmacht in Gesetzgebung, Regierung und unabhängige Gerichte",
+      "Die gleichmäßige Verteilung aller Sitze im Parlament auf mindestens zwei Parteien",
+      "Die Trennung zwischen dem Amt des Bundeskanzlers und der Führung der Bundeswehr"
     ],
     "correctIndex": 1
   },
   {
     "id": "gesch-011",
     "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Schätzfrage: In welchem Jahr betrat Neil Armstrong bei der Apollo-11-Mission als erster Mensch den Mond?",
-    "explanation": "Am 20. Juli 1969 setzte Neil Armstrong seinen Fuß auf den Mond – geschätzt 600 Millionen Menschen verfolgten die Landung live im Fernsehen.",
+    "question": "Schätzfrage aus der Raumfahrtgeschichte: Wie viele Stunden dauerte der historische Flug von Apollo 11 im Juli 1969 vom Raketenstart in Florida bis zur ersten Mondlandung von Neil Armstrong und Buzz Aldrin?",
+    "explanation": "Genau 102 Stunden und 45 Minuten – also rund 103 Stunden – brauchte die Apollo-11-Besatzung für den Flug bis zur Mondoberfläche! Am 20. Juli 1969 verfolgten geschätzt 600 Millionen Menschen auf der Erde den historischen ersten Schritt live am Fernseher.",
     "difficulty": "medium",
     "source": "BUNDLED_OFFLINE",
     "tags": [
-      "Zeitgeschichte",
+      "Mondlandung",
       "Raumfahrt",
+      "Zeitgeschichte",
       "Schätzen"
     ],
+    "phoneJokerHint": "Hier im Studio haben wir kurz im Kalender nachgezählt: Gestartet ist Apollo 11 an einem Mittwoch, und gelandet sind sie am Sonntagabend – rechne diese gut vier Tage einfach in Stunden um!",
     "type": "ESTIMATION",
-    "unit": "Jahr",
-    "minRange": 1920,
-    "maxRange": 2010,
-    "correctValue": 1969,
-    "tolerancePercent": 1
+    "unit": "Stunden",
+    "minRange": 24,
+    "maxRange": 240,
+    "correctValue": 103,
+    "tolerancePercent": 15,
+    "anchorHint": "Zum Vergleich: Ein moderner Langstreckenflug einmal um die halbe Erde nach Australien dauert rund 24 Stunden – bis zum Mond sind es aber fast 384.000 Kilometer."
   },
   {
     "id": "gesch-012",
     "category": "GESCHICHTE_GESELLSCHAFT",
-    "question": "Schätzfrage: Wie viele Mitgliedstaaten gehören heute (Stand 2026) zur Europäischen Union (EU)?",
-    "explanation": "Die Europäische Union zählt 27 Mitgliedstaaten – seit dem Austritt Großbritanniens im Jahr 2020 sind es genau 27 europäische Länder.",
+    "question": "Schätzfrage quer durch Europa: Wie viele Mitgliedstaaten gehören nach dem Austritt Großbritanniens zur Europäischen Union (EU)?",
+    "explanation": "Genau 27 Mitgliedstaaten bilden die Europäische Union – von Portugal am Atlantik bis nach Zypern im Mittelmeer. Angefangen hat alles 1957 mit gerade einmal sechs Gründerstaaten, darunter Deutschland und Frankreich!",
     "difficulty": "medium",
     "source": "BUNDLED_OFFLINE",
     "tags": [
+      "Europäische Union",
       "Europa",
-      "Gesellschaft",
+      "Politik",
       "Schätzen"
     ],
+    "phoneJokerHint": "Denk mal an die große Europakarte im Klassenzimmer: Etwas mehr als die Hälfte aller europäischen Staaten ist in der EU – Länder wie die Schweiz, Norwegen und Großbritannien gehören nicht dazu!",
     "type": "ESTIMATION",
     "unit": "Länder",
-    "minRange": 10,
+    "minRange": 15,
     "maxRange": 50,
     "correctValue": 27,
-    "tolerancePercent": 15
+    "tolerancePercent": 12,
+    "anchorHint": "Zum Vergleich: Auf dem gesamten europäischen Kontinent liegen insgesamt rund 47 Staaten."
   },
   {
     "id": "gesch-013",
