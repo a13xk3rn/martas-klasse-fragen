@@ -2599,529 +2599,667 @@
   {
     "id": "ai-natur-102",
     "category": "NATUR_EXPERIMENTE",
-    "question": "Schall-Experiment: Du bindest einen Metalllöffel in die Mitte einer Schnur, wickelst beide Enden um deine Zeigefinger, hältst dir damit leicht die Ohren zu und lässt den Löffel sanft gegen eine Tischkante schwingen. Was hörst du?",
-    "explanation": "Feste Stoffe wie Metall und die gespannte Schnur leiten Schallwellen viel besser und mit weniger Verlust direkt an dein Ohr als die Luft – darum klingt der kleine Löffel plötzlich riesig.",
+    "question": "Studio-Experiment für echte Ohren-Stauner: Du knotest einen Metalllöffel genau in die Mitte einer langen Schnur, wickelst beide Enden um deine Zeigefinger, drückst sie leicht an deine Ohren und lässt den Löffel sanft gegen eine Tischkante pendeln. Was hörst du?",
+    "explanation": "Feste Stoffe wie Metall und die gespannte Schnur leiten Schallwellen viel schneller und mit deutlich weniger Verlust direkt bis zu deinem Gehör als die Luft! Dadurch verwandelt sich das winzige Klirren im Raum für dich in einen mächtigen, hallenden Glockenklang.",
     "difficulty": "medium",
     "source": "AI_GENERATED",
     "tags": [
-      "schall",
-      "akustik",
-      "experiment",
-      "alltag"
+      "Schall",
+      "Akustik",
+      "Physik",
+      "Experiment"
     ],
+    "phoneJokerHint": "Denk mal an alte Filme, in denen Cowboys ihr Ohr auf Eisenbahnschienen legen, um Züge schon kilometerweit vorher zu hören – genau denselben Schall-Turbo nutzt die Schnur direkt bis zu deinen Fingern!",
+    "quickAnswer": "Tiefen, vollen Glockenklang",
+    "quickHint": "Feste Materialien leiten Schallwellen wesentlich besser weiter als Luft – das winzige Geräusch wird plötzlich riesig!",
+    "trueFalseStatement": "Feste Stoffe wie eine gespannte Schnur oder Metall leiten Schallwellen deutlich besser und verlustärmer weiter als normale Luft.",
+    "trueFalseIsTrue": true,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Fast gar nichts, weil die Schnur die Schwingungen verschluckt.",
-      "Ein kurzes, hohes Zischen wie bei einer geöffneten Sprudelflasche.",
-      "Einen überraschend tiefen, vollen Klang wie von einer großen Kirchenglocke.",
-      "Nur das normale leise Klirren, genau wie ohne Schnur."
+      "Fast völlige Stille, weil die dünne Schnur die Schwingungen unterwegs dämpft",
+      "Dasselbe helle, kurze Klirren wie immer, nur ein kleines bisschen lauter",
+      "Einen überraschend tiefen, vollen Klang wie von einer großen Kirchenglocke",
+      "Ein kurzes, metallisches Knacken ohne jedes Nachhallen im Ohr"
     ],
     "correctIndex": 2
   },
   {
     "id": "ai-natur-103",
     "category": "NATUR_EXPERIMENTE",
-    "question": "Spiegel-Experiment: Du hältst einen blitzblanken Suppenlöffel mit der nach innen gewölbten Seite etwa eine Armlänge vor dein Gesicht und schaust hinein. Wie siehst du dein eigenes Spiegelbild?",
-    "explanation": "Die Innenseite des Löffels wirkt wie ein Hohlspiegel: Ab einer bestimmten Entfernung überkreuzen sich die reflektierten Lichtstrahlen im Brennpunkt, sodass dein Spiegelbild kopfüber erscheint.",
-    "difficulty": "hard",
-    "source": "AI_GENERATED",
-    "tags": [
-      "spiegel",
-      "optik",
-      "licht",
-      "experiment"
-    ],
-    "type": "EXPERIMENT_PREDICTION",
-    "options": [
-      "Genau richtig herum, aber extrem in die Breite gezogen.",
-      "Auf dem Kopf stehend, also um 180 Grad gedreht.",
-      "Doppelt nebeneinander, weil der Löffel zwei Ränder hat.",
-      "Völlig unscharf, weil Metall Licht nicht geradlinig zurückwirft."
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "ai-natur-301",
-    "category": "NATUR_EXPERIMENTE",
-    "question": "Schall-Experiment: Du stellst zwei genau gleiche Trinkgläser nebeneinander. Glas A ist fast leer, Glas B ist fast bis zum Rand mit Wasser gefüllt. Jetzt tippst du beide Gläser vorsichtig mit einem Metalllöffel am Rand an. Was hörst du?",
-    "explanation": "Beim Antippen schwingt das Glas selbst – und bei Glas B muss die schwere Wassermenge mitschwingen. Dadurch schwingt es langsamer und erzeugt einen tieferen Ton als das fast leere Glas A!",
-    "difficulty": "medium",
-    "source": "AI_GENERATED",
-    "tags": [
-      "Schall",
-      "Experiment",
-      "Physik",
-      "Musik"
-    ],
-    "type": "EXPERIMENT_PREDICTION",
-    "options": [
-      "Glas A (fast leer) klingt deutlich höher als Glas B",
-      "Glas B (fast voll) klingt deutlich höher als Glas A",
-      "Beide Gläser klingen genau gleich hoch, nur unterschiedlich laut",
-      "Glas B gibt gar keinen Ton von sich, weil Wasser Schall komplett schluckt"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "ai-natur-302",
-    "category": "NATUR_EXPERIMENTE",
-    "question": "Licht-Experiment: Du füllst ein hohes, klares Glas mit Wasser, rührst genau drei Tropfen Milch hinein und leuchtest im abgedunkelten Zimmer mit einer weißen Taschenlampe direkt durch das Glas. Welche Farbe hat das Licht, wenn du von der gegenüberliegenden Seite direkt durch das Glas in die Lampe blickst?",
-    "explanation": "Die winzigen Milchtröpfchen streuen vor allem das kurzwellige blaue Licht zur Seite weg – ganz genau wie unsere Erdatmosphäre! Übrig bleibt das rötlich-orange Licht, das geradeaus durch das Glas bis zu deinem Auge gelangt.",
-    "difficulty": "hard",
-    "source": "AI_GENERATED",
-    "tags": [
-      "Licht",
-      "Experiment",
-      "Optik",
-      "Atmosphäre"
-    ],
-    "type": "EXPERIMENT_PREDICTION",
-    "options": [
-      "Es leuchtet knallgrün wie ein Laserpointer",
-      "Es bleibt strahlend reinweiß, nur etwas dunkler",
-      "Es färbt sich rötlich-orange wie bei einem Sonnenuntergang",
-      "Es wird komplett violett und wirft keine Schatten mehr"
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "ai-natur-303",
-    "category": "NATUR_EXPERIMENTE",
-    "question": "Spiegel-Experiment: Du bist genau 1,60 Meter groß und möchtest dir einen ganz flachen Wandspiegel aufhängen, in dem du dich im Stehen komplett von den Haarspitzen bis zu den Zehen sehen kannst. Wie hoch muss der Spiegel dafür mindestens sein?",
-    "explanation": "Weil Licht am Spiegel im gleichen Winkel abprallt, in dem es auftrifft, reicht immer exakt die halbe Körpergröße aus! Überraschenderweise ändert sich daran auch nichts, wenn du näher herangehst oder weiter zurücktrittst.",
+    "question": "Studio-Experiment direkt vom Esstisch: Du hältst einen blitzblank polierten Suppenlöffel mit der nach innen gewölbten Seite etwa eine Armlänge vor dein Gesicht und schaust hinein. Wie erscheint dein Spiegelbild darin?",
+    "explanation": "Die gewölbte Innenseite eines Löffels wirkt genau wie ein Hohlspiegel! Weil du weiter weg bist als sein winziger Brennpunkt, überkreuzen sich die zurückgeworfenen Lichtstrahlen auf dem Weg zu deinen Augen – und dein Gesicht steht plötzlich kopfüber!",
     "difficulty": "hard",
     "source": "AI_GENERATED",
     "tags": [
       "Spiegel",
-      "Experiment",
       "Optik",
-      "Mathe"
+      "Licht",
+      "Experiment"
     ],
+    "phoneJokerHint": "Achtung, nicht die beiden Löffelseiten verwechseln! Auf der nach außen gewölbten Rückseite stehst du richtig herum – in der hohlen Suppenmulde aber kreuzen sich die Lichtstrahlen, sobald der Löffel nicht direkt an deiner Nase klebt!",
+    "quickAnswer": "Auf dem Kopf stehend",
+    "quickHint": "In einem nach innen gewölbten Hohlspiegel kreuzen sich die Lichtstrahlen ab einer bestimmten Entfernung.",
+    "trueFalseStatement": "Wenn du aus einer Armlänge Abstand in die nach innen gewölbte Seite eines blanken Suppenlöffels schaust, siehst du dein Gesicht richtig herum und stark vergrößert.",
+    "trueFalseIsTrue": false,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Genau so hoch wie du selbst, also 1,60 Meter",
-      "Genau halb so hoch wie du, also 80 Zentimeter",
-      "Etwa ein Viertel deiner Größe, also 40 Zentimeter",
-      "Das hängt allein davon ab, wie viele Meter du zurücktrittst"
+      "Auf dem Kopf stehend, also um 180 Grad gedreht",
+      "Richtig herum, aber riesig vergrößert wie in einer Lupe",
+      "Richtig herum, jedoch stark in die Breite verzerrt",
+      "Doppelt nebeneinander gespiegelt durch die beiden Ränder"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "ai-natur-301",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Studio-Experiment für feine Ohren: Nebeneinander stehen zwei identische Trinkgläser – Glas A ist fast leer, Glas B ist fast randvoll mit Wasser gefüllt. Jetzt tippst du beide Gläser vorsichtig mit einem Metalllöffel am Rand an. Welches Glas klingt höher?",
+    "explanation": "Beim Antippen gerät das Glas selbst ins Schwingen – und im vollen Glas B muss die schwere Wassermasse mitbewegt werden. Das bremst die Schwingung stark ab und macht den Ton tief, während das fast leere Glas A blitzschnell und damit deutlich höher klingt!",
+    "difficulty": "medium",
+    "source": "AI_GENERATED",
+    "tags": [
+      "Schall",
+      "Akustik",
+      "Physik",
+      "Experiment"
+    ],
+    "phoneJokerHint": "Vorsicht vor der Pust-Falle! Beim Drüberpusten schwingt die Luft – beim Anklopfen mit dem Löffel schwingt aber das Glas samt Wasser. Und ein leichtes, fast leeres Glas flitzt beim Schwingen viel schneller hin und her!",
+    "quickAnswer": "Das fast leere Glas A",
+    "quickHint": "Je weniger Gewicht beim Anklopfen mitschwingen muss, desto schneller vibriert das Glas – und schnelle Schwingungen klingen hoch!",
+    "trueFalseStatement": "Klopft man mit einem Löffel gegen ein fast leeres und ein fast volles Trinkglas gleicher Bauart, erzeugt das fast leere Glas den höheren Ton.",
+    "trueFalseIsTrue": true,
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Glas B (fast voll) klingt deutlich höher als Glas A",
+      "Beide Gläser klingen gleich hoch, nur Glas B ist lauter",
+      "Glas B bleibt komplett stumm, weil Wasser die Schwingung sofort stoppt",
+      "Glas A (fast leer) klingt deutlich höher als Glas B"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "ai-natur-302",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Studio-Experiment im Dunkeln: In ein hohes Glas voll klarem Wasser rührst du genau drei Tropfen Milch und leuchtest mit einer weißen Taschenlampe von einer Seite hindurch. Welche Farbe siehst du, wenn du direkt gegenüber durch das Glas in den Lichtstrahl schaust?",
+    "explanation": "Die winzigen Milchtröpfchen streuen vor allem das kurzwellige blaue Licht zur Seite weg – deshalb schimmert das Glas von der Seite leicht bläulich! Geradeaus bis zu deinem Auge schafft es vor allem das langwellige rötlich-orange Licht: ein echter Mini-Sonnenuntergang im Wasserglas!",
+    "difficulty": "hard",
+    "source": "AI_GENERATED",
+    "tags": [
+      "Licht",
+      "Optik",
+      "Atmosphäre",
+      "Experiment"
+    ],
+    "phoneJokerHint": "Denk an den Himmel am Abend! Unsere Atmosphäre lenkt blaues Licht zu den Seiten weg – was den langen Weg geradeaus bis zu deinen Augen schafft, zaubert genau diese berühmte Abendrot-Farbe ins Glas!",
+    "quickAnswer": "Rötlich-orange wie Sonnenuntergang",
+    "quickHint": "Genau derselbe Streuungs-Effekt färbt abends tief am Horizont die untergehende Sonne in warme Farben.",
+    "trueFalseStatement": "Leuchtet man mit einer weißen Taschenlampe durch Wasser mit ein paar Tropfen Milch, erscheint das Licht beim direkten Hineinschauen von der Gegenseite strahlend blau.",
+    "trueFalseIsTrue": false,
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Strahlendes Himmelblau, weil Milch nur blaue Lichtstrahlen durchlässt",
+      "Warmes Rötlich-Orange – genau wie bei einem echten Sonnenuntergang",
+      "Kühles Hellgrün, weil Wasser und Milch das rote Licht herausfiltern",
+      "Reines, unverändertes Weiß, nur spürbar trüber und dunkler"
     ],
     "correctIndex": 1
   },
   {
+    "id": "ai-natur-303",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Studio-Experiment mit verblüffender Geometrie: Du bist genau 1,60 Meter groß und willst einen ganz flachen Wandspiegel so aufhängen, dass du dich im Stehen komplett vom Scheitel bis zu den Zehenspitzen siehst. Wie hoch muss der Spiegel mindestens sein?",
+    "explanation": "Weil Licht am Spiegel immer im exakt gleichen Winkel abprallt, in dem es auftrifft, liegen die entscheidenden Reflexionspunkte genau auf halber Höhe zwischen deinen Augen und Kopf bzw. Füßen! Deshalb reicht immer exakt die halbe Körpergröße – völlig egal, wie weit du vom Spiegel wegstehst.",
+    "difficulty": "hard",
+    "source": "AI_GENERATED",
+    "tags": [
+      "Spiegel",
+      "Optik",
+      "Geometrie",
+      "Experiment"
+    ],
+    "phoneJokerHint": "Achtung, fiese Alltags-Täuschung! Viele glauben, man müsste einfach nur weit genug zurückgehen, dann reicht ein winziger Taschenspiegel – stimmt aber gar nicht! Zeichne im Kopf ein Dreieck bis zu deinem Spiegelbild: Exakt auf der Mitte schneidet es die Wand!",
+    "quickAnswer": "Halbe Körpergröße (80 cm)",
+    "quickHint": "Durch das Reflexionsgesetz teilt der Spiegel den Weg zwischen deinen Augen und deinen Füßen exakt in der Mitte.",
+    "trueFalseStatement": "Um sich in einem flachen Wandspiegel komplett von Kopf bis Fuß sehen zu können, muss der Spiegel bei richtiger Montage mindestens halb so hoch sein wie die eigene Körpergröße.",
+    "trueFalseIsTrue": true,
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Genau so hoch wie deine komplette Körpergröße, also 1,60 Meter",
+      "Etwa ein Viertel deiner Körpergröße, also rund 40 Zentimeter",
+      "Genau halb so hoch wie deine Körpergröße, also 80 Zentimeter",
+      "Das hängt komplett davon ab, wie viele Schritte du zurückgehst"
+    ],
+    "correctIndex": 2
+  },
+  {
     "id": "ai-natur-licht-101",
     "category": "NATUR_EXPERIMENTE",
-    "question": "Licht-Experiment: Du legst eine 1-Euro-Münze in eine leere, undurchsichtige Tasse und gehst so weit zurück, bis die Münze gerade hinter dem Tassenrand verschwindet. Dann gießt jemand vorsichtig Wasser in die Tasse, während du stehen bleibst. Was passiert?",
-    "explanation": "Das Wasser bricht die Lichtstrahlen, die von der Münze kommen, genau an der Wasseroberfläche in Richtung deiner Augen. Dadurch scheint die Münze höher zu liegen und wird über den Tassenrand hinweg wieder sichtbar.",
+    "question": "Studio-Experiment mit Münz-Zauber: Eine 1-Euro-Münze liegt auf dem Boden einer leeren, undurchsichtigen Tasse. Du trittst so weit zurück, bis die Münze gerade hinter dem Tassenrand verschwindet – dann gießt jemand vorsichtig Wasser hinein, ohne die Münze zu bewegen. Was passiert?",
+    "explanation": "Beim Übergang vom Wasser in die Luft werden die Lichtstrahlen von der Münze an der Wasseroberfläche nach unten in Richtung deiner Augen geknickt! Dein Gehirn denkt, Licht laufe immer geradeaus – und plötzlich taucht die Münze scheinbar höher schwebend wieder über dem Tassenrand auf!",
     "difficulty": "easy",
     "source": "AI_GENERATED",
     "tags": [
-      "Licht",
-      "Experiment",
+      "Lichtbrechung",
       "Optik",
-      "Alltag"
+      "Physik",
+      "Experiment"
     ],
+    "phoneJokerHint": "Denk an einen Löffel oder Strohhalm im Wasserglas: Der sieht an der Wasseroberfläche auch plötzlich abgeknickt aus! Genau dieser Knick im Lichtstrahl lässt dich quasi ein Stück um die Ecke über den Tassenrand schauen.",
+    "quickAnswer": "Münze wird wieder sichtbar",
+    "quickHint": "Wasser knickt Lichtstrahlen an seiner Oberfläche – genau so, wie ein Strohhalm im Wasserglas scheinbar abgeknickt wirkt.",
+    "trueFalseStatement": "Gießt man Wasser in eine Tasse mit einer knapp verdeckten Münze am Boden, sorgt der Auftrieb dafür, dass die schwere Metallmünze nach oben treibt und sichtbar wird.",
+    "trueFalseIsTrue": false,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Die Münze taucht wie von Zauberhand wieder in deinem Blickfeld auf.",
-      "Die Münze bleibt unsichtbar, weil Wasser das Licht nach unten ablenkt.",
-      "Die Münze schwimmt durch den Wasserdruck plötzlich an die Oberfläche.",
-      "Die Münze erscheint als dunkler Schatten an der Außenwand der Tasse."
+      "Die Münze taucht wie von Zauberhand wieder in deinem Blickfeld auf",
+      "Die Münze bleibt unsichtbar, weil Wasser Licht geradeaus nach oben lenkt",
+      "Die Münze beginnt durch den Wasserdruck leicht zu schweben und steigt hoch",
+      "Die Münze wirft ein gut sichtbares Spiegelbild an die Außenseite der Tasse"
     ],
     "correctIndex": 0
   },
   {
     "id": "ai-natur-schall-102",
     "category": "NATUR_EXPERIMENTE",
-    "question": "Schall-Experiment: Du drückst ein Ende eines Trinkhalms flach, schneidest es spitz zu und pustest kräftig hinein, sodass ein lustiger Trötton entsteht. Während du weiterpustest, schneidet jemand mit einer Schere Stück für Stück vom anderen Ende ab. Wie verändert sich der Ton?",
-    "explanation": "Je kürzer die Luftsäule im Trinkhalm wird, desto schneller kann die Luft darin hin und her schwingen. Schnellere Schwingungen bedeuten für unsere Ohren immer einen höheren Ton – genau wie bei einer Blockflöte.",
+    "question": "Studio-Experiment für Bastel-Musiker: Du drückst das Ende eines Trinkhalms platt, schneidest es wie eine Pfeilspitze zu und pustest kräftig hinein, bis ein lustiger Trötton erklingt. Während du weiterpustest, schnippelt jemand mit der Schere Stück für Stück vom anderen Ende ab. Wie verändert sich der Ton?",
+    "explanation": "Im Trinkhalm schwingt die eingeschlossene Luftsäule hin und her – genau wie in einer Oboe oder Blockflöte! Je kürzer der Halm wird, desto kürzer und schneller werden die Luftschwingungen, und der Ton klettert Schritt für Schritt immer höher!",
     "difficulty": "medium",
     "source": "AI_GENERATED",
     "tags": [
       "Schall",
-      "Experiment",
+      "Akustik",
       "Musik",
-      "Physik"
+      "Experiment"
     ],
+    "phoneJokerHint": "Stell dir mal eine Panflöte oder die Rohre einer Kirchenorgel vor: Die ganz langen Pfeifen brummen super tief, und die ganz kurzen Pfeifen klingen piepsig hoch – genau das baust du mit der Schere live nach!",
+    "quickAnswer": "Der Ton wird höher",
+    "quickHint": "Vergleiche eine winzige Piccoloflöte mit einer riesigen, langen Orgelpfeife: Welche davon quietscht hoch und welche brummt tief?",
+    "trueFalseStatement": "Schneidet man beim Pusten in eine selbstgebastelte Trinkhalm-Tröte das Ende Stück für Stück kürzer, wird der erzeugte Ton immer höher.",
+    "trueFalseIsTrue": true,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Der Ton wird mit jedem abgeschnittenen Stück tiefer und dumpfer.",
-      "Der Ton bleibt genau gleich hoch, wird aber spürbar leiser.",
-      "Der Ton wird mit jedem abgeschnittenen Stück deutlich höher.",
-      "Der Ton verstummt sofort, sobald ein Stück abgeschnitten wird."
-    ],
-    "correctIndex": 2
-  },
-  {
-    "id": "ai-natur-spiegel-103",
-    "category": "NATUR_EXPERIMENTE",
-    "question": "Spiegel-Experiment: Du stellst dich genau 1 Meter vor einen großen, ganz flachen Wandspiegel und trittst dann noch einen halben Meter weiter zurück. Wie groß ist danach der scheinbare Abstand zwischen dir und deinem Spiegelbild?",
-    "explanation": "Ein flacher Spiegel lässt dein Spiegelbild immer genau so weit hinter der Spiegelfläche erscheinen, wie du davor stehst. Bei 1,5 Metern Abstand vor dem Spiegel ergibt sich also ein scheinbarer Gesamtabstand von 3 Metern.",
-    "difficulty": "hard",
-    "source": "AI_GENERATED",
-    "tags": [
-      "Spiegel",
-      "Experiment",
-      "Licht",
-      "Optik"
-    ],
-    "type": "EXPERIMENT_PREDICTION",
-    "options": [
-      "1,5 Meter",
-      "2 Meter",
-      "2,5 Meter",
-      "3 Meter"
+      "Der Ton wird mit jedem abgeschnittenen Stück tiefer und brummiger",
+      "Die Tonhöhe bleibt exakt gleich, aber das Tröten wird deutlich leiser",
+      "Der Ton bricht sofort ab, sobald der Halm kürzer als die Hälfte ist",
+      "Der Ton wird mit jedem abgeschnittenen Stück spürbar höher"
     ],
     "correctIndex": 3
   },
   {
-    "id": "exp-001",
+    "id": "ai-natur-spiegel-103",
     "category": "NATUR_EXPERIMENTE",
-    "question": "Experiment: Du füllst ein Glas randvoll mit Wasser, legst eine Postkarte darauf und drehst das Glas vorsichtig auf den Kopf. Was passiert, wenn du die Hand unter der Karte wegnimmst?",
-    "explanation": "Der äußere Luftdruck drückt von unten stärker gegen die Postkarte als das Wasser im Glas nach unten drückt – zusätzlich hält die Oberflächenspannung dicht.",
-    "difficulty": "easy",
-    "source": "BUNDLED_OFFLINE",
+    "question": "Studio-Experiment mit dem Schrittzähler: Du stehst genau 1 Meter vor einem großen, flachen Wandspiegel und machst dann noch einen halben Meter nach hinten. Wie groß ist jetzt der scheinbare Abstand zwischen dir und deinem Spiegelbild?",
+    "explanation": "Bei einem ebenen Spiegel scheint dein Spiegelbild immer exakt genauso weit hinter der Glasfläche zu stehen, wie du davor stehst. Bei 1,5 Metern vor dem Spiegel steht dein Doppelgänger also 1,5 Meter dahinter – das macht zusammen glatte 3 Meter Abstand!",
+    "difficulty": "hard",
+    "source": "AI_GENERATED",
     "tags": [
-      "Physik",
-      "Luftdruck",
+      "Spiegel",
+      "Optik",
+      "Licht",
       "Experiment"
     ],
+    "phoneJokerHint": "Schritt für Schritt im Kopf mitzählen! Zuerst warst du 1 Meter weg, dann kommt ein halber Meter dazu – und jeder Schritt von dir nach hinten lässt auch dein Spiegelbild denselben Schritt hinter dem Glas zurückweichen!",
+    "quickAnswer": "3 Meter Abstand",
+    "quickHint": "Berechne erst deinen neuen Abstand zum Spiegel und verdopple diese Strecke dann.",
+    "trueFalseStatement": "Stehst du 1,5 Meter vor einem flachen Wandspiegel, scheint dein Spiegelbild insgesamt 2,5 Meter von dir entfernt zu sein.",
+    "trueFalseIsTrue": false,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Die Karte bleibt kleben und das Wasser bleibt im Glas",
-      "Das Wasser schießt sofort heraus und die Karte fällt herunter",
-      "Die Karte saugt das gesamte Wasser in 2 Sekunden auf",
-      "Das Wasser beginnt im Glas zu sprudeln"
+      "Genau 2 Meter",
+      "Genau 3 Meter",
+      "Genau 2,5 Meter",
+      "Genau 1,5 Meter"
     ],
-    "correctIndex": 0
+    "correctIndex": 1
   },
   {
-    "id": "exp-002",
+    "id": "exp-001",
     "category": "NATUR_EXPERIMENTE",
-    "question": "Experiment: Du wirfst ein paar trockene Rosinen in ein Glas mit frischem Sprudelwasser. Was beobachtest du kurz danach?",
-    "explanation": "Kohlensäure-Bläschen haften an der runzeligen Schale wie kleine Schwimmflügel und tragen die Rosine nach oben. An der Oberfläche platzen sie – die Rosine sinkt wieder.",
+    "question": "Studio-Experiment mit Nervenkitzel: Du füllst ein Trinkglas randvoll mit Wasser, legst eine glatte Postkarte bündig darauf, drehst das Glas über einer Schüssel vorsichtig auf den Kopf und ziehst dann deine Hand unter der Karte weg. Was passiert?",
+    "explanation": "Die unsichtbare Luft um uns herum drückt mit gewaltigem Luftdruck von allen Seiten – auch von unten gegen die Postkarte! Dieser Druck ist weit stärker als das Gewicht der kleinen Wassersäule im Glas, und die Oberflächenspannung am Glasrand dichtet alles ab.",
     "difficulty": "easy",
     "source": "BUNDLED_OFFLINE",
     "tags": [
+      "Luftdruck",
       "Physik",
-      "Auftrieb",
+      "Wasser",
       "Experiment"
     ],
+    "phoneJokerHint": "Das Experiment sieht aus wie ein Zaubertrick, aber dahinter steckt knallharte Physik: Der äußere Luftdruck könnte theoretisch sogar eine zehn Meter hohe Wassersäule tragen – da ist so ein kleines Trinkglas ein Klacks!",
+    "quickAnswer": "Karte hält, Wasser bleibt drin",
+    "quickHint": "Um uns herum lastet ständig eine unsichtbare Kraft von oben, von den Seiten – und eben auch von unten!",
+    "trueFalseStatement": "Dreht man ein randvolles Wasserglas mit einer glatt aufliegenden Postkarte vorsichtig um, drückt der äußere Luftdruck von unten so stark gegen die Karte, dass das Wasser im Glas bleibt.",
+    "trueFalseIsTrue": true,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Die Rosinen lösen sich sofort vollständig auf",
-      "Die Rosinen bleiben dauerhaft am Glasboden liegen",
-      "Die Rosinen steigen auf, sinken wieder ab und tanzen auf und ab",
-      "Die Rosinen färben das Wasser knallgrün"
+      "Das Wasser schießt sofort samt Postkarte nach unten in die Schüssel",
+      "Die Karte bleibt kleben, aber das Wasser tropft in wenigen Sekunden durch das Papier",
+      "Die Postkarte haftet fest am Glasrand und das gesamte Wasser bleibt im Glas",
+      "Die Postkarte wölbt sich stark nach außen und reißt in der Mitte auf"
     ],
     "correctIndex": 2
   },
   {
+    "id": "exp-002",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Studio-Experiment im Sprudelglas: Du füllst ein hohes Glas mit frischem, kräftig sprudelndem Mineralwasser und lässt eine Handvoll trockener Rosinen hineinfallen. Was beobachtest du kurz darauf?",
+    "explanation": "Die Rosinen sinken zuerst zu Boden, weil sie schwerer sind als Wasser. Doch an ihren rauen, runzeligen Schalen sammeln sich sofort winzige Kohlensäure-Bläschen wie kleine Schwimmflügel, heben die Rosinen nach oben – dort platzen die Bläschen, und der Fahrstuhl geht immer wieder auf und ab!",
+    "difficulty": "easy",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Auftrieb",
+      "Kohlensäure",
+      "Physik",
+      "Experiment"
+    ],
+    "phoneJokerHint": "Schau mal genau auf die Oberfläche einer Rosine: Die ist super runzelig – perfekte Andockstelle für kleine Gasbläschen! Überleg mal, was passiert, wenn eine Rosine mit zehn Mini-Luftballons oben ankommt und die Ballons platzen!",
+    "quickAnswer": "Rosinen tanzen auf und ab",
+    "quickHint": "Die kleinen Gasbläschen im Sprudel wirken an der runzeligen Haut wie winzige Schwimmflügel, die oben an der Luft wieder platzen!",
+    "trueFalseStatement": "Trockene Rosinen in frischem Sprudelwasser bleiben wegen ihres hohen Zuckergehalts dauerhaft am Boden des Glases liegen.",
+    "trueFalseIsTrue": false,
+    "type": "EXPERIMENT_PREDICTION",
+    "options": [
+      "Die Rosinen steigen auf, sinken wieder ab und tanzen minutenlang auf und ab",
+      "Die Rosinen bleiben reglos am Glasboden liegen, weil sie schwerer als Wasser sind",
+      "Die Rosinen treiben sofort nach oben und bleiben dauerhaft an der Oberfläche kleben",
+      "Die Rosinen saugen sich blitzschnell voll und lösen sich im Sprudelwasser auf"
+    ],
+    "correctIndex": 0
+  },
+  {
     "id": "exp-003",
     "category": "NATUR_EXPERIMENTE",
-    "question": "Experiment: Du gibst einige Spritzer Zitronensaft in violetten Rotkohlsaft. Welche Farbänderung passiert im Glas?",
-    "explanation": "Rotkohlsaft ist ein natürlicher pH-Indikator! Säuren wie Zitronensaft färben ihn rot-pink, während Seifenlauge oder Natron ihn blau bis grün färben.",
+    "question": "Studio-Experiment aus der Küchenchemie: In einem Glas schimmert tiefvioletter Rotkohlsaft. Jetzt träufelst du ein paar kräftige Spritzer frischen Zitronensaft hinein und rührst kurz um. Welche Farbe entsteht?",
+    "explanation": "Rotkohlsaft ist ein genialer natürlicher pH-Indikator! Seine Pflanzenfarbstoffe (Anthocyane) reagieren blitzschnell auf Säuren wie Zitronensaft oder Essig und leuchten kräftig rot bis pink – gibt man stattdessen Seifenlauge oder Natron hinein, wird er blau bis grün!",
     "difficulty": "medium",
     "source": "BUNDLED_OFFLINE",
     "tags": [
       "Chemie",
       "Säuren",
+      "Indikator",
       "Experiment"
     ],
+    "phoneJokerHint": "Mega Eselsbrücke aus der Küche: In Norddeutschland kommt beim Kochen oft ein Schuss Essig oder saurer Apfel an den Kohl – und genau deshalb heißt er dort ‚Rotkohl‘ statt ‚Blaukraut‘!",
+    "quickAnswer": "Kräftig rot bis pink",
+    "quickHint": "Genau deshalb heißt das Gemüse im Norden Deutschlands ‚Rotkohl‘ (oft mit Essig oder Apfel gekocht) und im Süden ‚Blaukraut‘!",
+    "trueFalseStatement": "Rotkohlsaft wirkt als natürlicher pH-Indikator und färbt sich durch die Zugabe von saurem Zitronensaft kräftig rot bis pink.",
+    "trueFalseIsTrue": true,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Der Saft wird sofort durchsichtig wie klares Wasser",
-      "Der Saft färbt sich dunkelgrün",
-      "Der Saft bleibt komplett unverändert dunkelviolett",
-      "Der Saft leuchtet plötzlich kräftig rot bis pink"
+      "Der Saft entfärbt sich sofort und wird klar wie Leitungswasser",
+      "Der Saft verfärbt sich innerhalb weniger Sekunden tief blau bis grün",
+      "Der Saft bleibt komplett dunkelviolett, beginnt aber kräftig zu schäumen",
+      "Der Saft schlägt sofort um und leuchtet kräftig rot bis pink"
     ],
     "correctIndex": 3
   },
   {
     "id": "exp-004",
     "category": "NATUR_EXPERIMENTE",
-    "question": "Welches lebenswichtige Gas geben grüne Pflanzen bei der Fotosynthese im Sonnenlicht an die Luft ab?",
-    "explanation": "Pflanzen nehmen Wasser und Kohlenstoffdioxid auf und produzieren mithilfe von Sonnenlicht Traubenzucker – als Nebenprodukt entsteht der Sauerstoff, den wir atmen.",
+    "question": "Ohne grüne Wälder, Wiesen und Meeresalgen sähe es für uns Menschen ziemlich düster aus: Welches lebenswichtige Gas geben grüne Pflanzen bei der Fotosynthese im Sonnenlicht an unsere Atmosphäre ab?",
+    "explanation": "Bei der Fotosynthese verwandeln Pflanzen mithilfe von Sonnenlicht Wasser und Kohlenstoffdioxid in energiereichen Traubenzucker für ihr Wachstum. Als ‚Abfallprodukt‘ strömt dabei reiner Sauerstoff in die Luft – genau das Gas, das wir bei jedem Atemzug brauchen!",
     "difficulty": "easy",
     "source": "BUNDLED_OFFLINE",
     "tags": [
+      "Fotosynthese",
       "Biologie",
-      "Pflanzen"
+      "Pflanzen",
+      "Natur"
     ],
+    "phoneJokerHint": "Merk dir den perfekten Deal zwischen Mensch und Baum: Wir atmen Kohlenstoffdioxid aus, der Baum schnappt es sich – und schenkt uns dafür genau das frische Gas zurück, das unsere Lungen zum Leben brauchen!",
+    "quickAnswer": "Sauerstoff",
+    "quickHint": "Dieses Gas atmen wir Menschen und Tiere ein – Pflanzen hingegen nehmen das Gas auf, das wir ausatmen.",
+    "trueFalseStatement": "Bei der Fotosynthese im Sonnenlicht nehmen grüne Pflanzen Sauerstoff aus der Luft auf und geben hauptsächlich Kohlenstoffdioxid ab.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
       "Kohlenstoffdioxid",
       "Sauerstoff",
       "Stickstoff",
-      "Helium"
+      "Wasserstoff"
     ],
     "correctIndex": 1
   },
   {
     "id": "exp-005",
     "category": "NATUR_EXPERIMENTE",
-    "question": "Experiment: Du streust feinen Pfeffer auf eine Schüssel Wasser und tippst in der Mitte mit einem Tropfen Spülmittel an die Wasseroberfläche. Was passiert sofort?",
-    "explanation": "Spülmittel zerstört in der Mitte die Oberflächenspannung des Wassers. Die noch starke Oberflächenspannung am Rand zieht das Wasser samt Pfeffer schlagartig nach außen.",
+    "question": "Studio-Experiment am Wasserbecken: Auf einer flachen Schüssel Wasser schwimmt eine feine Schicht gemahlener Pfeffer. Jetzt tunkst du deine Fingerspitze in einen Tropfen Spülmittel und berührst damit sanft die Wasseroberfläche genau in der Mitte. Was passiert augenblicklich?",
+    "explanation": "Wassermoleküle halten an der Oberfläche wie eine unsichtbare, gespannte Gummihaut zusammen (Oberflächenspannung). Der Tropfen Spülmittel zerreißt diese Spannung genau in der Mitte – und die noch intakte ‚Wasserhaut‘ am Rand zieht das Wasser samt Pfeffer blitzartig nach außen!",
     "difficulty": "easy",
     "source": "BUNDLED_OFFLINE",
     "tags": [
-      "Physik",
       "Oberflächenspannung",
+      "Physik",
+      "Wasser",
       "Experiment"
     ],
+    "phoneJokerHint": "Denk an einen Wasserläufer auf dem Teich: Der steht auf der unsichtbaren ‚Haut‘ des Wassers. Spülmittel zerstört diese Haut blitzschnell in der Mitte – und alles, was darauf schwimmt, wird ruckartig nach außen gezogen!",
+    "quickAnswer": "Pfeffer schießt zum Rand",
+    "quickHint": "Stell dir ein straff gespanntes Trampolin vor, das genau in der Mitte aufgeschnitten wird – wohin schnellt das Tuch?",
+    "trueFalseStatement": "Berührt man eine mit Pfeffer bestreute Wasseroberfläche mit einem Tropfen Spülmittel, reißt die Oberflächenspannung in der Mitte auf und der Pfeffer schießt blitzschnell an den Rand.",
+    "trueFalseIsTrue": true,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Der Pfeffer sinkt augenblicklich in der Mitte auf den Boden",
-      "Die Pfefferkörner schießen blitzschnell zum Schüsselrand auseinander",
-      "Das Wasser verwandelt sich in festen Schaum",
-      "Der Pfeffer sammelt sich dicht an deinem Finger"
+      "Die Pfefferkörner schießen schlagartig von der Mitte an den Schüsselrand auseinander",
+      "Die Pfefferkörner werden magnetisch angezogen und kleben sofort an deinem Finger",
+      "Die gesamte Pfefferschicht sinkt in der Mitte wie ein Vorhang langsam zu Boden",
+      "Die Pfefferkörner beginnen sich im Kreis wie in einem kleinen Strudel zu drehen"
     ],
-    "correctIndex": 1
+    "correctIndex": 0
   },
   {
     "id": "exp-006",
     "category": "NATUR_EXPERIMENTE",
-    "question": "Experiment: Ein rohes Hühnerei sinkt in normalem Leitungswasser zu Boden. Was passiert, wenn du mehrere Esslöffel Salz im Wasser auflöst?",
-    "explanation": "Salzwasser hat eine höhere Dichte als Süßwasser und erzeugt dadurch mehr Auftrieb – genau deshalb kann man im extrem salzigen Toten Meer sogar auf dem Rücken Zeitung lesen!",
+    "question": "Studio-Experiment mit dem Frühstücksei: In einem hohen Glas voll klarem Leitungswasser sinkt ein frisches, rohes Hühnerei sofort bis auf den Boden. Was passiert, wenn du danach nach und nach fünf bis sechs gehäufte Esslöffel Kochsalz im Wasser auflöst?",
+    "explanation": "Das gelöste Salz macht das Wasser dichter und schwerer als vorher, ohne sein Volumen stark zu vergrößern. Dadurch steigt die Auftriebskraft so weit an, dass das Ei plötzlich nach oben schwebt – genau nach demselben Prinzip kann man im extrem salzigen Toten Meer sogar im Liegen Zeitung lesen!",
     "difficulty": "medium",
     "source": "BUNDLED_OFFLINE",
     "tags": [
-      "Physik",
       "Dichte",
+      "Auftrieb",
+      "Physik",
       "Experiment"
     ],
+    "phoneJokerHint": "Denk an Fotos von Urlaubern im Toten Meer! Weil im Wasser unfassbar viel Salz gelöst ist, trägt es dich fast wie eine Luftmatratze – und genau dasselbe passiert mit dem Ei im Wasserglas!",
+    "quickAnswer": "Das Ei schwimmt oben",
+    "quickHint": "Erinnere dich an das berühmte Tote Meer zwischen Israel und Jordanien: Kann man dort überhaupt untergehen?",
+    "trueFalseStatement": "In stark gesalzenem Wasser hat ein rohes Hühnerei weniger Auftrieb als in reinem Leitungswasser und sinkt deshalb noch schneller zu Boden.",
+    "trueFalseIsTrue": false,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Das Ei platzt wegen des Salzes",
-      "Das Ei wird weich wie ein Gummiball",
-      "Das Ei beginnt im Salzwasser zu schweben oder schwimmt oben",
-      "Das Ei bleibt noch fester am Boden kleben"
+      "Das Ei bleibt noch fester am Boden liegen, weil schweres Salzwasser von oben drückt",
+      "Die Eierschale wird durch das Salz innerhalb weniger Minuten weich und biegsam",
+      "Das Ei hebt vom Boden ab und schwimmt oben an der Wasseroberfläche",
+      "Das Ei dreht sich senkrecht auf die Spitze, bleibt aber am Glasboden stehen"
     ],
     "correctIndex": 2
   },
   {
     "id": "exp-007",
     "category": "NATUR_EXPERIMENTE",
-    "question": "Experiment: Du stülpst ein leeres Trinkglas über ein brennendes Teelicht auf einem flachen Teller mit etwas Wasser. Was beobachtest du nach wenigen Sekunden?",
-    "explanation": "Die Kerze verbraucht den Sauerstoff und erlischt. Danach kühlt die erwärmte Luft im Glas ab, zieht sich zusammen – und der äußere Luftdruck drückt das Wasser ins Glas.",
+    "question": "Studio-Experiment mit Feuer und Wasser: Auf einem flachen Teller mit etwas gefärbtem Wasser brennt ein kleines Teelicht. Jetzt stülpst du ein hohes, leeres Trinkglas langsam genau über das brennende Teelicht bis auf den Tellerboden. Was geschieht nach wenigen Sekunden?",
+    "explanation": "Sobald der Sauerstoff im Glas knapp wird, erlischt die Flamme. Jetzt kühlt die zuvor von der Kerze stark erwärmte Luft im Glas ab und zieht sich zusammen – der Luftdruck innen sinkt, und der stärkere äußere Luftdruck drückt das Wasser aus dem Teller deutlich sichtbar ins Glas hinein!",
     "difficulty": "medium",
     "source": "BUNDLED_OFFLINE",
     "tags": [
-      "Physik",
+      "Luftdruck",
       "Verbrennung",
+      "Physik",
       "Experiment"
     ],
+    "phoneJokerHint": "Zwei Dinge passieren direkt hintereinander: Zuerst geht der Flamme die Luft zum Brennen aus – und danach kühlt die heiße Luft im Glas ab und schrumpft, sodass der äußere Luftdruck das Wasser von außen reindrückt!",
+    "quickAnswer": "Flamme aus, Wasser steigt hoch",
+    "quickHint": "Ohne frischen Sauerstoff erstickt das Feuer – und wenn heiße Luft danach abkühlt, braucht sie plötzlich viel weniger Platz!",
+    "trueFalseStatement": "Stülpt man ein Glas über ein brennendes Teelicht auf einem mit Wasser gefüllten Teller, erlischt die Flamme und das Wasser steigt ein Stück weit in das Glas hinein.",
+    "trueFalseIsTrue": true,
     "type": "EXPERIMENT_PREDICTION",
     "options": [
-      "Die Kerze brennt im Glas doppelt so hell weiter",
-      "Das Wasser verdampft vollständig aus dem Teller",
-      "Die Flamme färbt sich knallblau und bleibt an",
-      "Die Flamme erlischt und das Wasser steigt ein Stück ins Glas hinein"
-    ],
-    "correctIndex": 3
-  },
-  {
-    "id": "exp-008",
-    "category": "NATUR_EXPERIMENTE",
-    "question": "Warum schwimmen Eiswürfel im Wasserglas immer oben statt unterzugehen?",
-    "explanation": "Die sogenannte Dichteanomalie des Wassers ist ein Lebensretter: Seen frieren von oben zu, sodass Fische am wärmeren Seegrund überwintern können.",
-    "difficulty": "medium",
-    "source": "BUNDLED_OFFLINE",
-    "tags": [
-      "Physik",
-      "Wasser"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "Weil gefrorenes Wasser sich ausdehnt und eine geringere Dichte als flüssiges Wasser hat",
-      "Weil Eiswürfel im Gefrierfach mit Helium gefüllt werden",
-      "Weil kaltes Wasser immer nach oben steigt",
-      "Weil Eis schwerer ist als flüssiges Wasser"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "exp-009",
-    "category": "NATUR_EXPERIMENTE",
-    "question": "Welches Gas macht mit rund 78 Prozent den mit Abstand größten Teil unserer Atemluft aus?",
-    "explanation": "Unsere Luft besteht zu rund 78 % aus Stickstoff, zu etwa 21 % aus Sauerstoff und nur zu rund 1 % aus Edelgasen und Kohlenstoffdioxid.",
-    "difficulty": "medium",
-    "source": "BUNDLED_OFFLINE",
-    "tags": [
-      "Chemie",
-      "Atmosphäre"
-    ],
-    "type": "MULTIPLE_CHOICE",
-    "options": [
-      "Sauerstoff",
-      "Stickstoff",
-      "Kohlenstoffdioxid",
-      "Wasserstoff"
+      "Die Flamme brennt deutlich heller weiter, weil das Glas die Wärme speichert",
+      "Die Flamme geht aus und das Wasser wird ein ganzes Stück ins Glas hineingesaugt",
+      "Die Flamme erlischt und drückt das gesamte Wasser aus dem Glas nach außen weg",
+      "Das Glas beschlägt nur leicht, während der Wasserstand innen und außen gleich bleibt"
     ],
     "correctIndex": 1
   },
   {
+    "id": "exp-008",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Eigentlich sinken fast alle festen Stoffe in ihrer eigenen Flüssigkeit zu Boden – doch bei Wasser passiert im Winter etwas völlig Verrücktes: Eiswürfel und riesige Eisberge schwimmen immer oben! Warum ist das so?",
+    "explanation": "Wasser besitzt die berühmte Dichteanomalie: Wenn es gefriert, ordnen sich die Wassermoleküle zu einem luftigen Kristallgitter mit größeren Abständen an – Eis dehnt sich aus und hat eine geringere Dichte als flüssiges Wasser! Genau deshalb frieren Seen von oben zu, und Fische überleben am Grund.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Wasser",
+      "Dichteanomalie",
+      "Physik",
+      "Natur"
+    ],
+    "phoneJokerHint": "Hast du schon mal eine randvolle Wasserflasche im Tiefkühlfach vergessen? Sie platzt! Warum? Weil gefrorenes Wasser mehr Platz braucht als flüssiges – und mehr Volumen bei gleichem Gewicht bedeutet: geringere Dichte!",
+    "quickAnswer": "Eis hat geringere Dichte",
+    "quickHint": "Denk daran, was mit einer vollen Glasflasche Wasser passiert, wenn du sie aus Versehen im Gefrierfach vergisst!",
+    "trueFalseStatement": "Gefrorenes Eis ist dichter und schwerer als die gleiche Menge flüssiges Wasser, schwimmt aber trotzdem wegen der starken Oberflächenspannung oben.",
+    "trueFalseIsTrue": false,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Weil die Oberflächenspannung des kalten Wassers kleine Eisstücke nach oben trägt",
+      "Weil sich beim Gefrieren winzige Luftblasen aus dem Glas unter dem Eis sammeln",
+      "Weil kaltes Wasser am Boden wärmeres Eis durch Strömung ständig nach oben drückt",
+      "Weil sich Wasser beim Gefrieren ausdehnt und Eis eine geringere Dichte als Wasser hat"
+    ],
+    "correctIndex": 3
+  },
+  {
+    "id": "exp-009",
+    "category": "NATUR_EXPERIMENTE",
+    "question": "Bei jedem einzelnen Atemzug strömt Luft in deine Lungen – doch das Gas, das wir zum Leben brauchen, ist überraschenderweise gar nicht der Hauptbestandteil! Welches Gas macht mit rund 78 Prozent den mit Abstand größten Teil unserer Luft aus?",
+    "explanation": "Unsere Erdatmosphäre besteht zu etwa 78 Prozent aus Stickstoff, zu rund 21 Prozent aus lebenswichtigem Sauerstoff und zu knapp 1 Prozent aus Argon, Kohlenstoffdioxid und anderen Spurengasen! Wir atmen den vielen Stickstoff einfach ein und unverändert wieder aus.",
+    "difficulty": "medium",
+    "source": "BUNDLED_OFFLINE",
+    "tags": [
+      "Atmosphäre",
+      "Luft",
+      "Chemie",
+      "Natur"
+    ],
+    "phoneJokerHint": "Vorsicht vor der klassischen Falle: Sauerstoff macht zum Glück nur etwa 21 Prozent aus – bei 78 Prozent würde schon ein winziger Funke gigantische Brände auslösen! Gesucht ist das reaktionsträge Hauptgas der Luft.",
+    "quickAnswer": "Stickstoff",
+    "quickHint": "Sauerstoff macht nur etwa ein Fünftel der Luft aus – den riesigen Rest stellt ein Gas, dessen Name nach ‚ersticken‘ klingt.",
+    "trueFalseStatement": "Unsere Atemluft besteht zu rund 78 Prozent aus Stickstoff und nur zu etwa 21 Prozent aus Sauerstoff.",
+    "trueFalseIsTrue": true,
+    "type": "MULTIPLE_CHOICE",
+    "options": [
+      "Stickstoff",
+      "Sauerstoff",
+      "Kohlenstoffdioxid",
+      "Wasserstoff"
+    ],
+    "correctIndex": 0
+  },
+  {
     "id": "exp-010",
     "category": "NATUR_EXPERIMENTE",
-    "question": "Welche Tiergruppe wandelt sich in ihrem Leben über eine echte Metamorphose – zum Beispiel von der Kaulquappe zum erwachsenen Tier?",
-    "explanation": "Amphibien wie Frösche, Kröten und Molche starten mit Kiemen im Wasser und entwickeln erst bei der Verwandlung Lungen und Beine für das Landleben.",
+    "question": "Zuerst schwimmen sie ohne Beine und mit Kiemen wie kleine Fische durch den Teich, wenige Wochen später hüpfen sie mit Lungen und kräftigen Beinen an Land: Welche Wirbeltiergruppe durchläuft diese erstaunliche Verwandlung (Metamorphose)?",
+    "explanation": "Amphibien – auch Lurche genannt, wie Frösche, Kröten, Molche und Salamander – führen buchstäblich ein Doppelleben! Schon ihr griechischer Name ‚amphibios‘ bedeutet ‚doppellebig‘, weil sie als Larven im Wasser starten und später meist an Land leben.",
     "difficulty": "easy",
     "source": "BUNDLED_OFFLINE",
     "tags": [
+      "Amphibien",
+      "Metamorphose",
       "Biologie",
       "Tiere"
     ],
+    "phoneJokerHint": "Nicht mit Eidechsen oder Schlangen verwechseln! Reptilien haben trockene Schuppen und schlüpfen schon fertig aus Eiern an Land – gesucht ist die Tiergruppe mit dem griechischen Namen für ‚Doppelleben‘ in Wasser und an Land!",
+    "quickAnswer": "Amphibien",
+    "quickHint": "Dazu gehören Frösche, Kröten und Molche – und ihr Name kommt aus dem Griechischen für ‚doppellebig‘.",
+    "trueFalseStatement": "Frösche und Kröten gehören zu den Reptilien, weil sie zunächst als Kaulquappen mit Kiemen im Wasser aufwachsen.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Säugetiere",
       "Reptilien",
+      "Säugetiere",
       "Amphibien",
-      "Vögel"
+      "Knorpelfische"
     ],
     "correctIndex": 2
   },
   {
     "id": "exp-011",
     "category": "NATUR_EXPERIMENTE",
-    "question": "Schätzfrage: Bei wie viel Grad Celsius kocht reines Wasser auf Meereshöhe?",
-    "explanation": "Auf Meereshöhe liegt der Siedepunkt von reinem Wasser bei genau 100 °C – auf hohen Bergen wie dem Mount Everest kocht es wegen des niedrigeren Luftdrucks schon bei rund 70 °C!",
+    "question": "Schätzfrage aus der Physik: Wenn du in einem Topf an der Nordseeküste – also exakt auf Meereshöhe – reines Wasser erhitzt, ab wie viel Grad Celsius fängt es an zu sprudeln und zu kochen?",
+    "explanation": "Bei normalem Luftdruck auf Meereshöhe liegt der Siedepunkt von reinem Wasser bei genau 100 °C – dieser Fixpunkt hat sogar unsere gesamte Celsius-Temperaturskala mitbestimmt! Hoch oben auf dem Gipfel des Mount Everest kocht Wasser wegen des dünnen Luftdrucks dagegen schon bei rund 70 °C.",
     "difficulty": "easy",
     "source": "BUNDLED_OFFLINE",
     "tags": [
+      "Siedepunkt",
+      "Wasser",
       "Physik",
-      "Wärme",
       "Schätzen"
     ],
+    "phoneJokerHint": "Super leicht einzugrenzen: Bei 0 Grad friert Wasser zu Eis – und die komplette Celsius-Skala wurde extra so entworfen, dass der Kochpunkt auf Meereshöhe auf einer richtig glatten, dreistelligen Zahl liegt!",
     "type": "ESTIMATION",
     "unit": "°C",
     "minRange": 40,
-    "maxRange": 200,
+    "maxRange": 250,
     "correctValue": 100,
-    "tolerancePercent": 10
+    "tolerancePercent": 10,
+    "anchorHint": "Zum Vergleich: Die normale Körpertemperatur eines gesunden Menschen liegt bei ungefähr 37 °C."
   },
   {
     "id": "exp-012",
     "category": "NATUR_EXPERIMENTE",
-    "question": "Schätzfrage: Wie viele Meter pro Sekunde legt der Schall in der Luft ungefähr zurück (bei normaler Zimmertemperatur)?",
-    "explanation": "Schall bewegt sich mit etwa 343 Metern pro Sekunde – also rund 1 Kilometer in 3 Sekunden. So lässt sich bei einem Gewitter prima die Entfernung zum Blitz abzählen!",
+    "question": "Schätzfrage mit Knall-Effekt: Wenn weit entfernt ein Gewitterblitz einschlägt, braucht der Donner hörbar Zeit bis zu deinen Ohren. Wie viele Meter legt der Schall bei normaler Zimmertemperatur (20 °C) in einer einzigen Sekunde durch die Luft zurück?",
+    "explanation": "Schall flitzt bei 20 °C mit rund 343 Metern pro Sekunde durch die Luft – das entspricht über 1.230 km/h! Weil er für einen ganzen Kilometer knapp drei Sekunden braucht, kannst du beim Gewitter einfach die Sekunden zwischen Blitz und Donner durch drei teilen und weißt sofort, wie weit es weg ist.",
     "difficulty": "hard",
     "source": "BUNDLED_OFFLINE",
     "tags": [
-      "Physik",
+      "Schallgeschwindigkeit",
       "Akustik",
+      "Physik",
       "Schätzen"
     ],
+    "phoneJokerHint": "Geniale Gewitter-Faustregel aus dem Studio: Für einen ganzen Kilometer (1.000 Meter) braucht der Donner ziemlich genau drei Sekunden – teil einfach 1.000 durch 3, dann bist du fast punktgenau dran!",
     "type": "ESTIMATION",
     "unit": "m/s",
-    "minRange": 100,
-    "maxRange": 800,
+    "minRange": 50,
+    "maxRange": 480,
     "correctValue": 343,
-    "tolerancePercent": 15
+    "tolerancePercent": 15,
+    "anchorHint": "Zum Vergleich: Ein normales Fußballfeld ist etwa 100 Meter lang – und der Schall schafft in einer Sekunde mehr als drei Fußballfelder hintereinander."
   },
   {
     "id": "exp-013",
     "category": "NATUR_EXPERIMENTE",
-    "question": "Welches Treibhausgas entsteht vor allem beim Verbrennen von Kohle, Öl und Erdgas und verstärkt den menschengemachten Klimawandel besonders stark?",
-    "explanation": "Kohlenstoffdioxid (CO2) lässt Sonnenlicht durch, hält aber Wärmestrahlung wie eine zusätzliche Decke in der Atmosphäre zurück. Erneuerbare Energien sparen genau dieses CO2 ein.",
+    "question": "Beim Verbrennen von Kohle, Erdöl und Erdgas gelangt ein unsichtbares Treibhausgas in riesigen Mengen in unsere Atmosphäre und heizt die Erde wie eine zu dicke Bettdecke zusätzlich auf. Welches Gas ist vor allem gemeint?",
+    "explanation": "Kohlenstoffdioxid (CO2) lässt das Sonnenlicht fast ungehindert zur Erde durch, hält aber einen Teil der abgestrahlten Wärme in der Atmosphäre fest. Durch den starken Anstieg von CO2 seit Beginn der Industrialisierung erwärmt sich das Weltklima rasant!",
     "difficulty": "easy",
     "source": "JSON_IMPORT",
     "tags": [
-      "Klimaschutz",
+      "Klimawandel",
+      "Treibhausgas",
       "Umwelt",
       "Chemie"
     ],
+    "phoneJokerHint": "Du hörst diese berühmte Drei-Zeichen-Abkürzung garantiert ständig in den Nachrichten, wenn es um Klimaschutz, Autos oder Kraftwerke geht – Sauerstoff und Stickstoff sind völlig normale Hauptbestandteile der Luft!",
+    "quickAnswer": "Kohlenstoffdioxid (CO2)",
+    "quickHint": "Seine berühmte chemische Abkürzung besteht aus einem C, einem O und einer tiefgestellten Zwei.",
+    "trueFalseStatement": "Kohlenstoffdioxid (CO2) entsteht unter anderem beim Verbrennen von Kohle, Öl und Erdgas und verstärkt den menschengemachten Treibhauseffekt.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Kohlenstoffdioxid (CO2)",
       "Sauerstoff (O2)",
-      "Helium (He)",
-      "Neon (Ne)"
+      "Kohlenstoffdioxid (CO2)",
+      "Stickstoff (N2)",
+      "Argon (Ar)"
     ],
-    "correctIndex": 0
+    "correctIndex": 1
   },
   {
     "id": "exp-014",
     "category": "NATUR_EXPERIMENTE",
-    "question": "Was bedeutet der Begriff „Erneuerbare Energien“ bei Wind-, Sonnen- und Wasserkraft?",
-    "explanation": "Sonne, Wind, Wasser und Erdwärme stehen nach menschlichen Maßstäben unbegrenzt zur Verfügung – anders als fossile Brennstoffe wie Kohle, Erdöl und Erdgas.",
+    "question": "Windräder, Solarzellen und Wasserkraftwerke liefern Strom aus sogenannten „Erneuerbaren Energien“. Warum heißen ausgerechnet diese Energiequellen so?",
+    "explanation": "Sonnenlicht, Wind, fließendes Wasser und Erdwärme stehen nach menschlichen Maßstäben unbegrenzt zur Verfügung und liefern sich auf natürliche Weise ständig nach! Fossile Energieträger wie Kohle, Erdöl und Erdgas hingegen sind irgendwann endgültig aufgebraucht.",
     "difficulty": "easy",
     "source": "JSON_IMPORT",
     "tags": [
-      "Klimaschutz",
       "Erneuerbare Energien",
-      "Umwelt"
+      "Klimaschutz",
+      "Umwelt",
+      "Technik"
     ],
+    "phoneJokerHint": "Vergleich einfach ein Kohlekraftwerk mit einer Solaranlage: Wenn ein Brocken Kohle verbrannt ist, ist er für immer weg – aber scheint die Sonne morgen trotzdem wieder? Genau das steckt im Wort ‚erneuerbar‘!",
+    "quickAnswer": "Quellen liefern sich nach",
+    "quickHint": "Denk an den Gegensatz zu Kohle oder Erdöl: Kann uns das Sonnenlicht oder der Wind jemals ausgehen?",
+    "trueFalseStatement": "Kohle und Erdgas zählen zu den erneuerbaren Energien, weil sie tief unter der Erde innerhalb weniger Jahre neu entstehen.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Dass diese Energiequellen sich auf natürliche Weise ständig nachliefern und nicht aufgebraucht werden",
-      "Dass dabei besonders viel Kohle verbrannt wird",
-      "Dass man die Kraftwerke jedes Jahr komplett neu bauen muss",
-      "Dass der Strom nur nachts erzeugt werden kann"
+      "Weil die Anlagen dafür alle paar Jahre durch neuere Modelle ersetzt werden müssen",
+      "Weil der gewonnene Strom nach dem Verbrauch einfach wieder in Akkus zurückfließt",
+      "Weil diese Technik erst in den letzten zwanzig Jahren komplett neu erfunden wurde",
+      "Weil sich diese natürlichen Energiequellen ständig nachliefern und nicht ausgehen"
     ],
-    "correctIndex": 0
+    "correctIndex": 3
   },
   {
     "id": "exp-015",
     "category": "NATUR_EXPERIMENTE",
-    "question": "Warum sehen wir bei einem Sommergewitter zuerst den hellen Blitz und hören oft erst einige Sekunden später den Donner?",
-    "explanation": "Blitz und Donner entstehen exakt gleichzeitig! Das Licht erreicht uns fast augenblicklich, während der Schall pro Sekunde nur etwa 343 Meter zurücklegt.",
+    "question": "Bei einem Sommergewitter zuckt erst ein gleißend heller Blitz über den Himmel – und erst mehrere Sekunden später grollt der laute Donner über die Häuser. Warum erreichen uns Licht und Ton zeitversetzt?",
+    "explanation": "Blitz und Donner entstehen auf die Millisekunde gleichzeitig, wenn der extrem heiße Blitz die Luft explosionsartig ausdehnt! Doch Licht rast mit 300.000 Kilometern pro Sekunde fast eine Million Mal schneller zu uns als der gemütliche Schall mit rund 343 Metern pro Sekunde.",
     "difficulty": "easy",
     "source": "JSON_IMPORT",
     "tags": [
-      "Physik",
-      "Wetter",
+      "Gewitter",
+      "Licht",
       "Schall",
-      "Licht"
+      "Physik"
     ],
+    "phoneJokerHint": "Stell dir ein Wettrennen zwischen zwei Geschwindigkeiten vor: Licht schafft in einer Sekunde siebenmal um die ganze Erde – der Donner dagegen kommt in derselben Sekunde nicht einmal einen halben Kilometer weit!",
+    "quickAnswer": "Licht ist viel schneller",
+    "quickHint": "Blitz und Donner starten gleichzeitig – wie bei einem Wettrennen zwischen einer Lichtrakete und einer Schnecke.",
+    "trueFalseStatement": "Blitz und Donner entstehen bei einem Gewitter exakt gleichzeitig, doch wir sehen den Blitz früher, weil Licht sich fast eine Million Mal schneller bewegt als Schall.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Weil der Donner erst entsteht, wenn der Blitz den Boden verlässt",
-      "Weil das Licht fast eine Million Mal schneller ist als der Schall",
-      "Weil unsere Ohren langsamer sind als Wolken",
-      "Weil der Wind den Blitz nach vorn schiebt"
+      "Weil sich das Licht fast eine Million Mal schneller ausbreitet als der Schall",
+      "Weil der Donner erst entsteht, wenn der Blitz am Boden abgekühlt ist",
+      "Weil dicke Regenwolken die Schallwellen auf dem Weg zur Erde stark abbremsen",
+      "Weil das menschliche Auge Reize einige Sekunden schneller verarbeitet als das Ohr"
     ],
-    "correctIndex": 1
+    "correctIndex": 0
   },
   {
     "id": "exp-016",
     "category": "NATUR_EXPERIMENTE",
-    "question": "Fake oder No Fake? „Fledermäuse sind komplett blind und können gar nicht sehen.“",
-    "explanation": "Fake! Fledermäuse haben funktionierende Augen und sehen in der Dämmerung sogar recht gut. Ihre Ultraschall-Echoortung hilft ihnen zusätzlich, winzige Insekten in völliger Dunkelheit aufzuspüren.",
+    "question": "„Blind wie eine Fledermaus“ – dieser Spruch hält sich hartnäckig, weil die nächtlichen Flugkünstler blitzschnell durch stockdunkle Höhlen jagen. Was stimmt wissenschaftlich wirklich über die Sinne von Fledermäusen?",
+    "explanation": "Fledermäuse sind überhaupt nicht blind! Sie besitzen voll funktionsfähige Augen, die in der Dämmerung sogar sehr gut sehen können. Um aber selbst in tiefster Dunkelheit winzige Mücken im Flug zu fangen, schalten sie zusätzlich ihre extrem präzise Ultraschall-Echoortung ein!",
     "difficulty": "medium",
     "source": "JSON_IMPORT",
     "tags": [
-      "Fake oder No Fake",
+      "Fledermäuse",
+      "Echoortung",
       "Biologie",
-      "Tiere",
-      "Schall"
+      "Tiere"
     ],
+    "phoneJokerHint": "Fall nicht auf alte Sprichwörter rein! Fledermäuse haben kleine, wache Augen – aber stell dir vor, du müsstest nachts im Stockdunkeln eine winzige Mücke fangen: Da hilft ein eingebauter Ultraschall-Radar einfach mega gut zusätzlich!",
+    "quickAnswer": "Sehen gut plus Echoortung",
+    "quickHint": "Das alte Sprichwort ‚blind wie eine Fledermaus‘ ist ein echter Mythos – ihre Augen funktionieren, aber nachts haben sie noch ein geniales akustisches Extra!",
+    "trueFalseStatement": "Fledermäuse sind von Geburt an vollständig blind und besitzen überhaupt keine funktionsfähigen Augen.",
+    "trueFalseIsTrue": false,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "No Fake – Fledermäuse besitzen überhaupt keine Augen",
-      "Fake – Fledermäuse können gut sehen, nutzen nachts aber zusätzlich Echoortung mit Ultraschall",
-      "No Fake – sie sehen nur im Winter",
-      "Fake – sie orientieren sich ausschließlich am Geruch von Blüten"
+      "Fledermäuse sind tatsächlich komplett blind und spüren Hindernisse mit ihren Flügeln",
+      "Fledermäuse sehen nur im grellen Sonnenlicht scharf und sind nachts orientierungslos",
+      "Fledermäuse können gut sehen, nutzen nachts aber zusätzlich Ultraschall-Echoortung",
+      "Fledermäuse besitzen zwar Augen, jagen aber ausschließlich mithilfe ihres Wärmesinns"
     ],
-    "correctIndex": 1
+    "correctIndex": 2
   },
   {
     "id": "exp-017",
     "category": "NATUR_EXPERIMENTE",
-    "question": "Warum haben die meisten modernen großen Windräder genau drei Rotorblätter statt zwei oder sechs?",
-    "explanation": "Ein Zweiblatt-Rotor läuft unruhiger und lauter, während viele Blätter zu schwer sind und sich gegenseitig die Luft verwirbeln. Drei schlanke Flügel nutzen die Windkraft am effizientesten!",
+    "question": "Fast jedes moderne große Windrad in Deutschland hat genau drei lange, schlanke Rotorblätter – fast nie zwei, vier oder sechs. Welcher physikalisch-technische Grund steckt hinter dieser magischen Drei?",
+    "explanation": "Ein Zweiblatt-Rotor wackelt beim Drehen in den Wind stärker und ist deutlich lauter, während vier oder mehr Flügel das Windrad extrem schwer und teuer machen und sich gegenseitig die Luft verwirbeln! Genau drei Blätter bieten den optimalen Mix aus ruhigem Lauf, hohem Stromertrag und vertretbarem Gewicht.",
     "difficulty": "hard",
     "source": "JSON_IMPORT",
     "tags": [
       "Windkraft",
-      "Erneuerbare Energien",
-      "Physik"
+      "Aerodynamik",
+      "Physik",
+      "Technik"
     ],
+    "phoneJokerHint": "Überleg mal wie ein Ingenieur: Alte Windmühlen hatten zwar vier Flügel, aber bei 80 Meter langen High-Tech-Blättern zählt jedes Kilogramm! Zwei Flügel schütteln den Turm durch, vier verwirbeln sich die Luft und kosten zu viel – genau dazwischen liegt der Sweet Spot!",
+    "quickAnswer": "Optimaler Mix: Lauf, Ertrag, Gewicht",
+    "quickHint": "Weniger Flügel laufen unruhiger und lauter, mehr Flügel werden zu schwer und nehmen sich gegenseitig den Wind weg.",
+    "trueFalseStatement": "Moderne Windkraftanlagen besitzen meistens genau drei Rotorblätter, weil dies den besten Kompromiss aus ruhigem Lauf, hoher Energieausbeute und Materialgewicht bietet.",
+    "trueFalseIsTrue": true,
     "type": "MULTIPLE_CHOICE",
     "options": [
-      "Weil man genau drei Blätter besser anmalen kann",
-      "Weil drei Blätter aus gesetzlichen Gründen überall vorgeschrieben sind",
-      "Weil vier Blätter sich im Wind gar nicht drehen würden",
-      "Weil drei Blätter der beste Kompromiss aus ruhigem Lauf, hoher Energieausbeute und Materialgewicht sind"
+      "Bei vier oder mehr Flügeln würde die Windkraft nicht mehr ausreichen, den Rotor zu starten",
+      "Drei Blätter sind der beste Kompromiss aus ruhigem Lauf, hoher Ausbeute und Gewicht",
+      "Drei Flügel verhindern zuverlässig, dass die Rotorblätter im Winter bei Frost vereisen",
+      "Ein Rotor mit gerader Blattzahl kann technisch keinen Wechselstrom im Generator erzeugen"
     ],
-    "correctIndex": 3
+    "correctIndex": 1
   },
   {
     "id": "exp-018",
